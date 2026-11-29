@@ -1,57 +1,45 @@
 {
-  "datum": "Samstag, 28. November 2026",
-  "generiert": "2026-11-28",
+  "datum": "Sonntag, 29. November 2026",
+  "generiert": "2026-11-29",
   "ki_stories": [
     {
-      "titel": "Neue US-Chipregeln bremsen Chinas KI: Z.ai verschiebt wohl sein Top-Modell GLM-5.5",
-      "text": "Das chinesische KI-Unternehmen Z.ai (früher Zhipu) hat laut Reuters den geplanten Start seines neuen Spitzenmodells GLM-5.5 im November verpasst. Zwei mit der Sache vertraute Personen sagten Reuters, das Modell mit rund 3 Billionen Parametern könne sich bis ins erste Quartal 2027 oder später verzögern. Als Gründe gelten die neue US-Exportregel, die seit 19. November auch die Anmietung großer Rechenkapazitäten im Ausland (ab etwa 750 H100-Chips) genehmigungspflichtig macht, sowie stärkere Schutzmaßnahmen westlicher Anbieter gegen das Abschöpfen ihrer Modelle (Distillation). Auch der Konkurrent Moonshot AI rechnet laut Reuters damit, dass sich der Abstand zu seinem nächsten Modell Kimi K4 verdoppeln könnte, womöglich bis Mitte 2027. Z.ai selbst hat keine Verschiebung angekündigt und auf Anfragen nicht reagiert. Der Fall zeigt erstmals konkret, wie die verschärften US-Regeln das Tempo chinesischer KI-Entwicklung bremsen könnten.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-11-26"
+      "titel": "Britisches Parlament verlangt von Anthropic den ungeschwärzten METR-Sicherheitsbericht",
+      "text": "Liam Byrne, Vorsitzender des Wirtschafts- und Technologieausschusses im britischen Unterhaus, hat am 27. November an Anthropics Großbritannien-Chefin Pip White geschrieben. Er fordert bis zum 4. Dezember eine vollständige, ungeschwärzte Fassung des Berichts, den die unabhängige Prüforganisation METR am 5. November über Anthropic veröffentlicht hat, und eine schriftliche Begründung für jede Schwärzung. METR hatte untersucht, wie stark KI die Forschung und Entwicklung bei Anthropic bereits selbst beschleunigt, und dabei ein erhebliches Risiko gesehen, dass sich das Tempo um den Faktor 1,3 bis 3 erhöhen könnte. METR kritisierte öffentlich, Anthropic habe den Großteil der Belege entfernt, die METR selbst für am aussagekräftigsten hielt. Anthropic-Mitgründer Sam McCandlish räumte ein, man habe viel geschwärzt; das Unternehmen begründet dies damit, dass die Details Konkurrenten helfen könnten. Der Ausschuss würde notfalls auch nur die fehlenden Passagen statt des ganzen Berichts akzeptieren. Eine öffentliche Antwort von Anthropic auf den Brief gibt es bislang nicht.",
+      "quelle": "The Decoder",
+      "datum_artikel": "2026-11-28"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Trotz Exportverbot: NVIDIAs neueste Blackwell-Chips tauchen in Shanghaier Rechenzentrum auf",
-      "text": "Bloomberg hat in einem Rechenzentrum in Shanghai ein komplettes GB300-NVL72-Rack mit NVIDIAs neuesten Blackwell-Chips aufgespürt, obwohl deren Export nach China eine US-Lizenz erfordert. Über eine Seriennummer in einer öffentlichen Garantie-Datenbank ließ sich das Rack dem taiwanischen Hersteller Gigabyte zuordnen. Die Betreiberfirma Shanghai Shuoyao hat das Gerät laut Behördenunterlagen als Sicherheit für einen Kredit über 96 Millionen Yuan (rund 14 Millionen Dollar) eingesetzt; sie hat enge Verbindungen zur Singapurer Firma Megaspeed und zur Geschäftsfrau Alice Huang, gegen die die USA wegen Chip-Schmuggels ermitteln. Neu gegenüber den Vortagen: Nachdem die USA Megaspeed am Dienstag auf die schwarze Liste gesetzt hatten, ist dies der erste Nachweis der aktuellsten Blackwell-Generation in China – bisher waren dort nur ältere Chips gefunden worden. Wie die Hardware nach China kam, konnte Bloomberg nicht klären; NVIDIA und Megaspeed reagierten nicht auf Anfragen. Für NVIDIA erhöht das den Druck in Washington, wo der Kongress ohnehin eine Befragung zu dem Fall plant.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-11-27"
-    },
-    {
-      "titel": "Abrechnungsfehler bei GPT-6.2: ChatGPT-Nutzer stoßen bis zu 40 Prozent schneller an ihr Limit",
-      "text": "OpenAI hat eingeräumt, beim Start von GPT-6.2 die Nutzung der Modelle Astra und Sol für die meisten Kunden zu niedrig berechnet zu haben. Thibault Sottiaux von OpenAI erklärte auf der Plattform X, der Fehler sei behoben – dieselbe Arbeit verbrauche nun mehr vom Kontingent des jeweiligen Abos. Konkret erreichen Astra-Nutzer ihr Limit jetzt rund 40 Prozent schneller als in der Vorwoche, Sol-Nutzer etwa 25 Prozent schneller. Rückwirkend berechnet OpenAI nichts nach; Abonnenten der Tarife Go, Plus, Pro und Business erhalten als Ausgleich eine zusätzliche Kontingent-Rücksetzung. Andere Modelle sind nicht betroffen, die Preislisten bleiben unverändert. Parallel beginnt OpenAI, die Bereiche Chat und Work in ChatGPT für einige Pro-Kunden zusammenzulegen, die dann aus einem gemeinsamen Kontingent schöpfen.",
-      "quelle": "InfoWorld",
-      "datum_artikel": "2026-11-26",
+      "titel": "OpenAI verklagt Apple zurück: Vorwurf des Geheimnisdiebstahls und Druck auf Zulieferer",
+      "text": "OpenAI hat am Freitag, 27. November, vor einem Bundesgericht in San Jose (Kalifornien) Gegenklage gegen Apple eingereicht. Apple hatte OpenAI bereits im Juli vorgeworfen, über ehemalige Apple-Mitarbeiter rund um Hardware-Chef Tang Tan Geschäftsgeheimnisse für eigene KI-Geräte abgegriffen zu haben. OpenAI dreht den Spieß nun um: Apple habe gemeinsame Zulieferer gedrängt, ihre OpenAI-Projekte und dort eingesetzte Ex-Apple-Leute offenzulegen; ein Zulieferer habe OpenAIs Produktion deshalb in die Nachtschicht verlegt, ein anderer geplante Arbeiten wegen Drohungen von Apple abgesagt. Zudem soll ein früherer Mitarbeiter, der zu Apple zurückkehrte, OpenAI-Unterlagen zu einem Prototyp auf private Handys geschickt und Apple-Managern präsentiert haben. Außerdem greift OpenAI Apples Arbeitsverträge an, die einen Wechsel von Ingenieuren erschweren sollen. Apple nannte die Klage einen durchsichtigen Versuch, vom eigentlichen Vorwurf abzulenken. Der Streit zeigt, wie hart der Kampf um KI-Hardware geworden ist, seit OpenAI eigene Geräte entwickelt.",
+      "quelle": "The Next Web",
+      "datum_artikel": "2026-11-27",
       "unternehmen": "OpenAI"
     }
   ],
-  "boerse_stories": [
-    {
-      "titel": "Lula macht Bankchef Trabuco zum Finanzminister – Brasiliens Börse springt um rund 6 Prozent",
-      "text": "Brasiliens Präsident Luiz Inácio Lula da Silva hat Luiz Carlos Trabuco, den Verwaltungsratschef der Großbank Bradesco, zum neuen Finanzminister ernannt. Investoren werten die Wahl als Signal, dass die Regierung künftig stärker auf Haushaltsdisziplin setzt. Der Leitindex Ibovespa stieg laut Bloomberg um 6,1 Prozent, der größte Tagesgewinn seit Anfang Oktober; die Landeswährung Real legte deutlich zu und verbesserte sich laut AP von 5,88 auf 5,53 pro Dollar. Besonders stark gewannen Banken und Einzelhändler, in New York sprangen etwa XP um rund 18 und Bradesco um rund 15 Prozent. Einige Analysten warnen allerdings, die Rally sei noch keine dauerhafte Wende, und linke Unterstützer Lulas werfen der Regierung vor, sich dem Druck der Märkte zu beugen.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-11-27"
-    },
-    {
-      "titel": "FDA verschiebt Entscheidung über Nierenmittel – Vertex-Aktie verliert rund 10 Milliarden Dollar an Wert",
-      "text": "Die Aktie des US-Biotechkonzerns Vertex Pharmaceuticals (VRTX) ist am Freitag um 5 bis 7 Prozent gefallen, zeitweise sogar um mehr als 10 Prozent. Auslöser: Die US-Arzneimittelbehörde FDA hat ihre Entscheidung über das Medikament povetacicept gegen die Nierenerkrankung IgA-Nephropathie vom 30. November 2026 auf spätestens 28. Februar 2027 verschoben. Die FDA stufte Antworten von Vertex auf eine späte Nachfrage als wesentliche Änderung des Antrags ein, was eine Verlängerung um bis zu drei Monate erlaubt. Der Kursrutsch kostete laut Berichten rund 10 Milliarden Dollar Börsenwert, während der Konkurrent Vera Therapeutics kräftig zulegte. Analysten von William Blair und Citi sehen die Zulassung dennoch als wahrscheinlich an, weil die FDA nur verlängert und keine Ablehnung (Complete Response Letter) ausgesprochen hat.",
-      "quelle": "Seeking Alpha",
-      "datum_artikel": "2026-11-27"
-    }
-  ],
+  "boerse_stories": [],
   "politik_stories": [
     {
-      "titel": "Bundestag beschließt Haushalt 2027: 555,9 Milliarden Euro Ausgaben, Stromsteuer sinkt",
-      "text": "Nach der Haushaltswoche und der Generaldebatte am Mittwoch hat der Bundestag am Freitag den Bundeshaushalt 2027 endgültig beschlossen. Bei der namentlichen Abstimmung stimmten laut Agenturberichten 317 Abgeordnete der Koalition aus CDU/CSU und SPD dafür, 260 dagegen. Der Etat von Finanzminister Lars Klingbeil (SPD) sieht Ausgaben von 555,9 Milliarden Euro vor, rund 31 Milliarden mehr als 2026; die Neuverschuldung steigt laut ZDF auf über 210 Milliarden Euro, damit ist etwa jeder dritte Euro schuldenfinanziert. Der Haushaltsausschuss hatte die Investitionen im Kernhaushalt zuvor um 5,58 Milliarden auf 61,85 Milliarden Euro erhöht. Mit dem ebenfalls beschlossenen Haushaltsbegleitgesetz wird die Stromsteuer ab Anfang 2027 gesenkt. Die Opposition wirft Klingbeil vor, den Etat mit Buchungstricks zusammengestellt zu haben; Klingbeil verteidigt die Schulden mit Ausgaben für Verteidigung und Investitionen. Als Nächstes muss sich der Bundesrat mit dem Haushalt befassen.",
-      "quelle": "ZDFheute",
-      "datum_artikel": "2026-11-27",
+      "titel": "Rentenreform: Arbeitsminister Schweitzer legt Gesetzentwurf vor – Rente mit 63 bleibt, aber mit höheren Hürden",
+      "text": "Nachdem die SPD am Donnerstag noch das Unions-Angebot einer 'Respekt-Rente' abgelehnt hatte, hat Arbeitsminister Alexander Schweitzer (SPD) nun einen eigenen, in der Koalition nicht abgestimmten Gesetzentwurf vorgelegt. Die abschlagsfreie Rente nach 45 Beitragsjahren soll bleiben, aber an die steigende Regelaltersgrenze gekoppelt werden und frühestens zwei Jahre davor möglich sein. Zeiten von Arbeitslosigkeit, Minijobs, Krankheit und freiwillige Beiträge sollen nicht mehr angerechnet werden; laut Schweitzer könnten rund 27 Prozent derer, die heute früher abschlagsfrei gehen könnten, das künftig nicht mehr. Die vorzeitige Rente mit Abschlägen nach 35 Jahren soll ab Jahrgang 1968 erst mit 64 statt 63 möglich sein, außerdem sieht der Entwurf Vertrauensschutz und eine erste Grundlage für eine Kapitalrente vor. Kanzleramtschefin Nina Warken (CDU) betonte, es gebe darüber keine Verständigung; Unions-Mittelstand und Arbeitgeber kritisierten den Entwurf am Samstag als unzureichend und teuer, BDA-Hauptgeschäftsführer Steffen Kampeter sprach von einem 'vermurksten Versuch'. Die SPD-Fraktion will einen Kabinettsbeschluss noch vor Weihnachten und eine Verabschiedung im Bundestag im ersten Quartal 2027.",
+      "quelle": "Tagesschau",
+      "datum_artikel": "2026-11-28",
       "land": "Deutschland"
     },
     {
-      "titel": "Vor dem Machtwechsel im Kongress: Trump-Vertraute setzen Sondersitzung für Bauprojekte an",
-      "text": "Mark Paoletta, Vorsitzender der National Capital Planning Commission und Mitarbeiter des Weißen Hauses, hat laut Washington Post für den 31. Dezember eine Sondersitzung einberufen. Dort sollen mehrere von Präsident Trump geplante Bauprojekte in Washington endgültig genehmigt werden, darunter Vorhaben im East und West Potomac Park sowie ein neuer Anstrich des Eisenhower Executive Office Building neben dem Weißen Haus. Hintergrund ist der Zeitplan: Wenn im Januar der neue Kongress zusammentritt, übernehmen Demokraten die beiden Sitze in der zwölfköpfigen Kommission, die bisher republikanische Abgeordnete innehaben. Dann droht ein Patt von 6 zu 6, und bei Gleichstand dürfen Projekte laut den Regeln der Kommission nicht vorankommen. Trump hat das Gremium mit Verbündeten besetzt, die bereits seinen umstrittenen Ballsaal am Weißen Haus genehmigt hatten; mehrere Mitglieder haben angekündigt, gegen die Projekte zu stimmen.",
-      "quelle": "Washington Post",
-      "datum_artikel": "2026-11-27",
-      "land": "USA"
+      "titel": "BSW-Parteitag in Dresden lehnt schärfere Abgrenzung zur AfD ab",
+      "text": "Auf dem Bundesparteitag des Bündnis Sahra Wagenknecht (BSW) in Dresden hat eine große Mehrheit der rund 600 Delegierten einen Antrag mehrerer Gründungsmitglieder abgelehnt, der eine klare Distanz zur AfD festschreiben sollte. Hinter dem Antrag standen unter anderem Vize-Vorsitzende Jessica Tatti, Sevim Dagdelen, Christian Leye und Klaus Ernst. Er hätte über Koalitionen hinaus auch jede formelle oder faktische Tolerierung, die Unterstützung einer AfD-geführten Regierung und dauerhafte Absprachen ausgeschlossen. Der Leitantrag der Parteispitze schließt nur Koalitionen mit der AfD aus und will Mehrheiten unabhängig davon durchsetzen, wer ihnen angehört. Hintergrund ist die parlamentarische Zusammenarbeit von BSW und AfD in Sachsen-Anhalt; Klaus Ernst hatte vorab mit Austritt gedroht, falls das BSW mit der AfD zusammenarbeitet. Laut Berichten folgten auf die Entscheidung erste Austritte, Namen wurden zunächst nicht bestätigt.",
+      "quelle": "Tagesschau",
+      "datum_artikel": "2026-11-28",
+      "land": "Deutschland"
+    },
+    {
+      "titel": "Israel: Netanyahu bietet Eisenkot an, in einer Einheitsregierung zuerst Premier zu werden",
+      "text": "Israels Ministerpräsident Benjamin Netanyahu hat am Samstag angeboten, in einer Einheitsregierung seinem Herausforderer Gadi Eisenkot die erste Amtszeit als Regierungschef zu überlassen und selbst stellvertretender (alternierender) Premier zu werden. Präsident Herzog hatte Eisenkot nach der Wahl vom 27. Oktober, die kein klares Ergebnis brachte, mit der Regierungsbildung beauftragt. Netanyahu begründete den Schritt mit der Sicherheitslage, die ihn verpflichte, vom Grundsatz abzurücken, dass die größte Partei den Regierungschef stellt, und forderte sofortige Verhandlungen. Oppositionsführer Yair Lapid wies das Angebot als durchsichtigen Trick zurück, Finanzminister Bezalel Smotrich nannte es ernst gemeint und bot sich als Garant an. Eisenkot hatte eine Regierung mit Netanyahu bisher skeptisch gesehen; als Hindernis gilt die gescheiterte Rotation zwischen Netanyahu und Benny Gantz im Jahr 2020. Beide wollten sich am Sonntag erneut treffen.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-11-28",
+      "land": "International"
     }
   ]
 }
