@@ -1,45 +1,65 @@
 {
-  "datum": "Sonntag, 29. November 2026",
-  "generiert": "2026-11-29",
+  "datum": "Montag, 30. November 2026",
+  "generiert": "2026-11-30",
   "ki_stories": [
     {
-      "titel": "Britisches Parlament verlangt von Anthropic den ungeschwärzten METR-Sicherheitsbericht",
-      "text": "Liam Byrne, Vorsitzender des Wirtschafts- und Technologieausschusses im britischen Unterhaus, hat am 27. November an Anthropics Großbritannien-Chefin Pip White geschrieben. Er fordert bis zum 4. Dezember eine vollständige, ungeschwärzte Fassung des Berichts, den die unabhängige Prüforganisation METR am 5. November über Anthropic veröffentlicht hat, und eine schriftliche Begründung für jede Schwärzung. METR hatte untersucht, wie stark KI die Forschung und Entwicklung bei Anthropic bereits selbst beschleunigt, und dabei ein erhebliches Risiko gesehen, dass sich das Tempo um den Faktor 1,3 bis 3 erhöhen könnte. METR kritisierte öffentlich, Anthropic habe den Großteil der Belege entfernt, die METR selbst für am aussagekräftigsten hielt. Anthropic-Mitgründer Sam McCandlish räumte ein, man habe viel geschwärzt; das Unternehmen begründet dies damit, dass die Details Konkurrenten helfen könnten. Der Ausschuss würde notfalls auch nur die fehlenden Passagen statt des ganzen Berichts akzeptieren. Eine öffentliche Antwort von Anthropic auf den Brief gibt es bislang nicht.",
-      "quelle": "The Decoder",
+      "titel": "Trump: Börsenaufsicht SEC soll 'Super Intelligence' statt 'KI' zur Pflicht machen",
+      "text": "US-Präsident Donald Trump hat am Samstag auf Truth Social angekündigt, SEC-Chef Paul Atkins werde den Begriff 'Super Intelligence' (SI) anstelle von 'Artificial Intelligence' bald verbindlich machen. Auslöser war Kritik an Fox-News-Moderatorin Shannon Bream, die weiterhin von künstlicher Intelligenz spricht; auch das Wall Street Journal nannte Trump als Verweigerer der neuen Sprachregelung. Bisher gilt der Begriffswechsel nur für Bundesbehörden – Grundlage ist ein Dekret vom September. Die SEC hat keine entsprechende Regel angekündigt und sich nicht geäußert, Trump nannte weder Zeitpunkt noch Umsetzungsweg. Fachleute weisen darauf hin, dass die SEC Kapitalmärkte und nicht Fernsehsender beaufsichtigt; eine Pflicht für börsennotierte Unternehmen, in ihren Pflichtmitteilungen 'SI' zu schreiben, würde wohl mit dem Verbot erzwungener Rede im ersten Verfassungszusatz kollidieren. Moderatorin Bream sprach in ihrer Sonntagssendung weiter von 'artificial intelligence'.",
+      "quelle": "Bloomberg",
       "datum_artikel": "2026-11-28"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "OpenAI verklagt Apple zurück: Vorwurf des Geheimnisdiebstahls und Druck auf Zulieferer",
-      "text": "OpenAI hat am Freitag, 27. November, vor einem Bundesgericht in San Jose (Kalifornien) Gegenklage gegen Apple eingereicht. Apple hatte OpenAI bereits im Juli vorgeworfen, über ehemalige Apple-Mitarbeiter rund um Hardware-Chef Tang Tan Geschäftsgeheimnisse für eigene KI-Geräte abgegriffen zu haben. OpenAI dreht den Spieß nun um: Apple habe gemeinsame Zulieferer gedrängt, ihre OpenAI-Projekte und dort eingesetzte Ex-Apple-Leute offenzulegen; ein Zulieferer habe OpenAIs Produktion deshalb in die Nachtschicht verlegt, ein anderer geplante Arbeiten wegen Drohungen von Apple abgesagt. Zudem soll ein früherer Mitarbeiter, der zu Apple zurückkehrte, OpenAI-Unterlagen zu einem Prototyp auf private Handys geschickt und Apple-Managern präsentiert haben. Außerdem greift OpenAI Apples Arbeitsverträge an, die einen Wechsel von Ingenieuren erschweren sollen. Apple nannte die Klage einen durchsichtigen Versuch, vom eigentlichen Vorwurf abzulenken. Der Streit zeigt, wie hart der Kampf um KI-Hardware geworden ist, seit OpenAI eigene Geräte entwickelt.",
-      "quelle": "The Next Web",
-      "datum_artikel": "2026-11-27",
-      "unternehmen": "OpenAI"
+      "titel": "Größte Fusion der Geschichte rückt näher: SpaceX und Tesla verhandeln über Zusammenschluss per Aktientausch",
+      "text": "SpaceX und Tesla stehen laut Wall Street Journal kurz vor einer Einigung auf eine Fusion, die vollständig in Aktien bezahlt würde. Eine Vereinbarung könnte bis Jahresende oder kurz danach stehen, die Gespräche könnten sich aber auch noch hinziehen. Hauptstreitpunkt ist das Umtauschverhältnis, also wie viele SpaceX-Aktien Tesla-Aktionäre pro Tesla-Aktie bekommen; Berichten zufolge könnten Tesla-Aktionäre einen Aufschlag von 20 Prozent oder mehr fordern. Elon Musk hatte im Oktober bestätigt, dass beide Verwaltungsräte Sonderausschüsse gebildet haben; da er beide Firmen führt, verhandelt er laut Berichten nicht selbst mit. Musk kontrolliert rund 82 bis 84 Prozent der Stimmrechte bei SpaceX, aber nur etwa 20 Prozent bei Tesla, und könnte im fusionierten Konzern Schätzungen zufolge über 70 Prozent der Stimmen halten. Der kombinierte Wert wird auf rund 3,4 Billionen Dollar geschätzt; Tesla braucht für den Deal die Zustimmung von 50 Prozent aller Aktien, nicht nur der abstimmenden.",
+      "quelle": "Wall Street Journal",
+      "datum_artikel": "2026-11-29",
+      "unternehmen": "SpaceX / Tesla"
+    },
+    {
+      "titel": "Diese Woche im Kongress: NVIDIA-Chef Huang muss zu Chip-Schmuggel nach China aussagen",
+      "text": "Nachdem der Kongress vergangene Woche eine Befragung angekündigt hatte, steht nun der konkrete Ablauf fest: Jensen Huang stellt sich am Dienstag protokollierten Befragungen durch drei Ausschüsse des Repräsentantenhauses, am Donnerstag folgt eine öffentliche Anhörung im Bankenausschuss des Senats. Laut Berichten soll NVIDIA-Chefjurist Tim Teter ebenfalls aussagen. Abgeordnete beider Parteien wollen wissen, wie NVIDIA-Chips trotz Exportverbots nach China gelangten, welche Verbindungen Huang zum Singapurer Rechenzentrumsbetreiber Megaspeed hat und welche Rolle seine Beziehung zu einer Frau spielt, die US-Behörden der Spionage für China verdächtigen. Huang war erst im November nach einem Rücktritt auf Druck von Präsident Trump als Chef zurückgeholt worden. Die Ratingagentur S&P hat NVIDIAs AA-Bonität bereits wegen Governance-Sorgen unter Beobachtung gestellt; Aussagen in den Anhörungen könnten Kurs und Kreditwürdigkeit weiter beeinflussen.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-11-29",
+      "unternehmen": "NVIDIA"
     }
   ],
-  "boerse_stories": [],
+  "boerse_stories": [
+    {
+      "titel": "Japans Notenbankchef Ueda signalisiert Zinserhöhung im Dezember – Yen und Anleiherenditen steigen",
+      "text": "Bank-of-Japan-Gouverneur Kazuo Ueda hat am Montag in Nagoya gesagt, die Notenbank werde 'angemessene' Entscheidungen treffen, ausdrücklich auch auf der nächsten Sitzung am 17. und 18. Dezember. Märkte werten das als nahezu sicheres Signal für eine Anhebung des Leitzinses von 1,25 auf 1,5 Prozent; die Wahrscheinlichkeit dafür wird nun auf rund 87 Prozent geschätzt, zuvor etwa 70 Prozent. Ueda begründete das mit einer Kerninflation, die das 2-Prozent-Ziel inzwischen weitgehend erreicht habe, und warnte, der schwache Yen könne über teurere Importe die Preise stärker treiben als früher. Nach den Aussagen sprang die Rendite zehnjähriger japanischer Staatsanleihen nach oben, der Yen legte gegenüber dem Dollar zu, nachdem er zuvor bei rund 159 je Dollar gelegen hatte. Für Anleger weltweit ist das relevant, weil höhere Zinsen in Japan Kapitalflüsse aus Japan bremsen können – zumal auch die US-Notenbank am 9. Dezember mit großer Wahrscheinlichkeit die Zinsen erhöht.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-11-30"
+    },
+    {
+      "titel": "Rekord am Black Friday: US-Onlineumsatz steigt um 11 Prozent auf 13,1 Milliarden Dollar",
+      "text": "US-Verbraucher haben am Black Friday laut Adobe Analytics 13,1 Milliarden Dollar online ausgegeben, 11,1 Prozent mehr als im Vorjahr und mehr als die im September prognostizierten 12,9 Milliarden. Für den heutigen Cyber Monday erwartet Adobe einen Rekord von 15,1 Milliarden Dollar (plus 6,2 Prozent) – erstmals mehr als 15 Milliarden an einem einzigen Tag. Für die gesamte Cyber Week von Thanksgiving bis Cyber Monday rechnet Adobe mit 47,5 Milliarden Dollar, ein Plus von 7,4 Prozent; Ratenkauf-Angebote (Buy now, pay later) sollen in der Saison einen Rekord von 21,3 Milliarden erreichen. Die Zahlen sind ein wichtiger Gradmesser für die Konsumlaune trotz einer Inflation von 3,8 Prozent und erwarteter Zinserhöhungen. Für Handels- und Onlinewerte wie Amazon und große Einzelhändler gelten sie als erstes Signal für das wichtige Weihnachtsquartal.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-11-29"
+    }
+  ],
   "politik_stories": [
     {
-      "titel": "Rentenreform: Arbeitsminister Schweitzer legt Gesetzentwurf vor – Rente mit 63 bleibt, aber mit höheren Hürden",
-      "text": "Nachdem die SPD am Donnerstag noch das Unions-Angebot einer 'Respekt-Rente' abgelehnt hatte, hat Arbeitsminister Alexander Schweitzer (SPD) nun einen eigenen, in der Koalition nicht abgestimmten Gesetzentwurf vorgelegt. Die abschlagsfreie Rente nach 45 Beitragsjahren soll bleiben, aber an die steigende Regelaltersgrenze gekoppelt werden und frühestens zwei Jahre davor möglich sein. Zeiten von Arbeitslosigkeit, Minijobs, Krankheit und freiwillige Beiträge sollen nicht mehr angerechnet werden; laut Schweitzer könnten rund 27 Prozent derer, die heute früher abschlagsfrei gehen könnten, das künftig nicht mehr. Die vorzeitige Rente mit Abschlägen nach 35 Jahren soll ab Jahrgang 1968 erst mit 64 statt 63 möglich sein, außerdem sieht der Entwurf Vertrauensschutz und eine erste Grundlage für eine Kapitalrente vor. Kanzleramtschefin Nina Warken (CDU) betonte, es gebe darüber keine Verständigung; Unions-Mittelstand und Arbeitgeber kritisierten den Entwurf am Samstag als unzureichend und teuer, BDA-Hauptgeschäftsführer Steffen Kampeter sprach von einem 'vermurksten Versuch'. Die SPD-Fraktion will einen Kabinettsbeschluss noch vor Weihnachten und eine Verabschiedung im Bundestag im ersten Quartal 2027.",
-      "quelle": "Tagesschau",
-      "datum_artikel": "2026-11-28",
-      "land": "Deutschland"
-    },
-    {
-      "titel": "BSW-Parteitag in Dresden lehnt schärfere Abgrenzung zur AfD ab",
-      "text": "Auf dem Bundesparteitag des Bündnis Sahra Wagenknecht (BSW) in Dresden hat eine große Mehrheit der rund 600 Delegierten einen Antrag mehrerer Gründungsmitglieder abgelehnt, der eine klare Distanz zur AfD festschreiben sollte. Hinter dem Antrag standen unter anderem Vize-Vorsitzende Jessica Tatti, Sevim Dagdelen, Christian Leye und Klaus Ernst. Er hätte über Koalitionen hinaus auch jede formelle oder faktische Tolerierung, die Unterstützung einer AfD-geführten Regierung und dauerhafte Absprachen ausgeschlossen. Der Leitantrag der Parteispitze schließt nur Koalitionen mit der AfD aus und will Mehrheiten unabhängig davon durchsetzen, wer ihnen angehört. Hintergrund ist die parlamentarische Zusammenarbeit von BSW und AfD in Sachsen-Anhalt; Klaus Ernst hatte vorab mit Austritt gedroht, falls das BSW mit der AfD zusammenarbeitet. Laut Berichten folgten auf die Entscheidung erste Austritte, Namen wurden zunächst nicht bestätigt.",
-      "quelle": "Tagesschau",
-      "datum_artikel": "2026-11-28",
-      "land": "Deutschland"
-    },
-    {
-      "titel": "Israel: Netanyahu bietet Eisenkot an, in einer Einheitsregierung zuerst Premier zu werden",
-      "text": "Israels Ministerpräsident Benjamin Netanyahu hat am Samstag angeboten, in einer Einheitsregierung seinem Herausforderer Gadi Eisenkot die erste Amtszeit als Regierungschef zu überlassen und selbst stellvertretender (alternierender) Premier zu werden. Präsident Herzog hatte Eisenkot nach der Wahl vom 27. Oktober, die kein klares Ergebnis brachte, mit der Regierungsbildung beauftragt. Netanyahu begründete den Schritt mit der Sicherheitslage, die ihn verpflichte, vom Grundsatz abzurücken, dass die größte Partei den Regierungschef stellt, und forderte sofortige Verhandlungen. Oppositionsführer Yair Lapid wies das Angebot als durchsichtigen Trick zurück, Finanzminister Bezalel Smotrich nannte es ernst gemeint und bot sich als Garant an. Eisenkot hatte eine Regierung mit Netanyahu bisher skeptisch gesehen; als Hindernis gilt die gescheiterte Rotation zwischen Netanyahu und Benny Gantz im Jahr 2020. Beide wollten sich am Sonntag erneut treffen.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-11-28",
+      "titel": "Machtwechsel in Spanien: Konservative gewinnen Wahl, Sánchez räumt Niederlage ein",
+      "text": "Bei der spanischen Parlamentswahl am Sonntag ist die konservative Volkspartei PP von Alberto Núñez Feijóo stärkste Kraft geworden. Laut Zahlen des Innenministeriums kommt die PP auf 132 der 350 Sitze, die rechtspopulistische Vox auf 52 – zusammen 184 und damit eine Mehrheit; die sozialistische PSOE von Ministerpräsident Pedro Sánchez erhielt 116 Sitze. Sánchez räumte nach acht Jahren an der Regierung seine Niederlage ein, die PP beansprucht das Amt des Regierungschefs für Feijóo. Da die PP allein keine Mehrheit hat, ist sie auf Vox angewiesen, die mit rund 16 Prozent der Stimmen als großer Wahlgewinner gilt. Offen ist, ob Vox erstmals in eine spanische Regierung eintritt oder eine PP-Minderheitsregierung von außen stützt. US-Präsident Trump und Italiens Regierungschefin Meloni gratulierten Feijóo; mit Spanien wechselt eine der größten EU-Volkswirtschaften ins konservative Lager.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-11-30",
       "land": "International"
+    },
+    {
+      "titel": "Demokraten wählen am Dienstag ihren Senatsführer: Van Hollen fordert Schumer heraus",
+      "text": "Die Demokraten im US-Senat stimmen am Dienstag, 1. Dezember, in geheimer Wahl darüber ab, wer sie ab Januar als Mehrheitsführer anführt: Amtsinhaber Chuck Schumer oder Herausforderer Chris Van Hollen aus Maryland. Es ist die erste Kampfabstimmung um diesen Posten seit 1994. Nach einer Zählung vom Wochenende unterstützen 17 Senatoren öffentlich Schumer, 7 Van Hollen, 2 lehnen Schumer ab, ohne sich festzulegen – 29 haben sich nicht öffentlich positioniert. Van Hollen trat am Sonntag in Fernseh-Talkshows auf und warf Schumers Lager vor, falsche Unterstützerzahlen zu verbreiten; Schumer sagt, er habe die nötigen Stimmen, was öffentlich nicht belegt ist. Der Gewinner wird nach dem Wahlsieg der Demokraten bei den Zwischenwahlen ab Januar die Tagesordnung im Senat bestimmen – und damit, welche Gesetze und Personalvorschläge von Präsident Trump überhaupt zur Abstimmung kommen.",
+      "quelle": "The Hill",
+      "datum_artikel": "2026-11-29",
+      "land": "USA"
+    },
+    {
+      "titel": "Kongress zurück aus der Pause: Ohne Einigung droht ab 12. Dezember der nächste Shutdown",
+      "text": "Der US-Kongress kehrt am Montag aus der Thanksgiving-Pause zurück und hat weniger als zwei Wochen, um einen Stillstand der Regierung zu verhindern: Die aktuelle Übergangsfinanzierung läuft am 11. Dezember aus. Eine Einigung gibt es noch nicht; die Haushälter beider Kammern gehen davon aus, dass erneut eine kurzfristige Verlängerung nötig wird. Streitpunkt ist vor allem der Iran-Krieg: Progressive Demokraten wollen eine Verlängerung nur mittragen, wenn sie Vorgaben zur Beendigung des Krieges enthält, Schumer hat diese Bedingung bisher nicht unterstützt. Bei den Republikanern ist zudem Trumps Wunsch nach 350 Milliarden Dollar zusätzlich für Verteidigung umstritten. Das Repräsentantenhaus hat bisher erst 3 der 12 Haushaltsgesetze verabschiedet, der Senat keines. Ohne Einigung wäre es der vierte Shutdown in Trumps zweiter Amtszeit; am 11. Dezember laufen zudem die Programme für Verkehrsinfrastruktur und die staatliche Hochwasserversicherung aus.",
+      "quelle": "The Hill",
+      "datum_artikel": "2026-11-29",
+      "land": "USA"
     }
   ]
 }
