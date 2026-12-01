@@ -1,63 +1,75 @@
 {
-  "datum": "Montag, 30. November 2026",
-  "generiert": "2026-11-30",
+  "datum": "Dienstag, 1. Dezember 2026",
+  "generiert": "2026-12-01",
   "ki_stories": [
     {
-      "titel": "Trump: Börsenaufsicht SEC soll 'Super Intelligence' statt 'KI' zur Pflicht machen",
-      "text": "US-Präsident Donald Trump hat am Samstag auf Truth Social angekündigt, SEC-Chef Paul Atkins werde den Begriff 'Super Intelligence' (SI) anstelle von 'Artificial Intelligence' bald verbindlich machen. Auslöser war Kritik an Fox-News-Moderatorin Shannon Bream, die weiterhin von künstlicher Intelligenz spricht; auch das Wall Street Journal nannte Trump als Verweigerer der neuen Sprachregelung. Bisher gilt der Begriffswechsel nur für Bundesbehörden – Grundlage ist ein Dekret vom September. Die SEC hat keine entsprechende Regel angekündigt und sich nicht geäußert, Trump nannte weder Zeitpunkt noch Umsetzungsweg. Fachleute weisen darauf hin, dass die SEC Kapitalmärkte und nicht Fernsehsender beaufsichtigt; eine Pflicht für börsennotierte Unternehmen, in ihren Pflichtmitteilungen 'SI' zu schreiben, würde wohl mit dem Verbot erzwungener Rede im ersten Verfassungszusatz kollidieren. Moderatorin Bream sprach in ihrer Sonntagssendung weiter von 'artificial intelligence'.",
+      "titel": "Anthropic verschiebt Training seines nächsten Modells – Amodei und Altman fordern Grenzen für Super-KI",
+      "text": "Nachdem vergangene Woche Insider vor zu gefährlichen Modellen gewarnt hatten, folgt nun ein konkreter Schritt: Anthropic-Chef Dario Amodei hat am Montag angekündigt, das Vortraining (Pretraining) seines nächsten KI-Modells um mindestens sechs Wochen zu verschieben – von November auf Januar –, um die Sicherheitsvorkehrungen zu verstärken. Damit folgt Anthropic ähnlichen Verzögerungen beim Rivalen OpenAI. Amodei fordert zudem, dass die US-Regierung per Gesetz die Befugnis erhält, die Entwicklung fortgeschrittener KI aus Sicherheitsgründen vorübergehend zu stoppen. Außerdem unterstützt er schärfere Chip-Exportregeln, darunter ein 18-monatiges Verkaufsverbot für NVIDIAs Blackwell-Chips nach China. Wenige Stunden später schrieben OpenAI-Chef Sam Altman und Mitgründer Greg Brockman in einem Essay, es brauche 'Grenzen dafür, wie leistungsfähig Superintelligenz im Vergleich zu Menschen wird' – anders als Amodei schlagen sie aber keine staatliche Durchsetzung vor.",
       "quelle": "Bloomberg",
-      "datum_artikel": "2026-11-28"
+      "datum_artikel": "2026-11-30"
+    },
+    {
+      "titel": "Claude findet theoretische Schwachstelle in neuer Post-Quanten-Verschlüsselung",
+      "text": "Anthropic hat mathematische Ergebnisse veröffentlicht, bei denen seine KI einen theoretischen Quanten-Angriff auf sogenannte Gitter-Kryptografie (lattice cryptography) gefunden hat. Betroffen sind die neuen US-Standards ML-KEM und ML-DSA, die eigentlich Daten auch vor künftigen Quantencomputern schützen sollen. Eine unabhängige Prüfgruppe aus 21 Kryptografen bestätigt, dass das Ergebnis echt ist, der Angriff aber weit mehr Rechenaufwand bräuchte als bisher bekannte Methoden und heute völlig unpraktikabel ist. Anthropic selbst betont, es gebe keine Folgen für heutige Sicherheitssysteme, und rät Unternehmen, die Umstellung auf Post-Quanten-Standards fortzusetzen. Die Prüfer erwarten allerdings, dass Forscher den Angriff weiter verbessern – das Thema dürfte die Debatte um die Fähigkeiten neuester KI-Modelle weiter anheizen.",
+      "quelle": "NPR",
+      "datum_artikel": "2026-11-30"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Größte Fusion der Geschichte rückt näher: SpaceX und Tesla verhandeln über Zusammenschluss per Aktientausch",
-      "text": "SpaceX und Tesla stehen laut Wall Street Journal kurz vor einer Einigung auf eine Fusion, die vollständig in Aktien bezahlt würde. Eine Vereinbarung könnte bis Jahresende oder kurz danach stehen, die Gespräche könnten sich aber auch noch hinziehen. Hauptstreitpunkt ist das Umtauschverhältnis, also wie viele SpaceX-Aktien Tesla-Aktionäre pro Tesla-Aktie bekommen; Berichten zufolge könnten Tesla-Aktionäre einen Aufschlag von 20 Prozent oder mehr fordern. Elon Musk hatte im Oktober bestätigt, dass beide Verwaltungsräte Sonderausschüsse gebildet haben; da er beide Firmen führt, verhandelt er laut Berichten nicht selbst mit. Musk kontrolliert rund 82 bis 84 Prozent der Stimmrechte bei SpaceX, aber nur etwa 20 Prozent bei Tesla, und könnte im fusionierten Konzern Schätzungen zufolge über 70 Prozent der Stimmen halten. Der kombinierte Wert wird auf rund 3,4 Billionen Dollar geschätzt; Tesla braucht für den Deal die Zustimmung von 50 Prozent aller Aktien, nicht nur der abstimmenden.",
-      "quelle": "Wall Street Journal",
-      "datum_artikel": "2026-11-29",
-      "unternehmen": "SpaceX / Tesla"
+      "titel": "Vor Huangs Kongress-Auftritt: NVIDIA macht Chip-Ortung für ausländische Cloud-Anbieter zur Pflicht",
+      "text": "Kurz bevor NVIDIA-Chef Jensen Huang diese Woche im Kongress zum Chip-Schmuggel nach China aussagen muss, hat der Konzern am Montag neue Kontrollen angekündigt. Kleinere Cloud-Anbieter außerhalb der USA, die NVIDIA-Rechenleistung vermieten (sogenannte Neoclouds), müssen künftig das Werkzeug Fleet Intelligence einsetzen, mit dem sich Identität und Standort der Chips für Prüfungen des US-Handelsministeriums nachweisen lassen. Zusätzlich schafft NVIDIA den Posten eines Chief Compliance Officers, der direkt an Vorstandschef und Aufsichtsrat berichtet, sowie einen Vizepräsidenten für globale Aufklärung und nationale Sicherheit; der Sicherheitschef berichtet künftig direkt an Huang. Ziel ist es, sicherzustellen, dass Chips nicht in gesperrten Ländern landen oder von dort ferngesteuert genutzt werden. Kosten, Zeitplan und die Zahl betroffener Kunden nannte NVIDIA nicht.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-11-30",
+      "unternehmen": "NVIDIA"
     },
     {
-      "titel": "Diese Woche im Kongress: NVIDIA-Chef Huang muss zu Chip-Schmuggel nach China aussagen",
-      "text": "Nachdem der Kongress vergangene Woche eine Befragung angekündigt hatte, steht nun der konkrete Ablauf fest: Jensen Huang stellt sich am Dienstag protokollierten Befragungen durch drei Ausschüsse des Repräsentantenhauses, am Donnerstag folgt eine öffentliche Anhörung im Bankenausschuss des Senats. Laut Berichten soll NVIDIA-Chefjurist Tim Teter ebenfalls aussagen. Abgeordnete beider Parteien wollen wissen, wie NVIDIA-Chips trotz Exportverbots nach China gelangten, welche Verbindungen Huang zum Singapurer Rechenzentrumsbetreiber Megaspeed hat und welche Rolle seine Beziehung zu einer Frau spielt, die US-Behörden der Spionage für China verdächtigen. Huang war erst im November nach einem Rücktritt auf Druck von Präsident Trump als Chef zurückgeholt worden. Die Ratingagentur S&P hat NVIDIAs AA-Bonität bereits wegen Governance-Sorgen unter Beobachtung gestellt; Aussagen in den Anhörungen könnten Kurs und Kreditwürdigkeit weiter beeinflussen.",
-      "quelle": "Washington Post",
+      "titel": "Angriff auf NVIDIA: Amazon will eigene KI-Chips an fremde Rechenzentren verkaufen",
+      "text": "Amazon baut laut einem Interview mit Chip-Chef Peter DeSantis ein Geschäft auf, um seine selbst entwickelten Trainium-KI-Chips auch an andere Firmen für deren eigene Rechenzentren zu verkaufen – bisher gibt es sie nur in der Amazon-Cloud AWS. Zunächst sollen komplette, einsatzbereite Trainium-Systeme verkauft werden, die Auslieferung soll Ende 2027 beginnen; getestet werden die Chips bereits in Rechenzentren, die AWS nicht selbst gebaut hat. Damit tritt Amazon direkt gegen Marktführer NVIDIA an. Als größte Hürden gelten knappe Fertigungskapazitäten beim Chipfertiger TSMC und die Frage, ob Kunden der Amazon-Software vertrauen. Käufer und Preise nannte Amazon noch nicht; die Branchenkonferenz re:Invent läuft seit Montag in Las Vegas, AWS-Chef Matt Garman hält heute die Hauptrede.",
+      "quelle": "Bloomberg",
       "datum_artikel": "2026-11-29",
-      "unternehmen": "NVIDIA"
+      "unternehmen": "Amazon"
+    },
+    {
+      "titel": "Starlink im Iran-Krieg: SpaceX bestreitet Bericht, Trump hält Nutzung durch Iran für möglich",
+      "text": "Die Washington Post hatte berichtet, dass der Iran während des Krieges SpaceX' Satelliten-Internet Starlink genutzt habe; Elon Musk sei laut zwei Insidern über zwei Fälle unerlaubter Nutzung im März wütend gewesen. SpaceX erklärt, man habe der Zeitung schon vor Wochen mitgeteilt, dass die Geschichte falsch sei, und fordert eine Richtigstellung und Entschuldigung. Präsident Trump sagte am Montag auf Nachfrage, es sei 'möglich', dass der Iran Starlink verwendet habe. Irans Außenamtssprecher Esmaeil Baqaei bezeichnete beschlagnahmte Starlink-Geräte als 'rechtmäßige Kriegsbeute', die die USA ins Land geschmuggelt hätten, um Unruhe zu stiften. Für SpaceX ist das Thema heikel, weil das Unternehmen eng mit dem Pentagon zusammenarbeitet und gerade über einen Zusammenschluss mit Tesla verhandelt.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-11-30",
+      "unternehmen": "SpaceX"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Japans Notenbankchef Ueda signalisiert Zinserhöhung im Dezember – Yen und Anleiherenditen steigen",
-      "text": "Bank-of-Japan-Gouverneur Kazuo Ueda hat am Montag in Nagoya gesagt, die Notenbank werde 'angemessene' Entscheidungen treffen, ausdrücklich auch auf der nächsten Sitzung am 17. und 18. Dezember. Märkte werten das als nahezu sicheres Signal für eine Anhebung des Leitzinses von 1,25 auf 1,5 Prozent; die Wahrscheinlichkeit dafür wird nun auf rund 87 Prozent geschätzt, zuvor etwa 70 Prozent. Ueda begründete das mit einer Kerninflation, die das 2-Prozent-Ziel inzwischen weitgehend erreicht habe, und warnte, der schwache Yen könne über teurere Importe die Preise stärker treiben als früher. Nach den Aussagen sprang die Rendite zehnjähriger japanischer Staatsanleihen nach oben, der Yen legte gegenüber dem Dollar zu, nachdem er zuvor bei rund 159 je Dollar gelegen hatte. Für Anleger weltweit ist das relevant, weil höhere Zinsen in Japan Kapitalflüsse aus Japan bremsen können – zumal auch die US-Notenbank am 9. Dezember mit großer Wahrscheinlichkeit die Zinsen erhöht.",
-      "quelle": "Reuters",
+      "titel": "Krebsmittel schlägt Keytruda: Summit-Therapeutics-Aktie fast verdoppelt",
+      "text": "Die Aktie des US-Biotechunternehmens Summit Therapeutics ist am Montag um rund 92 Prozent auf 20,41 Dollar gestiegen – bei mehr als achtfachem Handelsvolumen. Auslöser: In einer weltweiten Phase-3-Studie bei fortgeschrittenem Lungenkrebs hielt Summits Wirkstoff Ivonescimab (zusammen mit Chemotherapie) Tumore länger in Schach als Mercks Kassenschlager Keytruda plus Chemo; das Risiko für Fortschreiten der Krankheit oder Tod sank um 30 Prozent. Es ist die erste globale Studie dieser Art, die einen statistisch signifikanten Vorteil gegenüber Keytruda zeigt. Einschränkungen: Die Daten zum Gesamtüberleben zeigen bisher nur einen frühen positiven Trend, und schwere Nebenwirkungen traten häufiger auf. Wenige Wochen zuvor hatte die US-Arzneimittelbehörde FDA den Wirkstoff für eine andere Patientengruppe noch abgelehnt.",
+      "quelle": "CNBC",
       "datum_artikel": "2026-11-30"
     },
     {
-      "titel": "Rekord am Black Friday: US-Onlineumsatz steigt um 11 Prozent auf 13,1 Milliarden Dollar",
-      "text": "US-Verbraucher haben am Black Friday laut Adobe Analytics 13,1 Milliarden Dollar online ausgegeben, 11,1 Prozent mehr als im Vorjahr und mehr als die im September prognostizierten 12,9 Milliarden. Für den heutigen Cyber Monday erwartet Adobe einen Rekord von 15,1 Milliarden Dollar (plus 6,2 Prozent) – erstmals mehr als 15 Milliarden an einem einzigen Tag. Für die gesamte Cyber Week von Thanksgiving bis Cyber Monday rechnet Adobe mit 47,5 Milliarden Dollar, ein Plus von 7,4 Prozent; Ratenkauf-Angebote (Buy now, pay later) sollen in der Saison einen Rekord von 21,3 Milliarden erreichen. Die Zahlen sind ein wichtiger Gradmesser für die Konsumlaune trotz einer Inflation von 3,8 Prozent und erwarteter Zinserhöhungen. Für Handels- und Onlinewerte wie Amazon und große Einzelhändler gelten sie als erstes Signal für das wichtige Weihnachtsquartal.",
-      "quelle": "Washington Post",
-      "datum_artikel": "2026-11-29"
+      "titel": "Schlechtester November seit 2008 – trotz kräftiger KI-Erholung am letzten Handelstag",
+      "text": "S&P 500 und Nasdaq haben den schlechtesten November seit der Finanzkrise 2008 hinter sich, obwohl KI-Werte am letzten Handelstag des Monats kräftig zulegten. Am Montag stieg der Nasdaq um rund 1,4 Prozent, der S&P 500 um etwa 0,6 Prozent, der Dow Jones blieb nahezu unverändert. Die frisch an die Börse gegangene Anthropic-Aktie sprang um rund 16 Prozent auf etwa 106 Dollar, Alphabet gewann 7,35 Prozent auf 295,16 Dollar; auch Palo Alto Networks, Cloudflare und Seagate legten zweistellig zu. Im Blick der Anleger stehen nun die US-Arbeitsmarktdaten dieser Woche und die Fed-Sitzung am 9. Dezember, bei der Händler fest mit einer Zinserhöhung rechnen.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-11-30"
+    },
+    {
+      "titel": "Inflation in Deutschland sinkt im November auf 2,6 Prozent – Ökonomen warnen vor Anstieg nach Tankrabatt",
+      "text": "Die Verbraucherpreise in Deutschland lagen im November laut erster Schätzung des Statistischen Bundesamts um 2,6 Prozent über dem Vorjahresniveau, nach 2,8 Prozent im Oktober und 3,3 Prozent im September. Gegenüber dem Vormonat fielen die Preise sogar um 0,5 Prozent. Haupttreiber der Entspannung ist Energie: Der Preisanstieg dort schwächte sich auf 9,6 Prozent ab (Oktober: 12,7 Prozent). Die Kerninflation ohne Energie und Lebensmittel stieg dagegen leicht von 2,1 auf 2,2 Prozent; der für die EZB maßgebliche EU-Vergleichswert liegt bei 2,7 Prozent. Commerzbank-Chefvolkswirt Jörg Krämer warnt, dass die Rate nach dem Auslaufen des Tankrabatts zum Jahreswechsel wieder über 3 Prozent steigen könnte; endgültige Zahlen folgen am 10. Dezember.",
+      "quelle": "Statistisches Bundesamt",
+      "datum_artikel": "2026-11-30"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Machtwechsel in Spanien: Konservative gewinnen Wahl, Sánchez räumt Niederlage ein",
-      "text": "Bei der spanischen Parlamentswahl am Sonntag ist die konservative Volkspartei PP von Alberto Núñez Feijóo stärkste Kraft geworden. Laut Zahlen des Innenministeriums kommt die PP auf 132 der 350 Sitze, die rechtspopulistische Vox auf 52 – zusammen 184 und damit eine Mehrheit; die sozialistische PSOE von Ministerpräsident Pedro Sánchez erhielt 116 Sitze. Sánchez räumte nach acht Jahren an der Regierung seine Niederlage ein, die PP beansprucht das Amt des Regierungschefs für Feijóo. Da die PP allein keine Mehrheit hat, ist sie auf Vox angewiesen, die mit rund 16 Prozent der Stimmen als großer Wahlgewinner gilt. Offen ist, ob Vox erstmals in eine spanische Regierung eintritt oder eine PP-Minderheitsregierung von außen stützt. US-Präsident Trump und Italiens Regierungschefin Meloni gratulierten Feijóo; mit Spanien wechselt eine der größten EU-Volkswirtschaften ins konservative Lager.",
-      "quelle": "CNBC",
+      "titel": "Trump bremst Israel: Keine neuen Angriffe auf Iran, bevor neue Regierung steht",
+      "text": "US-Präsident Donald Trump hat Israel laut einem Bericht des Nachrichtenportals Axios aufgefordert, mit neuen Angriffen auf den Iran zu warten, bis in Israel eine neue Regierung im Amt ist. Trump sagte, er halte neue Schläge erst für sinnvoll, wenn es eine stabile israelische Regierung mit klarem Mandat gebe. Zugleich äußerte er Zweifel an angeblichen Chemiewaffen-Fähigkeiten Teherans, die Premier Benjamin Netanyahu als Argument für Angriffe anführt. Hintergrund ist die politische Lage in Israel, wo derzeit über eine neue Regierung verhandelt wird – Netanyahu hatte zuletzt Oppositionspolitiker Gadi Eisenkot eine Einheitsregierung angeboten. Zum Kriegsende hatte Trump an Thanksgiving gesagt, der Krieg werde enden, 'wann immer ich es will'.",
+      "quelle": "Bloomberg",
       "datum_artikel": "2026-11-30",
-      "land": "International"
-    },
-    {
-      "titel": "Demokraten wählen am Dienstag ihren Senatsführer: Van Hollen fordert Schumer heraus",
-      "text": "Die Demokraten im US-Senat stimmen am Dienstag, 1. Dezember, in geheimer Wahl darüber ab, wer sie ab Januar als Mehrheitsführer anführt: Amtsinhaber Chuck Schumer oder Herausforderer Chris Van Hollen aus Maryland. Es ist die erste Kampfabstimmung um diesen Posten seit 1994. Nach einer Zählung vom Wochenende unterstützen 17 Senatoren öffentlich Schumer, 7 Van Hollen, 2 lehnen Schumer ab, ohne sich festzulegen – 29 haben sich nicht öffentlich positioniert. Van Hollen trat am Sonntag in Fernseh-Talkshows auf und warf Schumers Lager vor, falsche Unterstützerzahlen zu verbreiten; Schumer sagt, er habe die nötigen Stimmen, was öffentlich nicht belegt ist. Der Gewinner wird nach dem Wahlsieg der Demokraten bei den Zwischenwahlen ab Januar die Tagesordnung im Senat bestimmen – und damit, welche Gesetze und Personalvorschläge von Präsident Trump überhaupt zur Abstimmung kommen.",
-      "quelle": "The Hill",
-      "datum_artikel": "2026-11-29",
       "land": "USA"
     },
     {
-      "titel": "Kongress zurück aus der Pause: Ohne Einigung droht ab 12. Dezember der nächste Shutdown",
-      "text": "Der US-Kongress kehrt am Montag aus der Thanksgiving-Pause zurück und hat weniger als zwei Wochen, um einen Stillstand der Regierung zu verhindern: Die aktuelle Übergangsfinanzierung läuft am 11. Dezember aus. Eine Einigung gibt es noch nicht; die Haushälter beider Kammern gehen davon aus, dass erneut eine kurzfristige Verlängerung nötig wird. Streitpunkt ist vor allem der Iran-Krieg: Progressive Demokraten wollen eine Verlängerung nur mittragen, wenn sie Vorgaben zur Beendigung des Krieges enthält, Schumer hat diese Bedingung bisher nicht unterstützt. Bei den Republikanern ist zudem Trumps Wunsch nach 350 Milliarden Dollar zusätzlich für Verteidigung umstritten. Das Repräsentantenhaus hat bisher erst 3 der 12 Haushaltsgesetze verabschiedet, der Senat keines. Ohne Einigung wäre es der vierte Shutdown in Trumps zweiter Amtszeit; am 11. Dezember laufen zudem die Programme für Verkehrsinfrastruktur und die staatliche Hochwasserversicherung aus.",
-      "quelle": "The Hill",
+      "titel": "Ukraine: Trump nennt Selenskyjs Angebot zum Einfrieren der Front einen 'Fortschritt'",
+      "text": "Der ukrainische Präsident Wolodymyr Selenskyj hat erklärt, die Ukraine sei bereit, die Kämpfe entlang der aktuellen Frontlinie einzustellen, um Friedensgespräche zu beginnen. US-Präsident Donald Trump bezeichnete das am Wochenende auf Nachfrage als Fortschritt. Ob Selenskyj zum G20-Gipfel eingeladen wird, ließ Trump offen ('Wir werden sehen'). Der US-Gesandte Jared Kushner sagte, die Gespräche kämen voran und Moskau sei bereit, verlässliche Sicherheitsgarantien für die Ukraine zu akzeptieren; Selenskyj warnte dagegen, Russland fordere zusätzlich rund 6.000 Quadratkilometer Gebiet. Sollte bis Jahresende keine akzeptable Lösung stehen, will sich Selenskyj im Januar an den neuen US-Kongress wenden und mehr Militärhilfe sowie schärfere Sanktionen fordern.",
+      "quelle": "Radio Free Europe",
       "datum_artikel": "2026-11-29",
       "land": "USA"
     }
