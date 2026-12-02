@@ -1228,8 +1228,11 @@
     pickVoice() {
       const voices = speechSynthesis.getVoices().filter(v => /^de([-_]|$)/i.test(v.lang));
       if (!voices.length) { this.voice = null; return; }
+      // Name + interne Kennung prüfen: Die Bezeichnung der besseren Stimmen hängt
+      // von der Systemsprache ab (z. B. 'erweitert', 'mejorada', 'enhanced').
       const score = v =>
-        (/premium|erweitert|enhanced|natural|neural/i.test(v.name) ? 4 : 0) +
+        (/premium|prémium|erweitert|enhanced|mejorad|améliorée|natural|neural/i.test(v.name + ' ' + (v.voiceURI || '')) ? 4 : 0) -
+        (/compact/i.test(v.voiceURI || '') ? 1 : 0) +
         (/^de[-_]DE/i.test(v.lang) ? 2 : 0) +
         (/anna|helena|petra|markus|yannick|katja|conrad/i.test(v.name) ? 1 : 0) +
         (v.localService ? 1 : 0);
