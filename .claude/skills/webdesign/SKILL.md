@@ -23,8 +23,13 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
   Inline-Script gesetzt. Umschalter = kleiner Rund-Knopf oben rechts
   (`#theme-toggle`, Mond/Sonne). `<meta name="theme-color">` wird mitgeschaltet
   (`#eef0f4` hell / `#0b0e15` dunkel).
+- **Design System in Claude:** „NewsRadar - Prisma-Glas“
+  (https://claude.ai/artifact/DyhVKbzRTZAkth19ceDNRW) enthält dieselben Werte
+  als Tokens plus 19 Bausteine (dort mit Präfix `nr-` in den Klassennamen).
+  Wer Farben, Schriften oder Abstände hier ändert, passt dort `tokens.json`
+  mit an – und umgekehrt.
 - **Spektrum = Rubrik-Farben** (je Theme eigene Werte, hell dunkler für
-  Kontrast): `--c-teal` Börse & Gold, `--c-blue` Unternehmen, `--c-violet`
+  Kontrast; alle Textfarben erreichen ≥ 4,5:1 auf Hintergrund und Glas): `--c-teal` Börse & Gold, `--c-blue` Unternehmen, `--c-violet`
   KI-Branche, `--c-rose` Politik, `--c-green` Rex + „Heute". Aliase
   `--cat-ki` usw. `--spectrum` = Verlauf in Rubrik-Reihenfolge. Pro Section
   wird `--accent` gesetzt, Karten/Icons erben die Farbe.
