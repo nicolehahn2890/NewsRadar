@@ -1,76 +1,90 @@
 {
-  "datum": "Dienstag, 1. Dezember 2026",
-  "generiert": "2026-12-01",
+  "datum": "Mittwoch, 2. Dezember 2026",
+  "generiert": "2026-12-02",
   "ki_stories": [
     {
-      "titel": "Anthropic verschiebt Training seines nächsten Modells – Amodei und Altman fordern Grenzen für Super-KI",
-      "text": "Nachdem vergangene Woche Insider vor zu gefährlichen Modellen gewarnt hatten, folgt nun ein konkreter Schritt: Anthropic-Chef Dario Amodei hat am Montag angekündigt, das Vortraining (Pretraining) seines nächsten KI-Modells um mindestens sechs Wochen zu verschieben – von November auf Januar –, um die Sicherheitsvorkehrungen zu verstärken. Damit folgt Anthropic ähnlichen Verzögerungen beim Rivalen OpenAI. Amodei fordert zudem, dass die US-Regierung per Gesetz die Befugnis erhält, die Entwicklung fortgeschrittener KI aus Sicherheitsgründen vorübergehend zu stoppen. Außerdem unterstützt er schärfere Chip-Exportregeln, darunter ein 18-monatiges Verkaufsverbot für NVIDIAs Blackwell-Chips nach China. Wenige Stunden später schrieben OpenAI-Chef Sam Altman und Mitgründer Greg Brockman in einem Essay, es brauche 'Grenzen dafür, wie leistungsfähig Superintelligenz im Vergleich zu Menschen wird' – anders als Amodei schlagen sie aber keine staatliche Durchsetzung vor.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-11-30"
+      "titel": "Amazon veröffentlicht Ergo – eigenes offenes KI-Modell mit 1,1 Billionen Parametern",
+      "text": "Amazon hat auf seiner Cloud-Konferenz re:Invent in Las Vegas mit Ergo sein erstes eigenes Open-Weight-Modell vorgestellt. Das heißt: Die Modellgewichte kann jeder bei Hugging Face herunterladen und selbst betreiben. Ergo ist ein Mixture-of-Experts-Modell mit 1,1 Billionen Parametern und auf Programmieren und KI-Agenten ausgelegt. Über Amazons Plattform Bedrock kostet es 1 Dollar pro Million Eingabe-Tokens und 3 Dollar pro Million Ausgabe-Tokens und läuft dort auf Amazons eigenen Trainium3-Chips. Amazon positioniert Ergo ausdrücklich als US-Alternative zu chinesischen Open-Source-Modellen, weil Washington erwägt, deren Einsatz in US-Unternehmen einzuschränken. Laut Amazons eigenen Tests ist Ergo bei sieben Programmier-Benchmarks das beste US-Open-Weight-Modell; unabhängige Messungen gibt es noch nicht. Die Lizenz ist nicht völlig frei: Kommerzielle Nutzung muss Amazons Nutzungsrichtlinien einhalten.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-12-01"
     },
     {
-      "titel": "Claude findet theoretische Schwachstelle in neuer Post-Quanten-Verschlüsselung",
-      "text": "Anthropic hat mathematische Ergebnisse veröffentlicht, bei denen seine KI einen theoretischen Quanten-Angriff auf sogenannte Gitter-Kryptografie (lattice cryptography) gefunden hat. Betroffen sind die neuen US-Standards ML-KEM und ML-DSA, die eigentlich Daten auch vor künftigen Quantencomputern schützen sollen. Eine unabhängige Prüfgruppe aus 21 Kryptografen bestätigt, dass das Ergebnis echt ist, der Angriff aber weit mehr Rechenaufwand bräuchte als bisher bekannte Methoden und heute völlig unpraktikabel ist. Anthropic selbst betont, es gebe keine Folgen für heutige Sicherheitssysteme, und rät Unternehmen, die Umstellung auf Post-Quanten-Standards fortzusetzen. Die Prüfer erwarten allerdings, dass Forscher den Angriff weiter verbessern – das Thema dürfte die Debatte um die Fähigkeiten neuester KI-Modelle weiter anheizen.",
-      "quelle": "NPR",
-      "datum_artikel": "2026-11-30"
+      "titel": "NVIDIA kündigt offene Modellfamilie Nemotron 4 an und stellt Prüfwerkzeug für KI-Risiken vor",
+      "text": "NVIDIA hat auf seiner Konferenz GTC in Washington die neue offene Modellfamilie Nemotron 4 angekündigt. Das erste Modell, Nemotron 4 Super, soll Anfang 2027 erscheinen und vor allem für lang laufende Programmier- und Büro-Agenten gedacht sein; größere (Ultra) und kleinere (Lightning) Varianten folgen. NVIDIA verspricht bis zu fünfmal mehr Durchsatz, nannte aber keine Vergleichswerte und keine Parameterzahl. Schon in diesem Monat soll das kleinere Modell Nemotron 3.5 Decision mit 8 Milliarden Parametern erscheinen. Zusätzlich stellte NVIDIA mit Model Risk Bench ein Werkzeug vor, mit dem Unternehmen Sicherheitsrisiken von KI-Modellen vor dem Einsatz prüfen können. NVIDIA bezeichnet offene US-Modelle als strategisch wichtig für die amerikanische Führungsrolle – eine Botschaft, die mitten in die Washingtoner Debatte über chinesische Open-Source-Modelle zielt.",
+      "quelle": "SiliconANGLE",
+      "datum_artikel": "2026-12-01"
+    },
+    {
+      "titel": "Eltern verklagen Google: KI soll aus Schul-Produkten verschwinden",
+      "text": "Eine Gruppe von Eltern hat Google vor einem Bundesgericht in Texas verklagt, um den Einsatz von Googles KI an US-Schulen (Klassen 1 bis 12) einzuschränken. Die Kläger verlangen, dass Google sein KI-Modell Gemini aus seinen Bildungsprodukten entfernt – oder dass zumindest Schulen und Eltern selbst entscheiden dürfen, ob Schüler mit KI arbeiten. Hintergrund: Google hatte Anfang November angekündigt, Gemini für Schülerkonten standardmäßig abzuschalten, bis die Schulverwaltung es freigibt. KI-Funktionen in der Google-Suche bleiben für Schüler aber weiterhin aktiv. Die Klage ist eine der ersten, die sich gezielt gegen die Verbreitung von KI im Schulunterricht richtet, und könnte Vorbild für weitere Verfahren werden.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-01"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Vor Huangs Kongress-Auftritt: NVIDIA macht Chip-Ortung für ausländische Cloud-Anbieter zur Pflicht",
-      "text": "Kurz bevor NVIDIA-Chef Jensen Huang diese Woche im Kongress zum Chip-Schmuggel nach China aussagen muss, hat der Konzern am Montag neue Kontrollen angekündigt. Kleinere Cloud-Anbieter außerhalb der USA, die NVIDIA-Rechenleistung vermieten (sogenannte Neoclouds), müssen künftig das Werkzeug Fleet Intelligence einsetzen, mit dem sich Identität und Standort der Chips für Prüfungen des US-Handelsministeriums nachweisen lassen. Zusätzlich schafft NVIDIA den Posten eines Chief Compliance Officers, der direkt an Vorstandschef und Aufsichtsrat berichtet, sowie einen Vizepräsidenten für globale Aufklärung und nationale Sicherheit; der Sicherheitschef berichtet künftig direkt an Huang. Ziel ist es, sicherzustellen, dass Chips nicht in gesperrten Ländern landen oder von dort ferngesteuert genutzt werden. Kosten, Zeitplan und die Zahl betroffener Kunden nannte NVIDIA nicht.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-11-30",
+      "titel": "Warren Buffett ist tot – Berkshire-Legende stirbt mit 96 Jahren",
+      "text": "Berkshire Hathaway hat am Dienstag den Tod von Warren Buffett bekanntgegeben; er starb laut Mitteilung friedlich im Alter von 96 Jahren, eine Todesursache wurde nicht genannt. Buffett hatte Berkshire über sechs Jahrzehnte von einer kriselnden Textilfirma zu einem Konzern mit über 1 Billion Dollar Börsenwert gemacht und dabei eine jährliche Rendite von fast 20 Prozent erzielt – rund doppelt so viel wie der S&P 500. Die Konzernführung hatte er zum 1. Januar 2026 an Greg Abel übergeben und war seitdem Chairman Emeritus. Abel nannte ihn den größten Investor aller Zeiten. Sein Vermögen wird auf rund 157 bis 160 Milliarden Dollar geschätzt, der Großteil ist für wohltätige Zwecke bestimmt. Berkshire und die Familie wollen Buffett auf der nächsten Hauptversammlung im Frühjahr in Omaha würdigen.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-12-01",
+      "unternehmen": "Berkshire Hathaway"
+    },
+    {
+      "titel": "OpenAI kämpft um 20-Milliarden-Runde und verschiebt Börsengang auf 2027",
+      "text": "OpenAI hat laut Financial Times Mühe, eine Finanzierungsrunde über bis zu 20 Milliarden Dollar bei einer Bewertung von 1,25 Billionen Dollar abzuschließen. Die Runde wurde demnach bereits zweimal verkleinert: Im September hatte OpenAI noch 30 Milliarden Dollar bei mindestens 1,4 Billionen Dollar Bewertung angepeilt, und Investoren bekamen nun mehr Zeit für ihre Zusagen. Den geplanten Börsengang hat OpenAI in die erste Jahreshälfte 2027 verschoben. Als Gründe gelten der Börsengang von Konkurrent Anthropic, der unter den Erwartungen lag, die schwächeren Märkte und ein operativer Verlust von rund 13,5 Milliarden Dollar im letzten Quartal. OpenAI verwies dagegen auf das Wachstum: Der hochgerechnete Jahresumsatz sei im dritten Quartal um mehr als 70 Prozent gestiegen. Reuters konnte den Bericht zunächst nicht unabhängig bestätigen.",
+      "quelle": "Financial Times",
+      "datum_artikel": "2026-12-01",
+      "unternehmen": "OpenAI"
+    },
+    {
+      "titel": "Fast 12 Stunden Befragung: NVIDIA-Chef Huang bestreitet Weitergabe sensibler Daten",
+      "text": "Nachdem am Montag die Befragung angekündigt worden war, hat NVIDIA-Chef Jensen Huang am Dienstag fast zwölf Stunden hinter verschlossenen Türen vor dem Auswärtigen Ausschuss und dem China-Ausschuss des US-Repräsentantenhauses ausgesagt. Huang erklärte, er habe Alice Huang, einer mutmaßlichen chinesischen Spionin, mit der er eine Beziehung hatte, keine sensiblen oder vertraulichen Informationen gegeben und sie nicht für eine Spionin gehalten. NVIDIA sei überzeugt, dass weder er noch das Unternehmen die nationale Sicherheit gefährdet hätten. Ausschusschef Brian Mast warf Huang 'vorsätzliche Blindheit' gegenüber Sicherheitsrisiken vor. Demokraten kritisierten das nichtöffentliche Format; der unterlegene Senator Van Hollen will für eine Vorladung stimmen. Noch diese Woche ist eine öffentliche Anhörung vor dem Bankenausschuss des Senats geplant.",
+      "quelle": "NPR",
+      "datum_artikel": "2026-12-01",
       "unternehmen": "NVIDIA"
     },
     {
-      "titel": "Angriff auf NVIDIA: Amazon will eigene KI-Chips an fremde Rechenzentren verkaufen",
-      "text": "Amazon baut laut einem Interview mit Chip-Chef Peter DeSantis ein Geschäft auf, um seine selbst entwickelten Trainium-KI-Chips auch an andere Firmen für deren eigene Rechenzentren zu verkaufen – bisher gibt es sie nur in der Amazon-Cloud AWS. Zunächst sollen komplette, einsatzbereite Trainium-Systeme verkauft werden, die Auslieferung soll Ende 2027 beginnen; getestet werden die Chips bereits in Rechenzentren, die AWS nicht selbst gebaut hat. Damit tritt Amazon direkt gegen Marktführer NVIDIA an. Als größte Hürden gelten knappe Fertigungskapazitäten beim Chipfertiger TSMC und die Frage, ob Kunden der Amazon-Software vertrauen. Käufer und Preise nannte Amazon noch nicht; die Branchenkonferenz re:Invent läuft seit Montag in Las Vegas, AWS-Chef Matt Garman hält heute die Hauptrede.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-11-29",
-      "unternehmen": "Amazon"
-    },
-    {
-      "titel": "Starlink im Iran-Krieg: SpaceX bestreitet Bericht, Trump hält Nutzung durch Iran für möglich",
-      "text": "Die Washington Post hatte berichtet, dass der Iran während des Krieges SpaceX' Satelliten-Internet Starlink genutzt habe; Elon Musk sei laut zwei Insidern über zwei Fälle unerlaubter Nutzung im März wütend gewesen. SpaceX erklärt, man habe der Zeitung schon vor Wochen mitgeteilt, dass die Geschichte falsch sei, und fordert eine Richtigstellung und Entschuldigung. Präsident Trump sagte am Montag auf Nachfrage, es sei 'möglich', dass der Iran Starlink verwendet habe. Irans Außenamtssprecher Esmaeil Baqaei bezeichnete beschlagnahmte Starlink-Geräte als 'rechtmäßige Kriegsbeute', die die USA ins Land geschmuggelt hätten, um Unruhe zu stiften. Für SpaceX ist das Thema heikel, weil das Unternehmen eng mit dem Pentagon zusammenarbeitet und gerade über einen Zusammenschluss mit Tesla verhandelt.",
-      "quelle": "Washington Post",
+      "titel": "Aus Cursor wird Grok Build: SpaceX benennt seine Programmier-App um",
+      "text": "SpaceX hat die beliebte KI-Programmier-App Cursor in Grok Build umbenannt; die Umstellung ist bereits live. Die Cursor-Desktop-App heißt nun Grok Build, das bisherige Terminal-Werkzeug von xAI wird zum Begleitprodukt und nutzt künftig Cursors Agenten-Software. SpaceX hatte Cursor im August für 60 Milliarden Dollar übernommen, nachdem xAI selbst bereits in SpaceX aufgegangen war. Laut Mitgründer Michael Truell bleibt die freie Wahl des KI-Modells erhalten, also auch Modelle von Anthropic oder Google. Ab 7. Dezember müssen Nutzer in Slack und GitHub @Build statt @Cursor schreiben; bestehende Automatisierungen sollen weiterlaufen. Viele Entwickler reagierten verärgert auf den neuen Namen.",
+      "quelle": "Engadget",
       "datum_artikel": "2026-11-30",
       "unternehmen": "SpaceX"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Krebsmittel schlägt Keytruda: Summit-Therapeutics-Aktie fast verdoppelt",
-      "text": "Die Aktie des US-Biotechunternehmens Summit Therapeutics ist am Montag um rund 92 Prozent auf 20,41 Dollar gestiegen – bei mehr als achtfachem Handelsvolumen. Auslöser: In einer weltweiten Phase-3-Studie bei fortgeschrittenem Lungenkrebs hielt Summits Wirkstoff Ivonescimab (zusammen mit Chemotherapie) Tumore länger in Schach als Mercks Kassenschlager Keytruda plus Chemo; das Risiko für Fortschreiten der Krankheit oder Tod sank um 30 Prozent. Es ist die erste globale Studie dieser Art, die einen statistisch signifikanten Vorteil gegenüber Keytruda zeigt. Einschränkungen: Die Daten zum Gesamtüberleben zeigen bisher nur einen frühen positiven Trend, und schwere Nebenwirkungen traten häufiger auf. Wenige Wochen zuvor hatte die US-Arzneimittelbehörde FDA den Wirkstoff für eine andere Patientengruppe noch abgelehnt.",
-      "quelle": "CNBC",
-      "datum_artikel": "2026-11-30"
+      "titel": "Cerebras-Aktie springt um rund 26 Prozent nach Deal mit NVIDIA",
+      "text": "Die Aktie des KI-Chip-Herstellers Cerebras ist am Dienstag um rund 26 Prozent gestiegen, nachdem das Unternehmen eine mehrjährige Partnerschaft mit NVIDIA verkündet hatte. Die Idee: Bei KI-Anfragen verarbeiten NVIDIA-Grafikchips die Eingabe, während Cerebras-Systeme die Antwort erzeugen – das soll KI-Agenten deutlich schneller machen. Für Cerebras ist das eine Wende, denn die Aktie lag zuvor rund 46 Prozent unter dem Ausgabepreis von 185 Dollar beim Börsengang im Mai. Bisher galt Cerebras eher als Konkurrent von NVIDIA. Auch andere Cloud-Anbieter für KI wie CoreWeave und Nebius legten am Dienstag deutlich zu.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-01"
     },
     {
-      "titel": "Schlechtester November seit 2008 – trotz kräftiger KI-Erholung am letzten Handelstag",
-      "text": "S&P 500 und Nasdaq haben den schlechtesten November seit der Finanzkrise 2008 hinter sich, obwohl KI-Werte am letzten Handelstag des Monats kräftig zulegten. Am Montag stieg der Nasdaq um rund 1,4 Prozent, der S&P 500 um etwa 0,6 Prozent, der Dow Jones blieb nahezu unverändert. Die frisch an die Börse gegangene Anthropic-Aktie sprang um rund 16 Prozent auf etwa 106 Dollar, Alphabet gewann 7,35 Prozent auf 295,16 Dollar; auch Palo Alto Networks, Cloudflare und Seagate legten zweistellig zu. Im Blick der Anleger stehen nun die US-Arbeitsmarktdaten dieser Woche und die Fed-Sitzung am 9. Dezember, bei der Händler fest mit einer Zinserhöhung rechnen.",
+      "titel": "Bloom Energy steigt um 15 Prozent – SpaceX will Brennstoffzellen für Rechenzentrum in Texas",
+      "text": "Die Aktie von Bloom Energy ist am Dienstag um gut 15 Prozent auf rund 223 Dollar gestiegen. Auslöser war ein Bloomberg-Bericht, wonach SpaceX die Brennstoffzellen-Kraftwerke des Unternehmens nutzen will, um ein Supercomputer-Rechenzentrum an seinem Hauptstandort Starbase in Texas mit Strom zu versorgen. Laut Benzinga geht es um eine Leistung von rund 4,3 Gigawatt – das entspricht etwa vier großen Atomkraftwerken. Der Bericht zeigt, wie stark der Strombedarf von KI-Rechenzentren inzwischen Energie-Aktien antreibt, weil Stromnetze oft nicht schnell genug mitwachsen. Eine offizielle Bestätigung beider Unternehmen lag zunächst nicht vor.",
       "quelle": "Bloomberg",
-      "datum_artikel": "2026-11-30"
-    },
-    {
-      "titel": "Inflation in Deutschland sinkt im November auf 2,6 Prozent – Ökonomen warnen vor Anstieg nach Tankrabatt",
-      "text": "Die Verbraucherpreise in Deutschland lagen im November laut erster Schätzung des Statistischen Bundesamts um 2,6 Prozent über dem Vorjahresniveau, nach 2,8 Prozent im Oktober und 3,3 Prozent im September. Gegenüber dem Vormonat fielen die Preise sogar um 0,5 Prozent. Haupttreiber der Entspannung ist Energie: Der Preisanstieg dort schwächte sich auf 9,6 Prozent ab (Oktober: 12,7 Prozent). Die Kerninflation ohne Energie und Lebensmittel stieg dagegen leicht von 2,1 auf 2,2 Prozent; der für die EZB maßgebliche EU-Vergleichswert liegt bei 2,7 Prozent. Commerzbank-Chefvolkswirt Jörg Krämer warnt, dass die Rate nach dem Auslaufen des Tankrabatts zum Jahreswechsel wieder über 3 Prozent steigen könnte; endgültige Zahlen folgen am 10. Dezember.",
-      "quelle": "Statistisches Bundesamt",
-      "datum_artikel": "2026-11-30"
+      "datum_artikel": "2026-12-01"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Trump bremst Israel: Keine neuen Angriffe auf Iran, bevor neue Regierung steht",
-      "text": "US-Präsident Donald Trump hat Israel laut einem Bericht des Nachrichtenportals Axios aufgefordert, mit neuen Angriffen auf den Iran zu warten, bis in Israel eine neue Regierung im Amt ist. Trump sagte, er halte neue Schläge erst für sinnvoll, wenn es eine stabile israelische Regierung mit klarem Mandat gebe. Zugleich äußerte er Zweifel an angeblichen Chemiewaffen-Fähigkeiten Teherans, die Premier Benjamin Netanyahu als Argument für Angriffe anführt. Hintergrund ist die politische Lage in Israel, wo derzeit über eine neue Regierung verhandelt wird – Netanyahu hatte zuletzt Oppositionspolitiker Gadi Eisenkot eine Einheitsregierung angeboten. Zum Kriegsende hatte Trump an Thanksgiving gesagt, der Krieg werde enden, 'wann immer ich es will'.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-11-30",
+      "titel": "Rente nach 45 Beitragsjahren: Koalition einigt sich auf schrittweise Kürzung",
+      "text": "Nachdem Arbeitsminister Alexander Schweitzer am Wochenende seinen Gesetzentwurf vorgelegt hatte, haben sich Union und SPD laut Regierungskreisen auf einen Kompromiss zur früheren 'Rente mit 63' geeinigt. Wer 45 Beitragsjahre hat, kann heute zwei Jahre vor dem regulären Rentenalter ohne Abschläge in Rente gehen; dieser Zeitraum soll zwischen 2030 und 2047 schrittweise auf ein Jahr schrumpfen. Ein Vorschlag Schweitzers, Zeiten der Arbeitslosigkeit nicht mehr auf die 45 Jahre anzurechnen, wurde laut Spiegel verworfen. Die CDU argumentiert, die Änderung entlaste die Rentenkasse; die SPD wollte Menschen schützen, die früh zu arbeiten begonnen haben. Das gesamte Rentenpaket ist noch nicht fertig und muss erst in einen Gesetzentwurf gegossen und durchgerechnet werden. Das Kabinett könnte es am 9. oder 16. Dezember beschließen.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-01",
+      "land": "Deutschland"
+    },
+    {
+      "titel": "Schumer bleibt Chef der Senats-Demokraten – klarer Sieg gegen Van Hollen",
+      "text": "Chuck Schumer bleibt Anführer der Demokraten im US-Senat und wird damit im neuen Kongress Mehrheitsführer. Bei der internen Wahl am Dienstag erhielt er 38 Stimmen, sein Herausforderer Chris Van Hollen aus Maryland nur 12. Van Hollen hatte Schumer offen herausgefordert, nachdem es in der Partei Unmut über dessen Führungsstil gegeben hatte. Mit dem Ergebnis ist der parteiinterne Machtkampf vorerst entschieden. Schumer wird damit im neuen Senat die Tagesordnung bestimmen und ist der wichtigste Verhandlungspartner von Präsident Trump im Senat.",
+      "quelle": "The Hill",
+      "datum_artikel": "2026-12-01",
       "land": "USA"
     },
     {
-      "titel": "Ukraine: Trump nennt Selenskyjs Angebot zum Einfrieren der Front einen 'Fortschritt'",
-      "text": "Der ukrainische Präsident Wolodymyr Selenskyj hat erklärt, die Ukraine sei bereit, die Kämpfe entlang der aktuellen Frontlinie einzustellen, um Friedensgespräche zu beginnen. US-Präsident Donald Trump bezeichnete das am Wochenende auf Nachfrage als Fortschritt. Ob Selenskyj zum G20-Gipfel eingeladen wird, ließ Trump offen ('Wir werden sehen'). Der US-Gesandte Jared Kushner sagte, die Gespräche kämen voran und Moskau sei bereit, verlässliche Sicherheitsgarantien für die Ukraine zu akzeptieren; Selenskyj warnte dagegen, Russland fordere zusätzlich rund 6.000 Quadratkilometer Gebiet. Sollte bis Jahresende keine akzeptable Lösung stehen, will sich Selenskyj im Januar an den neuen US-Kongress wenden und mehr Militärhilfe sowie schärfere Sanktionen fordern.",
-      "quelle": "Radio Free Europe",
-      "datum_artikel": "2026-11-29",
+      "titel": "Kongress beschließt Reform für schnellere Genehmigung von Energie- und Bauprojekten",
+      "text": "Das US-Repräsentantenhaus hat am Dienstag mit 249 zu 176 Stimmen ein großes Gesetz zur Beschleunigung von Genehmigungsverfahren verabschiedet; der Senat hatte bereits im November zugestimmt. Das Gesetz (Bipartisan American Affordability and Jobs Act) geht nun an Präsident Trump zur Unterschrift. Dafür stimmten 202 Republikaner, 46 Demokraten und ein Unabhängiger. Ziel ist, Prüfverfahren für Energie- und Infrastrukturprojekte, die heute oft fünf Jahre oder länger dauern, deutlich zu verkürzen – für fossile wie für erneuerbare Energien. Befürworter sagen zudem, das Gesetz sorge dafür, dass Rechenzentren für ihren Stromverbrauch selbst zahlen. Die meisten Demokraten, darunter Fraktionschef Hakeem Jeffries, lehnten es ab und kritisieren schwächere Umwelt- und Schutzrechte für indigene Stämme.",
+      "quelle": "NPR",
+      "datum_artikel": "2026-12-01",
       "land": "USA"
     }
   ]
