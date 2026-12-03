@@ -86,9 +86,11 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
     höchstens einzelne Wörter. Außerdem: „am 1. Januar“ → „am ersten Januar“,
     Fonds → „Fong“, Abkürzungen in Großbuchstaben werden buchstabiert (US →
     U-S, SEC, ETF …; Ausnahmen wie NATO, DAX in `ALS_WORT`).
-    Prüfen: `Aussprache().saetze('Text')` zeigt die Lautschrift; Hörtest mit
-    Whisper (faster-whisper `small`, Download nur mit `HF_HUB_DISABLE_XET=1`)
-    zeigt, ob Namen erkannt werden.
+    Prüfen: `Aussprache().saetze('Text')` zeigt die Lautschrift – das reicht
+    für einzelne Wörter. Keine großen Testreihen: Nicole findet das bei
+    solchen Kleinigkeiten übertrieben. (Die Lautzuordnung in `EN_DE` wurde
+    einmalig per Whisper-Hörtest gewählt; nur bei grundsätzlichen Änderungen
+    wiederholen – Download mit `HF_HUB_DISABLE_XET=1`.)
   - **Veröffentlichung:** Workflow `.github/workflows/seite.yml` läuft bei jedem
     Push auf `main`: stellt `_site/` zusammen (index.html, JSON, Icon), erzeugt
     die Aufnahme (Schritt mit `continue-on-error` – Seite geht auch ohne Audio
