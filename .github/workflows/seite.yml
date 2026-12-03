@@ -1,0 +1,66 @@
+# Veröffentlicht die Webseite nach jedem Push auf main und erzeugt dabei die
+# Vorlese-Aufnahme (Stimme „Thorsten“, Piper, CC0) aus newsletter_latest.json.
+# Die Aufnahme wird NICHT ins Repository geschrieben, sondern nur mit der
+# Seite veröffentlicht. Schlägt die Aufnahme fehl, geht die Seite trotzdem
+# online (nur ohne Vorlesen).
+#
+# Voraussetzung (einmalig): Settings → Pages → Source: „GitHub Actions“.
+
+name: Seite veröffentlichen
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  VOICE_URL: https://huggingface.co/rhasspy/piper-voices/resolve/670c4b326e8dfbdbbe6c14a9c5f56d4bb93dcd05/de/de_DE/thorsten/high/de_DE-thorsten-high
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Seite zusammenstellen
+        run: |
+          mkdir -p _site
+          cp index.html newsletter_latest.json apple-touch-icon.png _site/
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Vorlese-Aufnahme erzeugen
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          pip install --quiet piper-tts==1.8.0 lameenc==1.9.0
+          mkdir -p .voice
+          curl -fsSL --retry 3 -o .voice/thorsten.onnx "$VOICE_URL.onnx"
+          curl -fsSL --retry 3 -o .voice/thorsten.onnx.json "$VOICE_URL.onnx.json"
+          python tools/vertonen.py .voice/thorsten.onnx newsletter_latest.json _site/audio
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

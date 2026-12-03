@@ -1,0 +1,6 @@
+# Entsteht nur beim Veröffentlichen (Workflow) – nie committen
+_site/
+.voice/
+.venv/
+audio/
+__pycache__/

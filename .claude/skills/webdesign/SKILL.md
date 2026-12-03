@@ -7,7 +7,8 @@ description: Design und Code-Änderungen an der NewsRadar-Webseite (index.html).
 
 Die ganze App ist eine einzige Datei: `index.html` im Repository-Root.
 Sie lädt `newsletter_latest.json` und zeigt die News an. Gehostet über
-GitHub Pages, gelesen wird **ausschließlich vom `main`-Branch**.
+GitHub Pages; veröffentlicht wird bei jedem Push auf `main` über den Workflow
+`.github/workflows/seite.yml` (erzeugt dabei auch die Vorlese-Aufnahme).
 
 ## Design-System (Stand: Prisma-Glas, Dezember 2026)
 
@@ -55,36 +56,45 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
 - **Story-Karte:** Quelle in Rubrik-Farbe mit kurzem Strich, Etikett
   (`unternehmen` oder `land`), Schlagzeile, Text, Fußzeile mit Datum,
   grünem „Heute"-Badge und Knopf „Anhören".
-- **Vorlesefunktion** (Web Speech API, Stimme des Geräts, kein Zusatzdienst):
-  Knopf „Briefing anhören" mit Anzahl + geschätzter Dauer (155 Wörter/Min.),
-  daneben Regler-Knopf (`#listen-settings`) für das Fenster **„Stimme &
-  Tempo"** (`#sheet`, fährt von unten hoch; öffnet auch über den Tempo-Knopf
-  `#p-rate` im Player). Schwebende Player-Leiste unten (zurück/weiter; Pause;
-  Schließen; Spektral-Fortschrittsbalken), „Anhören" an jeder Karte liest nur
-  diese Meldung.
-  - **Tempo:** Stufen `TEMPOS` 0,8–1,5 (gespeichert in `nr-tempo`; der alte
-    Schlüssel `nr-rate` wird absichtlich ignoriert). **Safari/iPhone rechnet
-    das Tempo nicht linear um** (WebKit `mapSpeechRateToPlatformRate`:
-    1,25 → Apple-Wert 0,625 statt 0,5 = mehr als doppelt so schnell; Nicole
-    hat das als unverständlich gemeldet). Darum stauchen `APPLE_SPEECH` +
-    `engineRate()` die Werte dort (1 + 0,25·log2(Tempo), z. B. 1,2 → 1,066).
-    Die Formel ist geschätzt – wenn Nicole Stufen als zu groß/klein meldet,
-    den Faktor 0,25 anpassen. Nie wieder rohe Werte wie 1,25 an iOS geben.
-  - **Stimme:** `pickVoice()` sortiert deutsche Stimmen nach `voiceQuality()`
-    (Premium > Erweitert > Standard > Einfach/`super-compact` > Roboterstimme/
-    `eloquence`: Eddy, Flo, Grandma/Abuela …). Safari liefert laut WebKit auch
-    die Minimal-Stimmen (`speechVoicesIncludingSuperCompact`); Siri-Stimmen
-    gibt es für Webseiten nicht. Eigene Auswahl in `nr-voice` (voiceURI oder
-    `system` = Gerätestandard). Jede Änderung spielt sofort eine Hörprobe
-    bzw. startet beim Vorlesen den aktuellen Satz neu. Die gelesene Karte bekommt `.is-reading` (umlaufender Prisma-Rand
-  per `@property --nr-angle`) und wird ins Bild gescrollt. Text wird in Sätze
-  zerlegt, Abkürzungen werden ausgeschrieben (`SAY_RULES`). Pause = Abbruch +
-  Neustart des Satzes (robuster als `speechSynthesis.pause()` auf iOS).
-  Bildschirm-Wachhaltung über Wake Lock API, Neustart nach Rückkehr in den Tab.
-  Ein Filterwechsel beendet das Vorlesen. Ohne Speech-API: Klasse `no-tts`
-  am `<body>` blendet alles Vorlese-UI aus.
-  Ungeprüft auf echtem iPhone: ob das Vorlesen bei gesperrtem Bildschirm
-  weiterläuft (Vermutung: nein).
+- **Vorlesefunktion = fertige Aufnahme** (seit 3. Dezember 2026). Stimme
+  „Thorsten“ (Piper, Modell `de_DE-thorsten-high`, Lizenz CC0, offline, kein
+  Konto, 0 €). Nicole hat sie per Hörprobe ausgewählt.
+  - **Nicht zurück zur Gerätestimme (Web Speech API)!** Safari gibt Webseiten
+    nur die eingebaute Stimme „Anna“ (Schutz gegen Fingerprinting, WebKit-Bug
+    203689/290497) – heruntergeladene Stimmen erscheinen nie. Nicole fand Anna
+    unverständlich; zusätzlich rechnet Safari das Sprechtempo nicht linear um.
+  - **Erzeugung:** `tools/vertonen.py` macht aus `newsletter_latest.json` eine
+    MP3 am Stück (48 kbit/s mono) + `audio/briefing.json` mit Kapiteln
+    (`rubrik`, `index`, `titel`, `start`, `ende` in Sekunden; Gesamt-`dauer`).
+    Reihenfolge: Rubrik-Ansage, dann je Meldung Titel + Text, 1 s Pause
+    zwischen Meldungen. Aussprache-Korrekturen in `SAY_RULES` (z. B. KI → K-I,
+    USA → U-S-A, EU → E-U, Claude → Klohd), geprüft über die Lautschrift der
+    Stimme (`PiperVoice.phonemize`). Neue Problemwörter dort ergänzen.
+  - **Veröffentlichung:** Workflow `.github/workflows/seite.yml` läuft bei jedem
+    Push auf `main`: stellt `_site/` zusammen (index.html, JSON, Icon), erzeugt
+    die Aufnahme (Schritt mit `continue-on-error` – Seite geht auch ohne Audio
+    online) und veröffentlicht per `actions/deploy-pages`. Die Aufnahme wird
+    **nie committet** (`.gitignore`: `audio/`, `_site/`). GitHub Pages muss auf
+    Source „GitHub Actions“ stehen. Neue Dateien, die die Seite braucht, im
+    Schritt „Seite zusammenstellen“ mit kopieren!
+  - **App:** `<audio id="nr-audio">` + Objekt `Reader`. `chapterFor(card)`
+    ordnet Karte ↔ Kapitel über Rubrik + Index + Titel zu (passt die Aufnahme
+    nicht, wird „Anhören“ ausgeblendet; ohne `briefing.json`: „Aufnahme noch
+    nicht verfügbar“). „Briefing anhören“ mit Filter „Alle“ spielt die Datei
+    am Stück (`continuous`, mit Rubrik-Ansagen); mit Quellen-Filter wird von
+    Kapitel zu Kapitel gesprungen; „Anhören“ an einer Karte stoppt am
+    Kapitelende. Start immer direkt im Tipp-Ereignis (`playFrom`), sonst
+    blockiert iOS den Ton; Sprung vor dem Laden über `pendingSeek` + kurz stumm.
+    Zurück = Anfang der Meldung (nach > 3 s) bzw. vorige Meldung.
+  - **Tempo:** `TEMPOS` 0,8–1,5 über `playbackRate` (linear, Tonhöhe bleibt),
+    gespeichert in `nr-tempo`. Knopf „1× Tempo“ neben „Briefing anhören“ und
+    `#p-rate` im Player öffnen das Fenster „Vorlese-Tempo“ (`#sheet`).
+  - Sperrbildschirm: Titel/Rubrik über Media Session API, Vor/Zurück dort
+    möglich. Die gelesene Karte bekommt `.is-reading` (umlaufender
+    Prisma-Rand per `@property --nr-angle`) und wird ins Bild gescrollt.
+    Ein Filterwechsel beendet das Vorlesen.
+  - Ungeprüft auf echtem iPhone: ob es bei gesperrtem Bildschirm durchläuft
+    (Vermutung: ja, weil es eine normale Audiodatei ist).
 - `prefers-reduced-motion` schaltet alle Animationen ab.
 
 ## Stilregeln
@@ -123,10 +133,14 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
    Karten pro Section, Filter-Klick, Theme-Knopf (`data-theme`,
    `theme-color`, `localStorage('nr-theme')`), keine waagerechte Scrollleiste,
    keine Konsolenfehler.
-3. Vorlesen testen: `speechSynthesis` und `SpeechSynthesisUtterance` per
-   `addInitScript` durch eine Attrappe ersetzen (Headless-Chromium hat keine
-   Stimmen), dann ganzes Briefing, weiter/zurück, Tempo, Pause, Einzel-Karte
-   und Filterwechsel durchspielen.
+3. Vorlesen testen: Aufnahme lokal erzeugen (venv mit `piper-tts==1.8.0`
+   und `lameenc`, Modell von huggingface.co – Host ist in der Cloud-Umgebung
+   freigegeben), `_site/` wie im Workflow zusammenstellen und über einen
+   Server **mit Range-Unterstützung** ausliefern (`python3 -m http.server`
+   kann das nicht – dann klappt das Springen nicht). Headless-Chromium spielt
+   MP3. Durchspielen: ganzes Briefing, weiter/zurück, Pause, Tempo,
+   Einzel-Karte bis Kapitelende, Quellen-Filter mit mehreren Meldungen,
+   Fall ohne `audio/briefing.json`.
 4. `python3 -c "import json; json.load(open('newsletter_latest.json'))"`.
 
 ## Veröffentlichen
@@ -135,7 +149,9 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
 - Wenn der Push abgelehnt wird ("fetch first"): der tägliche News-Agent hat
   parallel gepusht → `git fetch origin main && git rebase origin/main`,
   dann erneut pushen.
-- Nach dem Push `git log origin/main -1` prüfen.
+- Nach dem Push `git log origin/main -1` prüfen. Die Seite ist erst nach dem
+  Workflow-Lauf (ca. 3–6 Min.) aktuell; Status über
+  `gh api repos/nicolehahn2890/NewsRadar/actions/runs?per_page=3`.
 - Nicole das Ergebnis in einfachen Worten beschreiben (sie ist keine
   Entwicklerin) und an den Link erinnern:
   https://nicolehahn2890.github.io/NewsRadar/

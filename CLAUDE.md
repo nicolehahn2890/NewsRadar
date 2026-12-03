@@ -499,6 +499,12 @@ Hintergrund: Die Webseite (GitHub Pages) liest ausschließlich aus dem
 `main`-Branch. Pushes auf andere Branches sind für Nicole unsichtbar und
 gelten als nicht erledigt.
 
+**Vorlese-Aufnahme:** Nach jedem Push auf `main` erzeugt GitHub automatisch
+(Workflow „Seite veröffentlichen“, ca. 3–6 Minuten) eine Audio-Aufnahme des
+Newsletters und veröffentlicht die Seite. Du musst dafür **nichts** tun und
+**keine** Audiodateien erzeugen oder committen. Nur: Halte dich an die
+JSON-Struktur – Titel und Text werden 1:1 vorgelesen.
+
 ## Important Notes
 
 - Verwende immer das **heutige tatsächliche Datum** in den Suchanfragen
