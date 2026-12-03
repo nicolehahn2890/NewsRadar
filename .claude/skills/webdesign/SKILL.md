@@ -67,9 +67,28 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
     MP3 am Stück (48 kbit/s mono) + `audio/briefing.json` mit Kapiteln
     (`rubrik`, `index`, `titel`, `start`, `ende` in Sekunden; Gesamt-`dauer`).
     Reihenfolge: Rubrik-Ansage, dann je Meldung Titel + Text, 1 s Pause
-    zwischen Meldungen. Aussprache-Korrekturen in `SAY_RULES` (z. B. KI → K-I,
-    USA → U-S-A, EU → E-U, Claude → Klohd), geprüft über die Lautschrift der
-    Stimme (`PiperVoice.phonemize`). Neue Problemwörter dort ergänzen.
+    zwischen Meldungen. Das Skript baut die Lautschrift selbst (nicht über
+    `PiperVoice.synthesize`) und gibt sie per `phonemes_to_ids` an die Stimme.
+  - **Aussprache englischer Wörter** (seit 3. Dezember 2026, Nicole: Firmen-
+    namen und englische Begriffe klangen falsch). Ursache: Thorsten kennt nur
+    deutsche Laute. Das Wörterbuch (espeak) schaltet bei Wörtern wie Google,
+    Software, Deal selbst auf Englisch und lieferte Laute (ɹ, w, ð, ʌ …), die die
+    Stimme nie gelernt hat → Nuscheln. Lösung in `tools/vertonen.py`: englische
+    Lautschrift wird über `EN_DE` auf deutsche Laute abgebildet („wie ein
+    deutscher Nachrichtensprecher“: w→v, θ→t, ð→d, æ→ä, amerikanisches ɑː ohne r
+    → o wie in „Rock“). Gilt für espeaks eigene Englisch-Stellen (`(en)…(de)`)
+    und für alle Einträge in **`tools/aussprache.txt`** (Abschnitte
+    `[englisch]` – mit en-us gelesen, `[wortanfang]` – auch in Zusammen-
+    setzungen wie „Cloudgeschäft“, `[buchstabieren]` – englische Buchstaben
+    wie AWS, CEO, `[deutsch]` – Ersatzschreibweise wie KI → K-I). Groß-/Klein-
+    schreibung zählt, Genitiv-s wird automatisch erkannt. **Neue Problemwörter
+    nur dort eintragen** – Nicole will keine Wortlisten schreiben; sie nennt
+    höchstens einzelne Wörter. Außerdem: „am 1. Januar“ → „am ersten Januar“,
+    Fonds → „Fong“, Abkürzungen in Großbuchstaben werden buchstabiert (US →
+    U-S, SEC, ETF …; Ausnahmen wie NATO, DAX in `ALS_WORT`).
+    Prüfen: `Aussprache().saetze('Text')` zeigt die Lautschrift; Hörtest mit
+    Whisper (faster-whisper `small`, Download nur mit `HF_HUB_DISABLE_XET=1`)
+    zeigt, ob Namen erkannt werden.
   - **Veröffentlichung:** Workflow `.github/workflows/seite.yml` läuft bei jedem
     Push auf `main`: stellt `_site/` zusammen (index.html, JSON, Icon), erzeugt
     die Aufnahme (Schritt mit `continue-on-error` – Seite geht auch ohne Audio
@@ -93,8 +112,8 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
     möglich. Die gelesene Karte bekommt `.is-reading` (umlaufender
     Prisma-Rand per `@property --nr-angle`) und wird ins Bild gescrollt.
     Ein Filterwechsel beendet das Vorlesen.
-  - Ungeprüft auf echtem iPhone: ob es bei gesperrtem Bildschirm durchläuft
-    (Vermutung: ja, weil es eine normale Audiodatei ist).
+  - Von Nicole am 3. Dezember 2026 auf dem iPhone bestätigt: verständlicher
+    als vorher, läuft bei gesperrtem Bildschirm weiter.
 - `prefers-reduced-motion` schaltet alle Animationen ab.
 
 ## Stilregeln

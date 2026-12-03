@@ -1,0 +1,372 @@
+# Aussprache-Liste für die Vorlese-Aufnahme (Stimme „Thorsten“)
+#
+# Wird von tools/vertonen.py gelesen. Groß- und Kleinschreibung genau so
+# eintragen, wie das Wort im Newsletter steht. Ein angehängtes s
+# („Anthropics“, „Nvidias“) wird automatisch mit erkannt.
+#
+# [englisch]       Wort oder feste Wortgruppe englisch aussprechen – mit
+#                  deutschen Lauten, so wie ein deutscher Nachrichtensprecher.
+#                  Falls die englische Aussprache trotzdem schief ist:
+#                  Wort = englische Schreibweise, wie man es spricht
+# [wortanfang]     englisches Wort, auch als Anfang eines zusammengesetzten
+#                  Wortes („Cloud“ und „Cloudgeschäft“)
+# [buchstabieren]  Abkürzung mit englischen Buchstaben (AWS -> Ei-Dabbelju-Es)
+# [deutsch]        Wort = so schreiben, wie es auf Deutsch klingen soll
+#
+# Englische Wörter, die das Wörterbuch der Stimme selbst schon als Englisch
+# kennt (Google, Microsoft, Software, Deal, Update …), müssen hier nicht rein.
+# Bewusst NICHT drin (klingen deutsch gelesen besser/üblicher): Nasdaq,
+# Palantir, Meta, Tesla, Intel, Huang, Washington.
+
+[englisch]
+# Unternehmen und Produkte
+Anthropic
+OpenAI
+xAI
+Nvidia
+NVIDIA = Nvidia
+Amazon
+Amazon Web Services
+SpaceX
+Starlink
+Starship
+Starshield
+Starbase
+Claude
+Gemini
+Copilot
+Azure
+Bedrock
+Broadcom
+Oracle
+Salesforce
+CrowdStrike
+Cloudflare
+CoreWeave
+Marvell
+Qualcomm
+Cisco
+SoftBank
+Blackstone
+BlackRock
+Goldman Sachs
+Morgan Stanley
+JPMorgan = J P Morgan
+Citigroup
+Citi
+Wells Fargo
+Bank of America
+Berkshire Hathaway
+Berkshire
+Walmart
+Costco
+Hugging Face
+DeepSeek
+ServiceNow
+Airbnb = Air B and B
+Databricks
+Snowflake
+Zscaler
+Cerebras
+Nscale = N scale
+Hynix
+Applied Materials
+Lam Research
+Super Micro
+Supermicro
+Western Digital
+Seagate
+SanDisk
+Coherent
+Eli Lilly
+Lockheed Martin
+General Motors
+Chevron
+ExxonMobil
+Mastercard
+PayPal
+Coinbase
+Robinhood
+Bitcoin
+Waymo
+ElevenLabs
+DeepMind
+Grok
+Blackwell
+Axios
+Benzinga
+Canaccord Genuity
+Best Buy
+Macy's
+Vertex
+Holdings
+Therapeutics
+Pharmaceuticals
+Resources
+Analytics
+Labs
+Capital
+Fable
+Sonnet
+Opus
+Haiku
+# Börse und Medien
+Dow Jones
+Wall Street
+Wall Street Journal
+Financial Times
+New York Times
+Washington Post
+The Information
+Bloomberg
+Barron's
+Associated Press
+Substack
+AI Supremacy
+Fortune
+Wired
+TechCrunch
+The Verge
+Semafor
+Punchbowl News
+Fox News
+Truth Social
+Silicon Valley
+# Politik USA
+White House
+Supreme Court
+Federal Reserve
+Fed
+Treasury
+Capitol Hill
+Thanksgiving
+Midterms
+Midterm
+Shutdown
+Filibuster
+Impeachment
+Speaker
+Swing States
+Executive Order
+Liberation Day
+Act
+Trump
+Musk
+Elon
+Sam Altman
+Altman
+Jensen
+Pichai
+Jassy
+Bezos
+Larry Ellison
+Ellison
+Tim Cook
+Powell
+Jerome
+Warsh
+Buffett
+Warren
+Jared
+Stephen
+Sean
+Chuck
+Hakeem
+Jeffries
+Mike Johnson
+Johnson
+Thune
+Joe Biden
+Biden
+Hegseth
+Pete
+Lindsey Graham
+Graham
+Collins
+Massie
+Tillis
+Sanders
+Bernie
+DeSantis
+Gavin
+Kristi Noem
+Noem
+Leavitt
+Susie Wiles
+Wiles
+Tulsi Gabbard
+Gabbard
+Kash
+Greer
+Jamieson
+Kevin
+Brett Kavanaugh
+Kavanaugh
+Amy Coney Barrett
+Barrett
+Neil Gorsuch
+Gorsuch
+Clarence
+Jackson
+John
+Greg
+Gregory
+Jeff
+Brockman
+Jason
+Jamie
+Kelly
+Todd
+William
+Blair
+Henderson
+Brendan
+Shannon
+Brooke
+Leahy
+Atkins
+Moore
+# Orte USA
+Georgia
+Virginia
+Michigan
+Iowa
+Maine
+North Carolina
+South Carolina
+New Jersey
+Seattle
+Cleveland
+Los Angeles
+# Englische Fachbegriffe
+Big Tech
+Hyperscaler
+Startup
+Startups
+Start-up
+Start-ups
+Rally
+Selloff
+Sell-off
+Cashflow
+Free Cashflow
+Capex
+Guidance
+Earnings
+Private Equity
+Venture Capital
+Stablecoin
+Stablecoins
+Token
+Tokens
+Coding
+Vibe Coding
+Reasoning
+Benchmark
+Benchmarks
+Open Weight
+Frontier
+Chatbot
+Chatbots
+Smartphone
+Smartphones
+Gaming
+Streaming
+Inference
+Roadshow
+Taskforce
+Deepfake
+Deepfakes
+Leak
+Rack
+Racks
+Neocloud
+Neoclouds
+Compute
+Supercomputer
+Robotaxi
+Robotaxis
+Wearables
+Retail
+Outlook
+Feature
+Features
+Release
+Launch
+Rollout
+Upgrade
+Prompt
+Prompts
+Cyber
+Energy
+Intelligence
+Artificial Intelligence
+Superintelligence
+Data Center
+Datacenter
+Black Friday
+Cyber Monday
+Situational Awareness
+Mixture of Experts
+Summit
+Build
+Invent
+Pipeline
+Moonshot
+Falcon
+Exchange
+Swaps
+Standards
+Credit
+Default
+Chief
+Officer
+Officers
+Chairman
+Bipartisan
+Building
+Stadium
+
+[wortanfang]
+# Englischer Wortanfang in deutschen Zusammensetzungen
+# („Cloudgeschäft“, „Chipwerte“, „Hedgefonds“): nur der Anfang wird englisch
+Cloud
+Chip
+Hedge
+Software
+Hardware
+Online
+Startup
+Cyber
+Token
+Server
+Smartphone
+Streaming
+Gaming
+Business
+Team
+Update
+Deal
+Cash
+
+[buchstabieren]
+AWS
+AI
+CEO
+CFO
+CTO
+COO
+IPO
+AGI
+JD
+
+[deutsch]
+Amodei = Amodee
+Branche = Brangsche
+Branchen = Brangschen
+KI = K-I
+USA = U-S-A
+EU = E-U
+EZB = E-Z-B
+AfD = A-F-D
+AMD = A-M-D
