@@ -57,10 +57,26 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
   grünem „Heute"-Badge und Knopf „Anhören".
 - **Vorlesefunktion** (Web Speech API, Stimme des Geräts, kein Zusatzdienst):
   Knopf „Briefing anhören" mit Anzahl + geschätzter Dauer (155 Wörter/Min.),
-  schwebende Player-Leiste unten (Tempo 0,75–1,5×, gespeichert in
-  `localStorage` `nr-rate`; zurück/weiter; Pause; Schließen;
-  Spektral-Fortschrittsbalken), „Anhören" an jeder Karte liest nur diese
-  Meldung. Die gelesene Karte bekommt `.is-reading` (umlaufender Prisma-Rand
+  daneben Regler-Knopf (`#listen-settings`) für das Fenster **„Stimme &
+  Tempo"** (`#sheet`, fährt von unten hoch; öffnet auch über den Tempo-Knopf
+  `#p-rate` im Player). Schwebende Player-Leiste unten (zurück/weiter; Pause;
+  Schließen; Spektral-Fortschrittsbalken), „Anhören" an jeder Karte liest nur
+  diese Meldung.
+  - **Tempo:** Stufen `TEMPOS` 0,8–1,5 (gespeichert in `nr-tempo`; der alte
+    Schlüssel `nr-rate` wird absichtlich ignoriert). **Safari/iPhone rechnet
+    das Tempo nicht linear um** (WebKit `mapSpeechRateToPlatformRate`:
+    1,25 → Apple-Wert 0,625 statt 0,5 = mehr als doppelt so schnell; Nicole
+    hat das als unverständlich gemeldet). Darum stauchen `APPLE_SPEECH` +
+    `engineRate()` die Werte dort (1 + 0,25·log2(Tempo), z. B. 1,2 → 1,066).
+    Die Formel ist geschätzt – wenn Nicole Stufen als zu groß/klein meldet,
+    den Faktor 0,25 anpassen. Nie wieder rohe Werte wie 1,25 an iOS geben.
+  - **Stimme:** `pickVoice()` sortiert deutsche Stimmen nach `voiceQuality()`
+    (Premium > Erweitert > Standard > Einfach/`super-compact` > Roboterstimme/
+    `eloquence`: Eddy, Flo, Grandma/Abuela …). Safari liefert laut WebKit auch
+    die Minimal-Stimmen (`speechVoicesIncludingSuperCompact`); Siri-Stimmen
+    gibt es für Webseiten nicht. Eigene Auswahl in `nr-voice` (voiceURI oder
+    `system` = Gerätestandard). Jede Änderung spielt sofort eine Hörprobe
+    bzw. startet beim Vorlesen den aktuellen Satz neu. Die gelesene Karte bekommt `.is-reading` (umlaufender Prisma-Rand
   per `@property --nr-angle`) und wird ins Bild gescrollt. Text wird in Sätze
   zerlegt, Abkürzungen werden ausgeschrieben (`SAY_RULES`). Pause = Abbruch +
   Neustart des Satzes (robuster als `speechSynthesis.pause()` auf iOS).
