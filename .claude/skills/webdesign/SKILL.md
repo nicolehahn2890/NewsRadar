@@ -126,6 +126,8 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
     Ein Filterwechsel beendet das Vorlesen.
   - Von Nicole am 3. Dezember 2026 auf dem iPhone bestätigt: verständlicher
     als vorher, läuft bei gesperrtem Bildschirm weiter.
+    Am 4. Dezember 2026 nach der Umstellung auf M4A bestätigt: Pause/Weiter,
+    Weiter-Pfeil und einzelne Meldung funktionieren auf dem iPhone.
 - `prefers-reduced-motion` schaltet alle Animationen ab.
 
 ## Stilregeln
