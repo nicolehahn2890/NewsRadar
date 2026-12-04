@@ -1,97 +1,65 @@
 {
-  "datum": "Donnerstag, 3. Dezember 2026",
-  "generiert": "2026-12-03",
+  "datum": "Freitag, 4. Dezember 2026",
+  "generiert": "2026-12-04",
   "ki_stories": [
     {
-      "titel": "Claude erstmals im eigenen Rechenzentrum: AWS bringt Anthropics KI zu Firmenkunden vor Ort",
-      "text": "Amazon Web Services (AWS) und Anthropic haben auf der Konferenz re:Invent angekündigt, dass Unternehmen Claude erstmals in ihren eigenen Rechenzentren betreiben können (on-premises). Das Angebot läuft über die sogenannten AWS AI Factories: AWS installiert und betreibt die Hardware beim Kunden, der Zugriff erfolgt über Amazon Bedrock. Enthalten sind die Modelle Opus, Sonnet und Haiku. Die Sicherheitstechnik Nitro soll dafür sorgen, dass weder AWS noch Anthropic die Eingaben, Antworten und hochgeladenen Daten der Kunden einsehen können. Laut Berichten richtet sich das Angebot an große Kunden, die 5 bis 10 Megawatt Stromleistung bereitstellen können, etwa Behörden, Banken oder Konzerne mit strengen Datenschutzregeln. Preise und Länderdetails sollen später folgen; parallel startete AWS eine Vorschau von Claude Managed Agents auf Bedrock.",
-      "quelle": "TechCrunch",
-      "datum_artikel": "2026-12-02"
+      "titel": "MiniMax stellt Riesenmodell M4 für chinesische Chips vor – Aktie springt um 48 Prozent",
+      "text": "Das chinesische KI-Labor MiniMax hat am Donnerstag sein neues Modell M4 veröffentlicht. Nach Firmenangaben hat es 2,7 Billionen Parameter und ist gezielt darauf ausgelegt, gut auf in China hergestellten Chips zu laufen. Hintergrund sind die verschärften US-Exportregeln, die chinesischen Firmen den Zugang zu NVIDIA-Hochleistungschips weiter erschweren – zuletzt hatte etwa Z.ai deshalb sein Top-Modell verschoben. Bloomberg weist darauf hin, dass die von MiniMax genannten Leistungswerte noch nicht unabhängig überprüft sind. An der Börse in Hongkong kam die Ankündigung trotzdem gut an: Die MiniMax-Aktie sprang um 48 Prozent. Der Start zeigt, dass Chinas KI-Firmen versuchen, sich mit eigener Hardware vom US-Angebot unabhängig zu machen.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-03"
     },
     {
-      "titel": "Rechenzentren im All: NVIDIA und SpaceX stellen den Weltraum-Supercomputer Kyber Galaxy vor",
-      "text": "NVIDIA hat auf seiner Konferenz GTC in Washington die Hardware Kyber Galaxy vorgestellt, die gemeinsam mit SpaceX für Rechenzentren im Erdorbit entwickelt wurde. Es handelt sich um eine weltraumtaugliche Version des Vera-Rubin-NVL72-Racks mit 72 Rubin-Grafikprozessoren und 36 Vera-Prozessoren, die wie ein einziger Computer zusammenarbeiten. Das System ist gegen Strahlung gehärtet, wird mit Flüssigkeitskreisläufen und ausklappbaren Radiatoren gekühlt und über Solarzellen mit Strom versorgt. Die ersten Starts sind für 2027 geplant; SpaceX will damit sein Satellitennetz Starmind bestücken, für das die US-Behörde FCC am 25. November bis zu eine Million Satelliten genehmigt hatte. Kritiker bezweifeln, dass Rechnen im All bei den Kosten mit Rechenzentren am Boden mithalten kann.",
-      "quelle": "Forbes",
-      "datum_artikel": "2026-12-02"
-    },
-    {
-      "titel": "Google DeepMind veröffentlicht CellGemma: KI sagt voraus, wie Krebszellen auf Wirkstoffe reagieren",
-      "text": "Google DeepMind hat CellGemma vorgestellt, ein frei verfügbares KI-Modell, das vorhersagt, wie menschliche Zellen auf Medikamente und genetische Veränderungen reagieren. Forscher können damit tausende virtuelle Experimente gleichzeitig durchführen, bevor sie teure Laborversuche starten; das Modell läuft auf einem einzelnen Rechner mit moderner Grafikkarte. CellGemma basiert auf der Gemma-4-Architektur und wurde mit mehr als 564 Millionen Zellzuständen trainiert. In einem ersten Praxistest fand das Team Wirkstoffe, die Schilddrüsenkrebszellen, die zuvor gegen eine CAR-T-Immuntherapie resistent waren, wieder angreifbar machten – allerdings bisher nur im Labor, nicht an Patienten. Das Modell steht unter der offenen Apache-2.0-Lizenz auf der Plattform Hugging Face bereit.",
-      "quelle": "SiliconANGLE",
-      "datum_artikel": "2026-12-01"
-    },
-    {
-      "titel": "ChatGPT-Agent Dots jetzt auch für Plus-Abonnenten – OpenAI meldet 1,2 Milliarden Nutzer pro Woche",
-      "text": "OpenAI öffnet seinen KI-Agenten Dots, der im September gestartet war, nun auch für Kunden des günstigeren Abos ChatGPT Plus. Die Einführung erfolgt schrittweise und umfasst auch den Europäischen Wirtschaftsraum, Großbritannien und die Schweiz; bisher war Dots vor allem teureren Tarifen vorbehalten. Gleichzeitig nannte OpenAI neue Nutzerzahlen: ChatGPT habe inzwischen 1,2 Milliarden wöchentlich aktive Nutzer und mehr als 100 Millionen zahlende Abonnenten. Der Schritt gilt als Antwort auf die wachsende Konkurrenz durch Agenten-Angebote anderer Anbieter, die eigenständig Aufgaben am Computer erledigen.",
-      "quelle": "TechCrunch",
-      "datum_artikel": "2026-12-02"
+      "titel": "Anthropic plant eigenes KI-Labor in Indien – Zusammenarbeit mit Behörden",
+      "text": "Anthropic will in Indien ein sogenanntes Applied-AI-Labor aufbauen, das KI-Anwendungen für den öffentlichen Sektor entwickelt. Das Labor soll mit Ministerien und Behörden des Zentralstaats und der Bundesstaaten, mit Forschungsinstituten und gemeinnützigen Organisationen zusammenarbeiten und voraussichtlich Anfang 2027 starten. Besetzt wird es zunächst mit einem kleinen Team lokal eingestellter Ingenieure; erste Projekte sollen Cyberabwehr und Gesundheitswesen betreffen. Anthropic baut dabei auf bestehende Kooperationen mit der indischen E-Government-Behörde NeGD und dem Cyber-Notfallteam CERT-In auf. Indien gilt nach den USA als zweitgrößter Markt des Unternehmens, im Februar 2026 wurde bereits ein Büro in Bengaluru eröffnet. Zu Budget und genauer Teamgröße machte Anthropic keine Angaben.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-03"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Nach Huangs Befragung: Abgeordnete werfen NVIDIA-Chef 'bewusstes Wegsehen' vor – Aktie fällt rund 3 Prozent",
-      "text": "Nachdem NVIDIA-Chef Jensen Huang am Dienstag fast 12 Stunden hinter verschlossenen Türen vor zwei Ausschüssen des US-Repräsentantenhauses ausgesagt hatte, folgte am Mittwoch die scharfe Bewertung der Abgeordneten. Ausschussvorsitzender Brian Mast (Republikaner) warf Huang 'willful blindness' (bewusstes Wegsehen) bei der nationalen Sicherheit vor; Huang habe oft mit 'Ich erinnere mich nicht' geantwortet. Der Demokrat Gregory Meeks sagte, Huang habe unter Eid eingeräumt, dass einige NVIDIA-Chips nach China umgeleitet wurden – im Widerspruch zu früheren Dementis. Laut Reuters widersprachen zudem Aussagen von NVIDIA-Chefjurist Tim Teter Huangs Darstellung an mehreren Stellen. Die NVDA-Aktie fiel um rund 3 Prozent und zog den Nasdaq ins Minus. Am heutigen Donnerstag muss Huang erstmals öffentlich vor dem Bankenausschuss des Senats aussagen.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-02",
-      "unternehmen": "NVIDIA"
-    },
-    {
-      "titel": "Apple wirft OpenAI jetzt Diebstahl von 481 Geschäftsgeheimnissen vor",
-      "text": "Apple verschärft seine Klage gegen OpenAI: In einer erweiterten Klageschrift spricht der iPhone-Konzern nun von mindestens 481 gestohlenen Geschäftsgeheimnissen statt bisher 104 und nennt das nur die 'Spitze des Eisbergs'. Im Mittelpunkt steht Tang Tan, früher Apple-Vizepräsident und heute Hardware-Chef bei OpenAI, der laut Apple im Januar 2024 zehntausende vertrauliche Dateien auf ein privates MacBook kopiert haben soll; unter anderem geht es um Kostendaten zu iPhone und Apple Watch. Apple will die Nutzung der Informationen und den Verkauf damit entwickelter Produkte gerichtlich verbieten lassen, was OpenAIs erste eigene Geräte verzögern könnte. OpenAI bestreitet die Vorwürfe und hatte Ende November seinerseits Apple verklagt. Ein Gericht muss die erweiterte Klage noch zulassen; die Zahl 481 ist Apples eigene Zählung.",
-      "quelle": "Yahoo Finance",
-      "datum_artikel": "2026-12-01",
-      "unternehmen": "Apple / OpenAI"
-    },
-    {
-      "titel": "Amazon greift Cerebras an: Neuer Chip Trainium3SR soll KI-Antworten fünfmal schneller liefern",
-      "text": "Amazon hat auf der Konferenz re:Invent das System Trainium3SR vorgestellt, das seinen KI-Chip Trainium3 mit einem neuen, auf schnellem SRAM-Speicher basierenden Chip kombiniert. Trainium3 verarbeitet dabei die Eingabe, der neue Chip erzeugt die Antwort Wort für Wort; laut Bloomberg liefert das Paket bei einem Amazon-Modell fünfmal schneller Antworten als übliche Chip-Konfigurationen, Amazon nennt bis zu 2.200 Ausgabe-Token pro Sekunde für sein Modell Ergo. Damit tritt Amazon direkt gegen den Chiphersteller Cerebras an, dessen Hardware Amazon bisher genau für diesen Schritt genutzt hatte – die Cerebras-Aktie gab nach der Ankündigung nach. Amazon betont, Cerebras bleibe ein wichtiger Partner. Trainium3SR ist zunächst nur in einer eingeschränkten Vorschau verfügbar.",
+      "titel": "Meta will für Milliarden Googles KI-Chips mieten – Konkurrenz für NVIDIA",
+      "text": "Meta steht laut Bloomberg kurz vor einem Vertrag, um über fünf Jahre Rechenleistung mit Googles eigenen KI-Chips (TPUs) im Umfang von rund 375 Megawatt zu mieten. Vermieter ist Crux AI, ein Gemeinschaftsunternehmen, an dem der Finanzinvestor Blackstone die Mehrheit hält; Meta würde damit etwa drei Viertel der 500 Megawatt belegen, die Crux im kommenden Jahr vermieten will. Zusätzlich verhandelt Meta demnach über einen separaten Deal direkt mit Google Cloud, der ebenfalls zig Milliarden Dollar wert sein könnte. Meta würde die Chips nicht kaufen, sondern nur nutzen. Für Google wäre es ein großer Erfolg beim Versuch, seine TPUs als Alternative zu NVIDIA-Grafikchips zu verkaufen. Unterschrieben ist noch nichts; Meta, Google und Blackstone wollten sich nicht äußern.",
       "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-01",
-      "unternehmen": "Amazon"
+      "datum_artikel": "2026-12-02",
+      "unternehmen": "Meta"
+    },
+    {
+      "titel": "US-Kongress will strengere China-Chipregeln ins Verteidigungsgesetz schreiben – NVIDIA und ASML betroffen",
+      "text": "Der US-Kongress ist einem Gesetz für härtere Beschränkungen beim Verkauf von KI-Chips und Chip-Maschinen nach China deutlich näher gekommen. Drei Vorlagen – AI Overwatch Act, Chip Security Act und MATCH Act – sollen an das jährliche Verteidigungsgesetz (NDAA) angehängt werden; als Letzter stimmte Senats-Bankenausschusschef Tim Scott zu. Der Chip Security Act zielt auf NVIDIA-Chips, die legal ins Ausland verkauft und dann nach China umgeleitet werden; der MATCH Act würde die Exporte von Maschinenbauern wie ASML und Tokyo Electron weiter einschränken. Neu gegenüber der Anhörung von NVIDIA-Chef Huang Anfang der Woche: Die Regeln haben nun einen konkreten Weg ins Gesetz. Die Niederlande und die EU-Kommission hatten sich gegen den MATCH Act gewehrt. Die endgültige Abstimmung über das Verteidigungspaket steht noch aus.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-04",
+      "unternehmen": "NVIDIA"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Salesforce übertrifft Erwartungen – doch schwacher Ausblick lässt Aktie nachbörslich um rund 11 Prozent fallen",
-      "text": "Der Software-Konzern Salesforce (CRM) hat im dritten Geschäftsquartal einen Umsatz von rund 11,63 Milliarden Dollar erzielt, 13 Prozent mehr als im Vorjahr und über den erwarteten 11,47 Milliarden. Auch der bereinigte Gewinn je Aktie lag mit 4,14 Dollar klar über der Prognose von 3,44 Dollar. Für das laufende Quartal erwartet Salesforce aber nur 12,14 bis 12,29 Milliarden Dollar Umsatz – Analysten hatten mit 12,34 Milliarden gerechnet; auch der freie Cashflow fiel mit 1,47 Milliarden Dollar deutlich schwächer aus als die erwarteten 1,94 Milliarden. Die Aktie verlor nachbörslich zwischen 10 und 11,5 Prozent auf rund 170 Dollar (Schlusskurs regulär: 192,37 Dollar). Der Kursrutsch zeigt, wie skeptisch Anleger sind, ob klassische Softwarefirmen vom KI-Boom profitieren oder von ihm verdrängt werden.",
-      "quelle": "Investing.com",
-      "datum_artikel": "2026-12-02"
-    },
-    {
-      "titel": "Macy's bricht um bis zu 15 Prozent ein – Warnung vor schwachem Weihnachtsgeschäft bei Geringverdienern",
-      "text": "Die Aktie der US-Kaufhauskette Macy's (M) ist am Mittwoch um bis zu 15 Prozent auf rund 21 Dollar gefallen, obwohl die Zahlen zum dritten Quartal besser als erwartet waren. Der bereinigte Verlust lag bei 6 Cent je Aktie statt der befürchteten 17 Cent, der Umsatz mit 4,7 Milliarden Dollar knapp über den Erwartungen. Auslöser war der Ausblick auf das wichtige Weihnachtsquartal: Macy's rechnet nur mit 1,50 bis 1,65 Dollar Gewinn je Aktie und damit weniger als Analysten. Konzernchef Tony Spring warnte vor Zurückhaltung bei Kunden mit niedrigem Einkommen – ein Signal, das Anleger auch für andere Einzelhändler in der laufenden Einkaufssaison als Warnzeichen werten.",
-      "quelle": "Benzinga",
-      "datum_artikel": "2026-12-02"
+      "titel": "KI-Warnung zur Verschlüsselung: Cyber-Aktien springen bis zu 17 Prozent, Banken und Krypto fallen",
+      "text": "Ein ungewöhnlicher Aufruf hat am Donnerstag die Märkte bewegt: Der US-Geheimdienst NSA und die Cyberbehörde CISA forderten, die Umstellung auf sogenannte Post-Quanten-Verschlüsselung sofort zu beschleunigen – erstmals mit Verweis auf aktuelle KI-Entdeckungen. Apple, Amazon, Anthropic, Google, Microsoft, OpenAI, Oracle und Cloudflare unterstützten den Appell in einer gemeinsamen Erklärung; zuvor hatte Anthropic gemeldet, dass ein internes Claude-Modell eine theoretische Schwachstelle in solchen Verfahren gefunden hat. CISA betonte, es gebe keine unmittelbare, breite Bedrohung für heute genutzte Verschlüsselung. Trotzdem stiegen Cybersecurity-Aktien kräftig: Palo Alto Networks zeitweise um bis zu 17 Prozent, F5 um rund 18 Prozent. Krypto- und Bankwerte gaben dagegen nach; im DAX war die Deutsche Börse mit rund 4 Prozent Minus größter Verlierer, auch Deutsche Bank und Commerzbank fielen. Microsoft und Meta verloren rund 2 bis 3 Prozent.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-03"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Kabinett beschließt Spritpreisdeckel: Ab 4. Januar staatliche Höchstpreise für Benzin und Diesel",
-      "text": "Das Bundeskabinett hat am Mittwoch das Kraftstoffhöchstpreisgesetz samt Verordnung beschlossen. Danach legt die Markttransparenzstelle ab dem 4. Januar werktäglich bundesweite Höchstpreise pro Liter für Super E5, E10 und Diesel fest, berechnet aus den Großhandelspreisen in elf Tanklagerregionen; die Länder können regional abweichende Höchstpreise festlegen. Autobahntankstellen sind nicht ausgenommen, dürfen aber pauschal 35 Cent über dem regulären Höchstpreis verlangen. Der Deckel soll den Ende Dezember auslaufenden Tankrabatt ablösen und ist bis Ende März 2027 befristet. Vorausgegangen war ein wochenlanger Streit zwischen Finanzminister Lars Klingbeil (SPD), der von einer guten Nachricht für alle Autofahrer sprach, und Wirtschaftsministerin Katherina Reiche (CDU), die betont, es handle sich um einen befristeten Markteingriff und keine Entlastung wie der Tankrabatt, und vor Risiken für die Versorgung warnt. Bundestag und Bundesrat sollen bis zum 18. Dezember zustimmen.",
+      "titel": "Shutdown-Frist 11. Dezember: Senatoren sehen Weg zu Einigung – Streit um Grenzen für den Iran-Krieg",
+      "text": "Eine Woche vor Ablauf der Finanzierung der US-Bundesbehörden am 11. Dezember sehen Senatoren beider Parteien einen Weg zu einer Einigung. Mehrheitsführer John Thune hat für Anfang nächster Woche eine erste Verfahrensabstimmung über ein Gesetz des Repräsentantenhauses angesetzt, das als Träger für den überparteilichen Kompromiss dienen soll; der Gesetzestext müsste bis Montag stehen. Neu ist, dass die Demokraten eine Einigung mit Einschränkungen für den Krieg gegen den Iran verknüpfen wollen: Senator Chris Coons nannte eine Abstimmung über ein Ende offensiver Militäreinsätze als eine der diskutierten Optionen. Einige Republikaner zeigten sich offen dafür, andere erwarten, dass Präsident Trump trotzdem Spielraum behalten würde. Gelingt keine Einigung, droht der dritte teilweise Regierungsstillstand dieses Jahres; Luftfahrtverbände warnten vor Folgen für den Reiseverkehr über die Feiertage.",
       "quelle": "Reuters",
-      "datum_artikel": "2026-12-02",
-      "land": "Deutschland"
-    },
-    {
-      "titel": "Gebäudetyp E: Kabinett will Bauen durch Verzicht auf Komfortstandards billiger machen",
-      "text": "Das Bundeskabinett hat am Mittwoch den Gesetzentwurf zum sogenannten Gebäudetyp E beschlossen, vorgelegt von Justizministerin Stefanie Hubig und Bauministerin Verena Hubertz (beide SPD). Bauherren und Baufirmen sollen künftig vertraglich vereinbaren können, auf gesetzlich nicht zwingende Komfortstandards zu verzichten – etwa beim Trittschallschutz –, ohne dafür rechtliche Risiken einzugehen. Sicherheitsvorgaben wie Brandschutz und Statik bleiben unverändert. Auch Vermieter sollen sich unter Bedingungen auf den Gebäudetyp E berufen können, sodass Abweichungen von üblichen Standards allein keine Mängelansprüche von Mietern begründen. Hubertz beziffert die mögliche Entlastung auf 7,7 Milliarden Euro pro Jahr, Pilotprojekte zeigen 10 bis 15 Prozent niedrigere Baukosten; der Industrieverband BDI hatte sich weitergehende Schritte gewünscht. Als Nächstes berät der Bundestag.",
-      "quelle": "Handelsblatt",
-      "datum_artikel": "2026-12-02",
-      "land": "Deutschland"
-    },
-    {
-      "titel": "Trump erklärt Syrien für US-Militärhilfe berechtigt",
-      "text": "Präsident Donald Trump hat Syrien offiziell als berechtigt eingestuft, US-Militärhilfe, Rüstungsgüter und militärische Dienstleistungen zu erhalten. Die auf den 20. November datierte Entscheidung wurde am Mittwoch im Bundesanzeiger der USA (Federal Register) veröffentlicht; sie stützt sich auf das Auslandshilfegesetz von 1961 und das Waffenexportkontrollgesetz. Welche Hilfe konkret fließen soll, ist offen. Laut Reuters wird eine Ausbildungsmission geprüft, an der Personal aus rund 15 Verbündeten beteiligt sein könnte – es wäre die erste US-Ausbildungsmission mit Syriens Armee seit dem Machtwechsel in Damaskus. Ein US-Gesandter sagte, jede Hilfe werde einzeln geprüft; die sogenannten Leahy-Gesetze verbieten weiterhin Hilfe für Einheiten, die an schweren Menschenrechtsverletzungen beteiligt waren. Im August hatten die USA Syrien bereits von ihrer Liste der Terrorunterstützer gestrichen.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-02",
+      "datum_artikel": "2026-12-03",
       "land": "USA"
     },
     {
-      "titel": "US-Regierung legt erste Definition für ultra-verarbeitete Lebensmittel und neue Schulessen-Regeln vor",
-      "text": "Gesundheitsminister Robert F. Kennedy Jr. und Landwirtschaftsministerin Brooke Rollins haben am Mittwoch erstmals eine bundesweite Definition für ultra-verarbeitete Lebensmittel vorgeschlagen. Erfasst werden Produkte mit künstlichen Farbstoffen, Süßstoffen ohne Nährwert, chemischen Konservierungsstoffen oder Zusätzen, die Geschmack, Süße oder Textur verändern. Die Definition gilt vorerst nur für die Forschung und darf noch nicht für neue Vorschriften genutzt werden; das Gesundheitsministerium betont, sie sei keine Aussage darüber, dass diese Lebensmittel schädlich sind. Zugleich schlug die Regierung neue Regeln für Schulessen vor: weniger zugesetzter Zucker, keine künstlichen Süßstoffe, mehr Eiweiß und Vollkorn, kein Frittiertes. Rollins schätzt die Kosten auf 4 bis 8 Milliarden Dollar über fünf Jahre; nach einer 30-tägigen Kommentierungsphase dürften die Regeln frühestens in rund einem Jahr greifen. Der Schulkantinen-Verband begrüßte das Ziel, äußerte aber Bedenken zu Kosten und Personal.",
-      "quelle": "NBC News",
-      "datum_artikel": "2026-12-02",
+      "titel": "Trump unterschreibt Reform für schnellere Genehmigung von Energieprojekten",
+      "text": "Präsident Trump hat am Donnerstag bei einer Zeremonie im Innenministerium das Gesetz zur Beschleunigung von Genehmigungsverfahren unterzeichnet (Bipartisan American Affordability and Jobs Act). Nachdem das Repräsentantenhaus am Dienstag mit 249 zu 176 Stimmen zugestimmt hatte, ist die Reform damit nun in Kraft gesetzt. Sie soll den Bau von Gaspipelines, Kraftwerken, Stromleitungen, Bergbau- und Erneuerbaren-Projekten beschleunigen. Die Regierung erwartet dadurch bis zu 1,5 Billionen Dollar an neuen Energie-Investitionen. Die Washington Post hebt hervor, dass es einer der seltenen Fälle ist, in denen Trump mit den Demokraten zusammengearbeitet hat. Fachleute warnen, dass Verbraucher mögliche Entlastungen bei den Energiekosten wohl erst nach Jahren spüren werden.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-12-03",
       "land": "USA"
+    },
+    {
+      "titel": "Merz in München: KI-Rechenleistung bis 2030 mindestens vervierfachen",
+      "text": "Bundeskanzler Friedrich Merz hat am Donnerstag in München die Konferenz Choose Europe 2026 eröffnet, die Bundesregierung und EU-Kommission gemeinsam ausrichten, um internationale Forscher nach Europa zu holen. Merz nannte die Initiative eine strategische Investition und sagte, Europa werde ein sicherer Hafen für freie Wissenschaft und freies Denken bleiben. Er forderte, den EU-Haushalt ab 2028 stärker auf Wettbewerbsfähigkeit, Souveränität und Verteidigung auszurichten, und dass aus Forschungsergebnissen öfter Unternehmen entstehen, die in Europa bleiben. Konkret sagte Merz, Deutschlands KI-Rechenkapazität solle bis 2030 mindestens vervierfacht werden, und eine der geplanten europäischen KI-Gigafabriken solle in Deutschland entstehen – einen Standort nannte er nicht. Die Grünen kritisierten die Konferenz als Schaufenster-Veranstaltung und warnten vor dem Sparkurs der Bundesregierung.",
+      "quelle": "Bundesregierung",
+      "datum_artikel": "2026-12-03",
+      "land": "Deutschland"
     }
   ]
 }
