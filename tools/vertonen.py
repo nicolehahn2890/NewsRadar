@@ -1,4 +1,4 @@
-"""Briefing vertonen: macht aus newsletter_latest.json eine MP3-Aufnahme.
+"""Briefing vertonen: macht aus newsletter_latest.json eine Audio-Aufnahme (M4A).
 
 Läuft automatisch in GitHub (Workflow .github/workflows/seite.yml) nach jedem
 Push auf main. Stimme: Piper „Thorsten" (de_DE-thorsten-high, Lizenz CC0),
@@ -12,7 +12,7 @@ Nachrichtensprecher sie ausspricht. Ohne diesen Schritt bekäme die Stimme
 englische Laute, die sie nie gelernt hat, und nuschelt.
 
 Ergebnis im Zielordner (Standard: _site/audio):
-  briefing-<prüfsumme>.mp3   die ganze Ausgabe am Stück
+  briefing-<prüfsumme>.m4a   die ganze Ausgabe am Stück (AAC im MP4-Behälter)
   briefing.json              Kapitel: wo jede Meldung beginnt und endet
 
 Aufruf:  python tools/vertonen.py <modell.onnx> [newsletter.json] [zielordner]
@@ -24,7 +24,7 @@ import re
 import sys
 import unicodedata
 
-import lameenc
+import av
 import numpy as np
 from piper import PiperVoice, espeakbridge
 from piper.config import SynthesisConfig
@@ -44,7 +44,13 @@ PAUSE_SATZ = 0.28
 PAUSE_TITEL = 0.55
 PAUSE_RUBRIK = 0.6
 PAUSE_MELDUNG = 1.0
-MP3_KBPS = 48
+AAC_BITRATE = 48000
+
+# Format: AAC in M4A statt MP3. Unsere MP3 hatte keinen Längen-Kopf (Xing/Info);
+# das iPhone behandelte sie dann wie einen Live-Stream – Springen zur nächsten
+# Meldung, einzelne Meldungen und Weiterhören nach Pause gingen nicht
+# (Nicole, 4. Dezember 2026). M4A ist Apples eigenes Format mit fester Länge
+# und Sprungtabelle; der Kopf steht vorn (faststart), damit es sofort startet.
 
 # Abkürzungen ausschreiben, Zeichen in Worte fassen (gilt für deutschen Text)
 SAY_RULES = [
@@ -327,6 +333,25 @@ class Recorder:
             self.pcm += self.audio(laute)
 
 
+def m4a_schreiben(pfad, pcm, rate):
+    """16-Bit-Mono-PCM als AAC in eine M4A-Datei schreiben."""
+    samples = np.frombuffer(bytes(pcm), dtype=np.int16)
+    with av.open(pfad, 'w', format='ipod', options={'movflags': '+faststart'}) as box:
+        spur = box.add_stream('aac', rate=rate)
+        spur.layout = 'mono'
+        spur.bit_rate = AAC_BITRATE
+        stueck = 1024 * 32
+        for i in range(0, len(samples), stueck):
+            teil = samples[i:i + stueck].reshape(1, -1)
+            frame = av.AudioFrame.from_ndarray(teil, format='s16', layout='mono')
+            frame.sample_rate = rate
+            frame.pts = i
+            for paket in spur.encode(frame):
+                box.mux(paket)
+        for paket in spur.encode(None):
+            box.mux(paket)
+
+
 def main():
     model = sys.argv[1]
     src = sys.argv[2] if len(sys.argv) > 2 else 'newsletter_latest.json'
@@ -359,17 +384,13 @@ def main():
             })
             rec.pause(PAUSE_MELDUNG)
 
-    enc = lameenc.Encoder()
-    enc.set_bit_rate(MP3_KBPS)
-    enc.set_in_sample_rate(rec.rate)
-    enc.set_channels(1)
-    enc.set_quality(2)
-    mp3 = enc.encode(bytes(rec.pcm)) + enc.flush()
-
     os.makedirs(out, exist_ok=True)
-    name = 'briefing-' + hashlib.sha1(mp3).hexdigest()[:10] + '.mp3'
-    with open(os.path.join(out, name), 'wb') as f:
-        f.write(mp3)
+    tmp = os.path.join(out, 'briefing.tmp.m4a')
+    m4a_schreiben(tmp, rec.pcm, rec.rate)
+    with open(tmp, 'rb') as f:
+        daten = f.read()
+    name = 'briefing-' + hashlib.sha1(daten).hexdigest()[:10] + '.m4a'
+    os.replace(tmp, os.path.join(out, name))
     manifest = {
         'generiert': data.get('generiert', ''),
         'stimme': 'Thorsten (Piper, CC0)',
@@ -381,7 +402,7 @@ def main():
         json.dump(manifest, f, ensure_ascii=False, indent=1)
     if rec.unbekannt:
         print('Hinweis: unbekannte Laute übersprungen:', ' '.join(sorted(rec.unbekannt)))
-    print(f'{len(chapters)} Meldungen, {rec.seconds / 60:.1f} Minuten, {len(mp3) / 1e6:.1f} MB -> {name}')
+    print(f'{len(chapters)} Meldungen, {rec.seconds / 60:.1f} Minuten, {len(daten) / 1e6:.1f} MB -> {name}')
 
 
 if __name__ == '__main__':

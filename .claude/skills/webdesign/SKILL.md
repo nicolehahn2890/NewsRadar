@@ -64,7 +64,8 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
     203689/290497) – heruntergeladene Stimmen erscheinen nie. Nicole fand Anna
     unverständlich; zusätzlich rechnet Safari das Sprechtempo nicht linear um.
   - **Erzeugung:** `tools/vertonen.py` macht aus `newsletter_latest.json` eine
-    MP3 am Stück (48 kbit/s mono) + `audio/briefing.json` mit Kapiteln
+    **M4A (AAC, 48 kbit/s mono, `+faststart`, über PyAV `av`)** am Stück +
+    `audio/briefing.json` mit Kapiteln
     (`rubrik`, `index`, `titel`, `start`, `ende` in Sekunden; Gesamt-`dauer`).
     Reihenfolge: Rubrik-Ansage, dann je Meldung Titel + Text, 1 s Pause
     zwischen Meldungen. Das Skript baut die Lautschrift selbst (nicht über
@@ -105,8 +106,17 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
     am Stück (`continuous`, mit Rubrik-Ansagen); mit Quellen-Filter wird von
     Kapitel zu Kapitel gesprungen; „Anhören“ an einer Karte stoppt am
     Kapitelende. Start immer direkt im Tipp-Ereignis (`playFrom`), sonst
-    blockiert iOS den Ton; Sprung vor dem Laden über `pendingSeek` + kurz stumm.
+    blockiert iOS den Ton. Springen über `seekTo` → `seekTarget`: Ziel bleibt
+    gesetzt und wird bei `loadedmetadata`/`canplay`/`playing`/`seeked`/
+    `timeupdate` erneut versucht, bis die Position wirklich stimmt (max. 8 s,
+    solange stumm). Nach Pause merkt sich `resumeAt` die Stelle; springt Safari
+    beim Weiterhören zurück, geht es dorthin zurück.
     Zurück = Anfang der Meldung (nach > 3 s) bzw. vorige Meldung.
+  - **Nicht zurück zu MP3!** Bis 4. Dezember 2026 war es MP3 (lameenc) ohne
+    Längen-Kopf (Xing/Info). Das iPhone hielt die Datei für einen Live-Stream:
+    Weiter-Pfeil, einzelne Meldung und Weiterhören nach Pause landeten immer
+    bei Meldung 1 (Nicoles Meldung). Headless-Chromium kann kein AAC – für
+    lokale Tests eine MP3-Kopie erzeugen und in `briefing.json` eintragen.
   - **Tempo:** `TEMPOS` 0,8–1,5 über `playbackRate` (linear, Tonhöhe bleibt),
     gespeichert in `nr-tempo`. Knopf „1× Tempo“ neben „Briefing anhören“ und
     `#p-rate` im Player öffnen das Fenster „Vorlese-Tempo“ (`#sheet`).
@@ -155,11 +165,13 @@ KI-Design aussehen; das Prisma hochwertig ausarbeiten.
    `theme-color`, `localStorage('nr-theme')`), keine waagerechte Scrollleiste,
    keine Konsolenfehler.
 3. Vorlesen testen: Aufnahme lokal erzeugen (venv mit `piper-tts==1.8.0`
-   und `lameenc`, Modell von huggingface.co – Host ist in der Cloud-Umgebung
+   und `av==19.0.2`, Modell von huggingface.co – Host ist in der Cloud-Umgebung
    freigegeben), `_site/` wie im Workflow zusammenstellen und über einen
    Server **mit Range-Unterstützung** ausliefern (`python3 -m http.server`
    kann das nicht – dann klappt das Springen nicht). Headless-Chromium spielt
-   MP3. Durchspielen: ganzes Briefing, weiter/zurück, Pause, Tempo,
+   kein AAC → MP3-Kopie zum Testen (siehe oben). Safari-Verhalten simulieren:
+   `currentTime`-Setter per `addInitScript` die ersten Sprünge ignorieren
+   lassen. Durchspielen: ganzes Briefing, weiter/zurück, Pause, Tempo,
    Einzel-Karte bis Kapitelende, Quellen-Filter mit mehreren Meldungen,
    Fall ohne `audio/briefing.json`.
 4. `python3 -c "import json; json.load(open('newsletter_latest.json'))"`.

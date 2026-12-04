@@ -1259,7 +1259,12 @@
     mode: 'all',        // all | single
     continuous: false,  // ganze Aufnahme am Stück (Briefing mit Filter „Alle“)
     rate: 1,
-    pendingSeek: null,
+    seekTarget: null,   // Sprungziel, bis das Gerät wirklich dort angekommen ist
+    seekSince: 0,
+    lastTry: 0,
+    resumeAt: null,     // Stelle beim Pausieren
+    guardUntil: 0,
+    muteTimer: null,
     sheetOpen: false,
     lastFocus: null,
 
@@ -1275,14 +1280,10 @@
       this.updateRateLabel();
 
       const a = this.audio = document.getElementById('nr-audio');
-      a.addEventListener('loadedmetadata', () => {
-        this.applyRate();
-        if (this.pendingSeek !== null) {
-          try { a.currentTime = this.pendingSeek; } catch (e) {}
-          this.pendingSeek = null;
-        }
-      });
-      a.addEventListener('seeked', () => { a.muted = false; });
+      a.addEventListener('loadedmetadata', () => { this.applyRate(); this.trySeek(); });
+      a.addEventListener('canplay', () => this.trySeek());
+      a.addEventListener('playing', () => this.trySeek());
+      a.addEventListener('seeked', () => this.checkSeek());
       a.addEventListener('timeupdate', () => this.onTime());
       a.addEventListener('ended', () => this.stop());
       a.addEventListener('error', () => {
@@ -1293,10 +1294,13 @@
       // Pause/Start auch über Sperrbildschirm, Kopfhörer oder Kontrollzentrum
       a.addEventListener('play', () => {
         this.applyRate();
+        this.guardUntil = Date.now() + 5000;
         if (this.state === 'paused') { this.state = 'playing'; this.render(); }
       });
       a.addEventListener('pause', () => {
-        if (this.state === 'playing' && !a.ended) { this.state = 'paused'; this.render(); }
+        if (this.state === 'idle' || a.ended) return;
+        if (this.seekTarget === null) this.resumeAt = a.currentTime;
+        if (this.state === 'playing') { this.state = 'paused'; this.render(); }
       });
 
       if ('mediaSession' in navigator) {
@@ -1349,26 +1353,54 @@
     playFrom(sec) {
       const a = this.audio;
       const src = new URL(audioInfo.datei, location.href).href;
-      if (a.src !== src) {
-        a.src = src;
-        this.pendingSeek = sec > 0 ? sec : null;
-        a.muted = sec > 0;                       // bis zum Sprung stumm, kein Anfangs-Fetzen
-        setTimeout(() => { a.muted = false; }, 2500);
-      } else {
-        this.seekTo(sec);
-      }
+      if (a.src !== src) a.src = src;
+      this.seekTo(sec);
       this.applyRate();
       const p = a.play();
       if (p && p.catch) p.catch(() => { if (this.state === 'playing') { this.state = 'paused'; this.render(); } });
     },
 
+    // Springen, bis das Gerät wirklich an der Stelle ist: Safari auf dem
+    // iPhone ignoriert einen Sprung gern, solange die Datei noch lädt.
     seekTo(sec) {
       const a = this.audio;
-      if (a.readyState >= 1) {
-        try { a.currentTime = sec; } catch (e) {}
-      } else {
-        this.pendingSeek = sec;
-      }
+      this.resumeAt = null;
+      this.seekTarget = sec;
+      this.seekSince = Date.now();
+      this.lastTry = 0;
+      if (Math.abs(a.currentTime - sec) >= 1) this.setMuted(true);  // kein Fetzen von der falschen Stelle
+      this.trySeek();
+    },
+
+    trySeek() {
+      const a = this.audio;
+      const now = Date.now();
+      if (this.seekTarget === null || a.readyState < 1 || a.seeking) return;
+      if (Math.abs(a.currentTime - this.seekTarget) < 1) return;   // checkSeek bestätigt
+      if (now - this.seekSince > 8000) { this.endSeek(); return; }  // aufgeben statt endlos stumm
+      if (now - this.lastTry < 300) return;
+      this.lastTry = now;
+      this.setMuted(true);
+      try { a.currentTime = this.seekTarget; } catch (e) {}
+    },
+
+    checkSeek() {
+      const a = this.audio;
+      if (this.seekTarget === null || a.seeking || a.readyState < 1) return;
+      if (Math.abs(a.currentTime - this.seekTarget) < 1) this.endSeek();
+      else this.trySeek();
+    },
+
+    endSeek() {
+      this.seekTarget = null;
+      this.setMuted(false);
+    },
+
+    setMuted(on) {
+      const a = this.audio;
+      clearTimeout(this.muteTimer);
+      a.muted = on;
+      if (on) this.muteTimer = setTimeout(() => { a.muted = false; }, 9000);
     },
 
     applyRate() {
@@ -1379,8 +1411,14 @@
     },
 
     onTime() {
-      if (this.state === 'idle' || this.pendingSeek !== null) return;
+      if (this.state === 'idle') return;
+      if (this.seekTarget !== null) { this.checkSeek(); return; }
       const t = this.audio.currentTime;
+      // Safari fängt nach einer Pause manchmal wieder bei 0 an: zurück an die alte Stelle
+      if (this.resumeAt !== null) {
+        if (Date.now() > this.guardUntil && this.state === 'playing') this.resumeAt = null;
+        else if (t < this.resumeAt - 2) { this.seekTo(this.resumeAt); return; }
+      }
       const item = this.queue[this.idx];
       if (!item) return;
       if (this.continuous) {
@@ -1466,7 +1504,9 @@
 
     stop() {
       this.state = 'idle';           // zuerst, damit das pause-Ereignis nichts mehr ändert
-      this.pendingSeek = null;
+      this.seekTarget = null;
+      this.resumeAt = null;
+      this.setMuted(false);
       try { this.audio.pause(); } catch (e) {}
       this.queue = [];
       this.idx = 0;

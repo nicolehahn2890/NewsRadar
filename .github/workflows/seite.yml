@@ -45,7 +45,7 @@ jobs:
         continue-on-error: true
         timeout-minutes: 15
         run: |
-          pip install --quiet piper-tts==1.8.0 lameenc==1.9.0
+          pip install --quiet piper-tts==1.8.0 av==19.0.2
           mkdir -p .voice
           curl -fsSL --retry 3 -o .voice/thorsten.onnx "$VOICE_URL.onnx"
           curl -fsSL --retry 3 -o .voice/thorsten.onnx.json "$VOICE_URL.onnx.json"
