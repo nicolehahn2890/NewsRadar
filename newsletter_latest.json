@@ -1,64 +1,64 @@
 {
-  "datum": "Freitag, 4. Dezember 2026",
-  "generiert": "2026-12-04",
+  "datum": "Samstag, 5. Dezember 2026",
+  "generiert": "2026-12-05",
   "ki_stories": [
     {
-      "titel": "MiniMax stellt Riesenmodell M4 für chinesische Chips vor – Aktie springt um 48 Prozent",
-      "text": "Das chinesische KI-Labor MiniMax hat am Donnerstag sein neues Modell M4 veröffentlicht. Nach Firmenangaben hat es 2,7 Billionen Parameter und ist gezielt darauf ausgelegt, gut auf in China hergestellten Chips zu laufen. Hintergrund sind die verschärften US-Exportregeln, die chinesischen Firmen den Zugang zu NVIDIA-Hochleistungschips weiter erschweren – zuletzt hatte etwa Z.ai deshalb sein Top-Modell verschoben. Bloomberg weist darauf hin, dass die von MiniMax genannten Leistungswerte noch nicht unabhängig überprüft sind. An der Börse in Hongkong kam die Ankündigung trotzdem gut an: Die MiniMax-Aktie sprang um 48 Prozent. Der Start zeigt, dass Chinas KI-Firmen versuchen, sich mit eigener Hardware vom US-Angebot unabhängig zu machen.",
-      "quelle": "Bloomberg",
+      "titel": "Amazon nimmt die meisten KI-Spielzeuge aus dem Shop und verlangt künftig eine Vorab-Freigabe",
+      "text": "Amazon hat die meisten KI-gestützten Spielzeuge von seinem Marktplatz entfernt. Neue Angebote dürfen nur noch nach vorheriger Prüfung und Freigabe durch Amazon gelistet werden – ähnlich wie bisher bei Feuerlöschern, Reifen oder Schwimmwesten. Händler müssen nachweisen, dass die Spielzeuge sicher sind und den Datenschutz einhalten; verlangt werden außerdem Inhaltsfilter, Elternkontrollen und die Möglichkeit, die Daten der Kinder einzusehen und zu löschen. Auslöser waren Tests von NBC News und unabhängige Untersuchungen, bei denen KI-Plüschtiere und Roboter seltsame und unangemessene Antworten gegeben hatten; auch Macy's, Walmart und Target nahmen danach einzelne Produkte aus dem Sortiment. Mehr als 150 Kinderschutz-Organisationen hatten Amazon und eBay zuvor aufgefordert, solche Chatbot-Spielzeuge erst nach unabhängigen Tests zu verkaufen. Offen ist noch, welche Produkte Amazon künftig konkret zulässt.",
+      "quelle": "NBC News",
       "datum_artikel": "2026-12-03"
     },
     {
-      "titel": "Anthropic plant eigenes KI-Labor in Indien – Zusammenarbeit mit Behörden",
-      "text": "Anthropic will in Indien ein sogenanntes Applied-AI-Labor aufbauen, das KI-Anwendungen für den öffentlichen Sektor entwickelt. Das Labor soll mit Ministerien und Behörden des Zentralstaats und der Bundesstaaten, mit Forschungsinstituten und gemeinnützigen Organisationen zusammenarbeiten und voraussichtlich Anfang 2027 starten. Besetzt wird es zunächst mit einem kleinen Team lokal eingestellter Ingenieure; erste Projekte sollen Cyberabwehr und Gesundheitswesen betreffen. Anthropic baut dabei auf bestehende Kooperationen mit der indischen E-Government-Behörde NeGD und dem Cyber-Notfallteam CERT-In auf. Indien gilt nach den USA als zweitgrößter Markt des Unternehmens, im Februar 2026 wurde bereits ein Büro in Bengaluru eröffnet. Zu Budget und genauer Teamgröße machte Anthropic keine Angaben.",
+      "titel": "US-Chipregeln reichen bis Brasilien: Banken stoppen 1,2-Milliarden-Kredit für ByteDance-Rechenzentrum",
+      "text": "Banken prüfen einen Kredit über 1,2 Milliarden Dollar für ein geplantes Rechenzentrum des TikTok-Mutterkonzerns ByteDance in Brasilien neu, wie Bloomberg berichtet. Es geht um den 300-Megawatt-Campus Pecém des brasilianischen Entwicklers Omnia; an der Finanzierung sind unter anderem BNP Paribas, Citigroup, Santander, Bank of China und ICBC beteiligt. Hintergrund ist eine neue US-Exportregel, die seit dem 19. November den Zugriff auf moderne KI-Chips in Brasilien und vier weiteren Ländern an Genehmigungen knüpft – vor allem für Firmen mit Sitz in China. Die Banken haben ihr Ziel verpasst, den Kredit bis November abzuschließen; gebaut wird laut Berichten aber weiter. Fachleute erwarten, dass chinesische Tech-Konzerne es dadurch deutlich schwerer haben, KI-Rechenzentren im Ausland aufzubauen, auch wenn es nicht unmöglich wird.",
       "quelle": "Bloomberg",
       "datum_artikel": "2026-12-03"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Meta will für Milliarden Googles KI-Chips mieten – Konkurrenz für NVIDIA",
-      "text": "Meta steht laut Bloomberg kurz vor einem Vertrag, um über fünf Jahre Rechenleistung mit Googles eigenen KI-Chips (TPUs) im Umfang von rund 375 Megawatt zu mieten. Vermieter ist Crux AI, ein Gemeinschaftsunternehmen, an dem der Finanzinvestor Blackstone die Mehrheit hält; Meta würde damit etwa drei Viertel der 500 Megawatt belegen, die Crux im kommenden Jahr vermieten will. Zusätzlich verhandelt Meta demnach über einen separaten Deal direkt mit Google Cloud, der ebenfalls zig Milliarden Dollar wert sein könnte. Meta würde die Chips nicht kaufen, sondern nur nutzen. Für Google wäre es ein großer Erfolg beim Versuch, seine TPUs als Alternative zu NVIDIA-Grafikchips zu verkaufen. Unterschrieben ist noch nichts; Meta, Google und Blackstone wollten sich nicht äußern.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-02",
-      "unternehmen": "Meta"
+      "titel": "OpenAI verfehlt internes Umsatzziel um rund 20 Prozent – KI- und Chipaktien geraten unter Druck",
+      "text": "OpenAI bleibt laut einem Bericht des Wall Street Journal deutlich hinter seinem internen Umsatzziel für das vierte Quartal zurück. Der hochgerechnete Jahresumsatz lag Ende November bei rund 50 Milliarden Dollar und damit etwa 20 Prozent unter Plan. Als Hauptgrund gilt die schwache Nachfrage nach dem neuen Modell GPT-6.2. Bloomberg berichtet, dass der Bericht am Freitag einen weltweiten Ausverkauf bei KI-Werten auslöste: Rechenzentrums-Anbieter wie CoreWeave fielen um rund 12 Prozent, Broadcom und AMD um etwa 8 Prozent, auch die Anthropic-Aktie gab zeitweise rund 5,5 Prozent nach. Aus dem Umfeld von OpenAI hieß es, der langfristige Trend sei weiter stark und interne Ziele könnten schwanken. Der Bericht kommt zu einem heiklen Zeitpunkt, weil OpenAI gerade um eine Finanzierungsrunde von bis zu 20 Milliarden Dollar ringt.",
+      "quelle": "Wall Street Journal",
+      "datum_artikel": "2026-12-04",
+      "unternehmen": "OpenAI"
     },
     {
-      "titel": "US-Kongress will strengere China-Chipregeln ins Verteidigungsgesetz schreiben – NVIDIA und ASML betroffen",
-      "text": "Der US-Kongress ist einem Gesetz für härtere Beschränkungen beim Verkauf von KI-Chips und Chip-Maschinen nach China deutlich näher gekommen. Drei Vorlagen – AI Overwatch Act, Chip Security Act und MATCH Act – sollen an das jährliche Verteidigungsgesetz (NDAA) angehängt werden; als Letzter stimmte Senats-Bankenausschusschef Tim Scott zu. Der Chip Security Act zielt auf NVIDIA-Chips, die legal ins Ausland verkauft und dann nach China umgeleitet werden; der MATCH Act würde die Exporte von Maschinenbauern wie ASML und Tokyo Electron weiter einschränken. Neu gegenüber der Anhörung von NVIDIA-Chef Huang Anfang der Woche: Die Regeln haben nun einen konkreten Weg ins Gesetz. Die Niederlande und die EU-Kommission hatten sich gegen den MATCH Act gewehrt. Die endgültige Abstimmung über das Verteidigungspaket steht noch aus.",
+      "titel": "NVIDIA verpasst erstmals seit 2006 Frist für Quartalsbericht – Konzern räumt Kontrollmängel ein",
+      "text": "Nach der Befragung von Firmenchef Jensen Huang im Kongress gibt es eine neue Wendung: NVIDIA hat am Freitag die Frist für seinen Quartalsbericht (Form 10-Q) bei der US-Börsenaufsicht SEC verpasst – zum ersten Mal seit 2006. Als Grund nennt der Konzern 'wesentliche Schwächen' in den internen Kontrollen; das Management habe an der Spitze nicht den richtigen Ton gesetzt. Frühere Aussagen zur Wirksamkeit dieser Kontrollen im Jahresbericht sollen nicht mehr gelten. Hintergrund ist die seit 8. November laufende Untersuchung des Verwaltungsrats zu Huangs Verbindung zu einer früheren Managerin des Cloud-Anbieters Megaspeed; geprüft wird auch, ob Exportregeln verletzt wurden. Der Bericht soll laut CNBC bis Mittwoch nachgereicht werden. Die NVIDIA-Aktie fiel am Freitag um 7,8 Prozent und nachbörslich um weitere rund 2 Prozent.",
       "quelle": "Bloomberg",
       "datum_artikel": "2026-12-04",
       "unternehmen": "NVIDIA"
+    },
+    {
+      "titel": "SK Hynix stoppt 45-Milliarden-Dollar-Chipfabrik im Bundesstaat New York",
+      "text": "Solidigm, die US-Tochter des südkoreanischen Speicherchip-Herstellers SK Hynix, hat ihre Pläne für zwei NAND-Speicherchip-Fabriken in Marcy im Bundesstaat New York aufgegeben, wie Reuters und Bloomberg berichten. Geplant waren Investitionen von rund 45 Milliarden Dollar, langfristig bis zu 100 Milliarden, und etwa 5.000 Arbeitsplätze. Als Gründe gelten ein schwächerer Markt für NAND-Speicher und fehlende US-Genehmigungen für neue Produktionsanlagen im chinesischen Werk Dalian, aus dessen Gewinnen das US-Projekt finanziert werden sollte. Das Büro von Gouverneurin Kathy Hochul bestätigte den Rückzug und bedauerte, dass die Trump-Regierung keinen Weg für die Investition frei gemacht habe. Solidigm prüft nun Standorte in anderen Ländern; die SK-Hynix-Aktie fiel im US-Handel um mehr als 5 Prozent.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-04",
+      "unternehmen": "SK Hynix"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "KI-Warnung zur Verschlüsselung: Cyber-Aktien springen bis zu 17 Prozent, Banken und Krypto fallen",
-      "text": "Ein ungewöhnlicher Aufruf hat am Donnerstag die Märkte bewegt: Der US-Geheimdienst NSA und die Cyberbehörde CISA forderten, die Umstellung auf sogenannte Post-Quanten-Verschlüsselung sofort zu beschleunigen – erstmals mit Verweis auf aktuelle KI-Entdeckungen. Apple, Amazon, Anthropic, Google, Microsoft, OpenAI, Oracle und Cloudflare unterstützten den Appell in einer gemeinsamen Erklärung; zuvor hatte Anthropic gemeldet, dass ein internes Claude-Modell eine theoretische Schwachstelle in solchen Verfahren gefunden hat. CISA betonte, es gebe keine unmittelbare, breite Bedrohung für heute genutzte Verschlüsselung. Trotzdem stiegen Cybersecurity-Aktien kräftig: Palo Alto Networks zeitweise um bis zu 17 Prozent, F5 um rund 18 Prozent. Krypto- und Bankwerte gaben dagegen nach; im DAX war die Deutsche Börse mit rund 4 Prozent Minus größter Verlierer, auch Deutsche Bank und Commerzbank fielen. Microsoft und Meta verloren rund 2 bis 3 Prozent.",
+      "titel": "Überraschung am US-Arbeitsmarkt: 6.000 Jobs weniger im November – Nasdaq fällt um 2,4 Prozent",
+      "text": "Die US-Wirtschaft hat im November überraschend 6.000 Stellen abgebaut; erwartet worden war ein Plus von rund 85.000 bis 90.000 Jobs. Zusätzlich wurden die Zahlen für September und Oktober um zusammen 78.000 Stellen nach unten korrigiert. Die Arbeitslosenquote blieb bei 4,0 Prozent – allerdings nur, weil rund 180.000 Menschen den Arbeitsmarkt verlassen haben. Zusammen mit dem Ausverkauf bei KI-Werten drückte das die Kurse: Der S&P 500 verlor am Freitag etwa 1,5 Prozent, die Nasdaq rund 2,4 Prozent, der Dow etwa 0,8 Prozent; der Angstindex VIX stieg um rund 17 Prozent, Gold legte als sicherer Hafen etwa 1,2 Prozent zu und Bitcoin fiel unter 50.000 Dollar. Für die Fed-Sitzung kommende Woche rechnen Händler laut Bloomberg trotzdem weiter mit einer Zinserhöhung um 0,25 Prozentpunkte, die Wetten auf weitere Erhöhungen danach sind aber gesunken.",
       "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-03"
+      "datum_artikel": "2026-12-04"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Shutdown-Frist 11. Dezember: Senatoren sehen Weg zu Einigung – Streit um Grenzen für den Iran-Krieg",
-      "text": "Eine Woche vor Ablauf der Finanzierung der US-Bundesbehörden am 11. Dezember sehen Senatoren beider Parteien einen Weg zu einer Einigung. Mehrheitsführer John Thune hat für Anfang nächster Woche eine erste Verfahrensabstimmung über ein Gesetz des Repräsentantenhauses angesetzt, das als Träger für den überparteilichen Kompromiss dienen soll; der Gesetzestext müsste bis Montag stehen. Neu ist, dass die Demokraten eine Einigung mit Einschränkungen für den Krieg gegen den Iran verknüpfen wollen: Senator Chris Coons nannte eine Abstimmung über ein Ende offensiver Militäreinsätze als eine der diskutierten Optionen. Einige Republikaner zeigten sich offen dafür, andere erwarten, dass Präsident Trump trotzdem Spielraum behalten würde. Gelingt keine Einigung, droht der dritte teilweise Regierungsstillstand dieses Jahres; Luftfahrtverbände warnten vor Folgen für den Reiseverkehr über die Feiertage.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-03",
+      "titel": "Früherer Sicherheitsberater John Bolton muss sechs Monate ins Gefängnis",
+      "text": "Ein Bundesgericht in Greenbelt (Maryland) hat John Bolton, den früheren Nationalen Sicherheitsberater von Präsident Trump, am Freitag zu sechs Monaten Haft verurteilt. Bolton hatte sich schuldig bekannt, Geheiminformationen unsachgemäß behandelt zu haben; laut Anklage hatte er über private E-Mail-Konten mehr als 1.000 Seiten vertraulicher Unterlagen aus seiner Zeit im Weißen Haus an Familienangehörige geschickt. Ein mit dem Iran verbundener Hacker soll später sein privates E-Mail-Konto geknackt haben. Die Staatsanwaltschaft hatte fünf Jahre Haft gefordert; zusätzlich muss Bolton nach AP-Angaben mehr als 2 Millionen Dollar zahlen. Vor Gericht sagte Bolton, er habe sich schwer geirrt, und entschuldigte sich. Er soll die Haft bis Februar antreten. Laut ABC News ist er der erste prominente Trump-Kritiker, der in Trumps zweiter Amtszeit erfolgreich strafrechtlich verfolgt und zu Haft verurteilt wurde.",
+      "quelle": "Associated Press",
+      "datum_artikel": "2026-12-04",
       "land": "USA"
     },
     {
-      "titel": "Trump unterschreibt Reform für schnellere Genehmigung von Energieprojekten",
-      "text": "Präsident Trump hat am Donnerstag bei einer Zeremonie im Innenministerium das Gesetz zur Beschleunigung von Genehmigungsverfahren unterzeichnet (Bipartisan American Affordability and Jobs Act). Nachdem das Repräsentantenhaus am Dienstag mit 249 zu 176 Stimmen zugestimmt hatte, ist die Reform damit nun in Kraft gesetzt. Sie soll den Bau von Gaspipelines, Kraftwerken, Stromleitungen, Bergbau- und Erneuerbaren-Projekten beschleunigen. Die Regierung erwartet dadurch bis zu 1,5 Billionen Dollar an neuen Energie-Investitionen. Die Washington Post hebt hervor, dass es einer der seltenen Fälle ist, in denen Trump mit den Demokraten zusammengearbeitet hat. Fachleute warnen, dass Verbraucher mögliche Entlastungen bei den Energiekosten wohl erst nach Jahren spüren werden.",
-      "quelle": "Washington Post",
-      "datum_artikel": "2026-12-03",
-      "land": "USA"
-    },
-    {
-      "titel": "Merz in München: KI-Rechenleistung bis 2030 mindestens vervierfachen",
-      "text": "Bundeskanzler Friedrich Merz hat am Donnerstag in München die Konferenz Choose Europe 2026 eröffnet, die Bundesregierung und EU-Kommission gemeinsam ausrichten, um internationale Forscher nach Europa zu holen. Merz nannte die Initiative eine strategische Investition und sagte, Europa werde ein sicherer Hafen für freie Wissenschaft und freies Denken bleiben. Er forderte, den EU-Haushalt ab 2028 stärker auf Wettbewerbsfähigkeit, Souveränität und Verteidigung auszurichten, und dass aus Forschungsergebnissen öfter Unternehmen entstehen, die in Europa bleiben. Konkret sagte Merz, Deutschlands KI-Rechenkapazität solle bis 2030 mindestens vervierfacht werden, und eine der geplanten europäischen KI-Gigafabriken solle in Deutschland entstehen – einen Standort nannte er nicht. Die Grünen kritisierten die Konferenz als Schaufenster-Veranstaltung und warnten vor dem Sparkurs der Bundesregierung.",
-      "quelle": "Bundesregierung",
-      "datum_artikel": "2026-12-03",
+      "titel": "Drohne beschädigt deutsche Botschaft in Kiew – Berlin bestellt Russlands Botschafter ein und liefert Iris-T-Raketen",
+      "text": "Eine Drohne ist am Mittwoch in unmittelbarer Nähe der deutschen Botschaft in Kiew abgestürzt und hat das Gebäude beschädigt, unter anderem gingen Scheiben zu Bruch. Die Mitarbeiter blieben unverletzt, weil sie sich in Schutzräumen aufhielten; die Botschaft arbeitet weiter. Einen Tag später bestellte das Auswärtige Amt auf Anweisung von Außenminister Johann Wadephul den russischen Botschafter Sergej Netschajew ein. Verteidigungsminister Boris Pistorius entschied zudem, der Ukraine kurzfristig weitere Lenkflugkörper für das Luftabwehrsystem Iris-T SLM aus Beständen der Bundeswehr zu liefern, nachdem Kiew um eine schnelle Lieferung gebeten hatte. Die russische Botschaft weist jede Verantwortung zurück: Es gebe keine Belege, dass der Schaden von einer russischen Drohne stamme und nicht von der ukrainischen Luftabwehr.",
+      "quelle": "Handelsblatt",
+      "datum_artikel": "2026-12-04",
       "land": "Deutschland"
     }
   ]
