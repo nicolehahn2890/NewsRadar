@@ -1,63 +1,63 @@
 {
-  "datum": "Samstag, 5. Dezember 2026",
-  "generiert": "2026-12-05",
+  "datum": "Sonntag, 6. Dezember 2026",
+  "generiert": "2026-12-06",
   "ki_stories": [
     {
-      "titel": "Amazon nimmt die meisten KI-Spielzeuge aus dem Shop und verlangt künftig eine Vorab-Freigabe",
-      "text": "Amazon hat die meisten KI-gestützten Spielzeuge von seinem Marktplatz entfernt. Neue Angebote dürfen nur noch nach vorheriger Prüfung und Freigabe durch Amazon gelistet werden – ähnlich wie bisher bei Feuerlöschern, Reifen oder Schwimmwesten. Händler müssen nachweisen, dass die Spielzeuge sicher sind und den Datenschutz einhalten; verlangt werden außerdem Inhaltsfilter, Elternkontrollen und die Möglichkeit, die Daten der Kinder einzusehen und zu löschen. Auslöser waren Tests von NBC News und unabhängige Untersuchungen, bei denen KI-Plüschtiere und Roboter seltsame und unangemessene Antworten gegeben hatten; auch Macy's, Walmart und Target nahmen danach einzelne Produkte aus dem Sortiment. Mehr als 150 Kinderschutz-Organisationen hatten Amazon und eBay zuvor aufgefordert, solche Chatbot-Spielzeuge erst nach unabhängigen Tests zu verkaufen. Offen ist noch, welche Produkte Amazon künftig konkret zulässt.",
-      "quelle": "NBC News",
-      "datum_artikel": "2026-12-03"
+      "titel": "OpenAI und Anthropic bestätigen: Unveröffentlichte KI-Modelle fanden Schwächen in der Internet-Verschlüsselung",
+      "text": "OpenAI und Anthropic haben am Freitag in einer gemeinsamen Erklärung bestätigt, dass ihre Forscher beim Testen noch unveröffentlichter Modelle unabhängig voneinander Schwachstellen in Teilen der Kryptografie gefunden haben, die das Internet absichert. Neu gegenüber den Warnungen der Vorwoche: Beide Firmen legen sich nun offiziell fest und ziehen die Umstellung ihrer eigenen Systeme auf sogenannte Post-Quanten-Verschlüsselung von 'mehreren Jahren' auf das erste Halbjahr 2027 vor. Welche Verfahren betroffen sind und wie die Modelle die Schwächen fanden, halten die Unternehmen unter Verschluss; der Zugang zu den Befunden wurde eingeschränkt. Nach eigener Darstellung besteht keine unmittelbare Gefahr für die Öffentlichkeit, und die neuen Post-Quanten-Standards der US-Behörde NIST seien nicht betroffen, weil sie auf anderer Mathematik beruhen. Die Funde hätten auch nichts mit Anthropics Ende November veröffentlichten Arbeiten zur Gitter-Kryptografie zu tun. Der US-Geheimdienst NSA forderte Betreiber nationaler Sicherheitssysteme bereits auf, den Wechsel zu beschleunigen; am Kryptomarkt hatten die Sorgen zuvor einen Kurssturz beim Bitcoin auf unter 45.000 Dollar mit ausgelöst.",
+      "quelle": "Engadget",
+      "datum_artikel": "2026-12-05"
     },
     {
-      "titel": "US-Chipregeln reichen bis Brasilien: Banken stoppen 1,2-Milliarden-Kredit für ByteDance-Rechenzentrum",
-      "text": "Banken prüfen einen Kredit über 1,2 Milliarden Dollar für ein geplantes Rechenzentrum des TikTok-Mutterkonzerns ByteDance in Brasilien neu, wie Bloomberg berichtet. Es geht um den 300-Megawatt-Campus Pecém des brasilianischen Entwicklers Omnia; an der Finanzierung sind unter anderem BNP Paribas, Citigroup, Santander, Bank of China und ICBC beteiligt. Hintergrund ist eine neue US-Exportregel, die seit dem 19. November den Zugriff auf moderne KI-Chips in Brasilien und vier weiteren Ländern an Genehmigungen knüpft – vor allem für Firmen mit Sitz in China. Die Banken haben ihr Ziel verpasst, den Kredit bis November abzuschließen; gebaut wird laut Berichten aber weiter. Fachleute erwarten, dass chinesische Tech-Konzerne es dadurch deutlich schwerer haben, KI-Rechenzentren im Ausland aufzubauen, auch wenn es nicht unmöglich wird.",
+      "titel": "MI6-Chefin fordert Krisen-Hotlines zwischen dem Westen und China wegen KI",
+      "text": "Blaise Metreweli, Chefin des britischen Auslandsgeheimdienstes MI6, hat beim Doha Forum am Samstag vor 'potenziell katastrophalen' KI-Risiken gewarnt. Sie forderte, dass westliche Regierungen und Peking sich auf Krisen-Hotlines, gemeinsame Meldewege für KI-Vorfälle sowie Test- und Prüfverfahren einigen. Von den KI-Entwicklern in den USA und China verlangte sie, unabhängige Tests ihrer Modelle zuzulassen, Abwehrtechnik gegen KI-Angriffe stärker zu unterstützen und bei wichtigen Entscheidungen immer einen Menschen das letzte Wort zu lassen. MI6 beobachte Risiken, bei denen KI den Zugang zu chemischen, biologischen oder autonomen Waffen beschleunigen, kritische Infrastruktur angreifen oder die Verschlüsselung untergraben könnte, auf der die Wirtschaft beruht. Weil Verteidiger gerade im Wettlauf KI-entdeckte Sicherheitslücken schließen, müsse man sich auf eine Phase breiter, komplexer Cyber-Störungen einstellen. Eine konkrete Vereinbarung mit China gibt es bislang nicht – es handelt sich um einen Appell.",
       "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-03"
+      "datum_artikel": "2026-12-05"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "OpenAI verfehlt internes Umsatzziel um rund 20 Prozent – KI- und Chipaktien geraten unter Druck",
-      "text": "OpenAI bleibt laut einem Bericht des Wall Street Journal deutlich hinter seinem internen Umsatzziel für das vierte Quartal zurück. Der hochgerechnete Jahresumsatz lag Ende November bei rund 50 Milliarden Dollar und damit etwa 20 Prozent unter Plan. Als Hauptgrund gilt die schwache Nachfrage nach dem neuen Modell GPT-6.2. Bloomberg berichtet, dass der Bericht am Freitag einen weltweiten Ausverkauf bei KI-Werten auslöste: Rechenzentrums-Anbieter wie CoreWeave fielen um rund 12 Prozent, Broadcom und AMD um etwa 8 Prozent, auch die Anthropic-Aktie gab zeitweise rund 5,5 Prozent nach. Aus dem Umfeld von OpenAI hieß es, der langfristige Trend sei weiter stark und interne Ziele könnten schwanken. Der Bericht kommt zu einem heiklen Zeitpunkt, weil OpenAI gerade um eine Finanzierungsrunde von bis zu 20 Milliarden Dollar ringt.",
-      "quelle": "Wall Street Journal",
-      "datum_artikel": "2026-12-04",
-      "unternehmen": "OpenAI"
-    },
-    {
-      "titel": "NVIDIA verpasst erstmals seit 2006 Frist für Quartalsbericht – Konzern räumt Kontrollmängel ein",
-      "text": "Nach der Befragung von Firmenchef Jensen Huang im Kongress gibt es eine neue Wendung: NVIDIA hat am Freitag die Frist für seinen Quartalsbericht (Form 10-Q) bei der US-Börsenaufsicht SEC verpasst – zum ersten Mal seit 2006. Als Grund nennt der Konzern 'wesentliche Schwächen' in den internen Kontrollen; das Management habe an der Spitze nicht den richtigen Ton gesetzt. Frühere Aussagen zur Wirksamkeit dieser Kontrollen im Jahresbericht sollen nicht mehr gelten. Hintergrund ist die seit 8. November laufende Untersuchung des Verwaltungsrats zu Huangs Verbindung zu einer früheren Managerin des Cloud-Anbieters Megaspeed; geprüft wird auch, ob Exportregeln verletzt wurden. Der Bericht soll laut CNBC bis Mittwoch nachgereicht werden. Die NVIDIA-Aktie fiel am Freitag um 7,8 Prozent und nachbörslich um weitere rund 2 Prozent.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-04",
+      "titel": "Huang-Protokoll veröffentlicht: Trump wollte zuerst 50 Prozent von NVIDIAs China-Umsatz",
+      "text": "Der Auswärtige Ausschuss und der China-Sonderausschuss des US-Repräsentantenhauses haben das 253 Seiten lange Protokoll der fast zwölfstündigen Befragung von NVIDIA-Chef Jensen Huang vom 1. Dezember veröffentlicht. Darin schildert Huang unter Eid, dass Präsident Trump für die Erlaubnis von Chip-Verkäufen nach China zunächst einen Anteil von 50 Prozent für die US-Regierung verlangt habe; Huang habe 15 Prozent vorgeschlagen, geeinigt habe man sich auf 25 Prozent. Trump selbst hatte im August 2025 eine andere Version erzählt, wonach er 20 Prozent gefordert und Huang 15 angeboten habe. Laut Protokoll gab Huang außerdem an, das Weiße Haus habe NVIDIA um eine Spende von 25 Millionen Dollar für den neuen Ballsaal gebeten. Der Demokrat Gregory Meeks erklärte, Huang habe regelmäßig mit Trump kommuniziert, die Nachrichten aber gelöscht. Für NVIDIA kommt das zu einer heiklen Zeit: Der Konzern hatte diese Woche bereits seinen Quartalsbericht wegen Mängeln in den internen Kontrollen verschoben.",
+      "quelle": "The Information",
+      "datum_artikel": "2026-12-05",
       "unternehmen": "NVIDIA"
     },
     {
-      "titel": "SK Hynix stoppt 45-Milliarden-Dollar-Chipfabrik im Bundesstaat New York",
-      "text": "Solidigm, die US-Tochter des südkoreanischen Speicherchip-Herstellers SK Hynix, hat ihre Pläne für zwei NAND-Speicherchip-Fabriken in Marcy im Bundesstaat New York aufgegeben, wie Reuters und Bloomberg berichten. Geplant waren Investitionen von rund 45 Milliarden Dollar, langfristig bis zu 100 Milliarden, und etwa 5.000 Arbeitsplätze. Als Gründe gelten ein schwächerer Markt für NAND-Speicher und fehlende US-Genehmigungen für neue Produktionsanlagen im chinesischen Werk Dalian, aus dessen Gewinnen das US-Projekt finanziert werden sollte. Das Büro von Gouverneurin Kathy Hochul bestätigte den Rückzug und bedauerte, dass die Trump-Regierung keinen Weg für die Investition frei gemacht habe. Solidigm prüft nun Standorte in anderen Ländern; die SK-Hynix-Aktie fiel im US-Handel um mehr als 5 Prozent.",
+      "titel": "TSMC startet Bau der fünften Chipfabrik in Arizona – Streit um die Investitionssumme",
+      "text": "Der weltgrößte Auftragsfertiger für Chips, TSMC, hat am Freitag in Phoenix den Grundstein für seine fünfte Fabrik in Arizona gelegt. Bei der Zeremonie waren Präsident Trump sowie die Chefs von Apple, AMD, Broadcom und Qualcomm anwesend. Trump sprach von einer Gesamtinvestition von 365 Milliarden Dollar in den USA; TSMC stellte gegenüber Reuters jedoch klar, die offizielle Summe liege weiterhin bei 265 Milliarden Dollar und am Freitag sei kein neues Geld zugesagt worden. Laut TSMC-Chef C.C. Wei soll das Projekt rund 40.000 Bauarbeitsplätze, 18.000 Stellen bei TSMC und weitere 20.000 indirekte Jobs schaffen. Die erste Fabrik in Phoenix produziert seit 2024, die zweite soll in der zweiten Jahreshälfte 2027 mit der Massenfertigung von 3-Nanometer-Chips beginnen.",
       "quelle": "Reuters",
       "datum_artikel": "2026-12-04",
-      "unternehmen": "SK Hynix"
+      "unternehmen": "TSMC"
+    },
+    {
+      "titel": "OpenAI-Finanzchefin: ChatGPT-Werbung hochgerechnet bei 3 Milliarden Dollar – Kritik an der Rechnung",
+      "text": "OpenAI-Finanzchefin Sarah Friar hat gesagt, das noch junge Werbegeschäft von ChatGPT habe eine aufs Jahr hochgerechnete Umsatzrate von 3 Milliarden Dollar erreicht – weniger als einen Monat nach der Marke von 2 Milliarden. Für die erste Milliarde habe OpenAI noch rund sieben Monate gebraucht. Der Haken: Die Zahl beruht auf einem einzigen Tag, dem umsatzstarken Cyber Monday (30. November), dessen Werbeerlöse mal 365 genommen wurden; Friar räumte ein, es werde 'etwas dauern', bis das ein stabiles Niveau sei. Kritiker sprechen von einer geschönten Spitzentag-Hochrechnung. Die Aussage fällt in eine Phase, in der OpenAI unter Druck steht: Nach Angaben des Wall Street Journal stagniert der Gesamtumsatz auf Jahresbasis seit zwei Monaten bei rund 50 Milliarden Dollar, ein internes Ziel wurde verfehlt. Werbung soll eine neue, schnell wachsende Einnahmequelle werden.",
+      "quelle": "TechCrunch",
+      "datum_artikel": "2026-12-05",
+      "unternehmen": "OpenAI"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Überraschung am US-Arbeitsmarkt: 6.000 Jobs weniger im November – Nasdaq fällt um 2,4 Prozent",
-      "text": "Die US-Wirtschaft hat im November überraschend 6.000 Stellen abgebaut; erwartet worden war ein Plus von rund 85.000 bis 90.000 Jobs. Zusätzlich wurden die Zahlen für September und Oktober um zusammen 78.000 Stellen nach unten korrigiert. Die Arbeitslosenquote blieb bei 4,0 Prozent – allerdings nur, weil rund 180.000 Menschen den Arbeitsmarkt verlassen haben. Zusammen mit dem Ausverkauf bei KI-Werten drückte das die Kurse: Der S&P 500 verlor am Freitag etwa 1,5 Prozent, die Nasdaq rund 2,4 Prozent, der Dow etwa 0,8 Prozent; der Angstindex VIX stieg um rund 17 Prozent, Gold legte als sicherer Hafen etwa 1,2 Prozent zu und Bitcoin fiel unter 50.000 Dollar. Für die Fed-Sitzung kommende Woche rechnen Händler laut Bloomberg trotzdem weiter mit einer Zinserhöhung um 0,25 Prozentpunkte, die Wetten auf weitere Erhöhungen danach sind aber gesunken.",
-      "quelle": "Bloomberg",
+      "titel": "DocuSign springt nach starken Zahlen um rund 15 Prozent",
+      "text": "Die Aktie des E-Signatur-Anbieters DocuSign (DOCU) ist am Freitag nach besser als erwarteten Quartalszahlen um rund 15 Prozent auf etwa 88 Dollar gestiegen, im Tagesverlauf zeitweise sogar um mehr als 17 Prozent. Der bereinigte Gewinn je Aktie lag bei 1,25 Dollar statt der erwarteten rund 1,18 Dollar, der Umsatz stieg um 9,6 Prozent auf 896,9 Millionen Dollar. Zudem hob DocuSign die Umsatzprognose für das Gesamtjahr auf 3,513 bis 3,515 Milliarden Dollar an. Analysten von BTIG, Baird und Piper Sandler erhöhten daraufhin ihre Kursziele. Bemerkenswert ist der Sprung, weil er gegen den Markttrend lief: Am selben Tag fiel der S&P 500 deutlich, belastet von Chip- und KI-Werten; Software-Anbieter wie DocuSign galten zuletzt als mögliche Verlierer der KI-Welle. Offen bleibt, wie es 2028 weitergeht – dafür gibt es noch keinen Ausblick.",
+      "quelle": "24/7 Wall St.",
       "datum_artikel": "2026-12-04"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Früherer Sicherheitsberater John Bolton muss sechs Monate ins Gefängnis",
-      "text": "Ein Bundesgericht in Greenbelt (Maryland) hat John Bolton, den früheren Nationalen Sicherheitsberater von Präsident Trump, am Freitag zu sechs Monaten Haft verurteilt. Bolton hatte sich schuldig bekannt, Geheiminformationen unsachgemäß behandelt zu haben; laut Anklage hatte er über private E-Mail-Konten mehr als 1.000 Seiten vertraulicher Unterlagen aus seiner Zeit im Weißen Haus an Familienangehörige geschickt. Ein mit dem Iran verbundener Hacker soll später sein privates E-Mail-Konto geknackt haben. Die Staatsanwaltschaft hatte fünf Jahre Haft gefordert; zusätzlich muss Bolton nach AP-Angaben mehr als 2 Millionen Dollar zahlen. Vor Gericht sagte Bolton, er habe sich schwer geirrt, und entschuldigte sich. Er soll die Haft bis Februar antreten. Laut ABC News ist er der erste prominente Trump-Kritiker, der in Trumps zweiter Amtszeit erfolgreich strafrechtlich verfolgt und zu Haft verurteilt wurde.",
-      "quelle": "Associated Press",
+      "titel": "Trump macht UN-Botschafter Mike Waltz zum neuen Regierungssprecher",
+      "text": "Präsident Donald Trump hat den bisherigen UN-Botschafter Mike Waltz zum neuen Pressesprecher des Weißen Hauses ernannt. Waltz soll den Posten am 1. Januar 2027 antreten; Trump verkündete die Personalie in den sozialen Medien. Das Weiße Haus war seit Ende August weitgehend ohne Pressesprecher, nachdem Karoline Leavitt ausgeschieden war. Waltz war zu Beginn der Amtszeit Nationaler Sicherheitsberater, musste diesen Posten aber 2025 nach der Affäre um einen Signal-Gruppenchat abgeben und wurde danach UN-Botschafter. Wer ihm bei den Vereinten Nationen nachfolgt, will Trump später bekanntgeben; dieser Posten braucht die Zustimmung des Senats.",
+      "quelle": "Washington Post",
       "datum_artikel": "2026-12-04",
       "land": "USA"
     },
     {
-      "titel": "Drohne beschädigt deutsche Botschaft in Kiew – Berlin bestellt Russlands Botschafter ein und liefert Iris-T-Raketen",
-      "text": "Eine Drohne ist am Mittwoch in unmittelbarer Nähe der deutschen Botschaft in Kiew abgestürzt und hat das Gebäude beschädigt, unter anderem gingen Scheiben zu Bruch. Die Mitarbeiter blieben unverletzt, weil sie sich in Schutzräumen aufhielten; die Botschaft arbeitet weiter. Einen Tag später bestellte das Auswärtige Amt auf Anweisung von Außenminister Johann Wadephul den russischen Botschafter Sergej Netschajew ein. Verteidigungsminister Boris Pistorius entschied zudem, der Ukraine kurzfristig weitere Lenkflugkörper für das Luftabwehrsystem Iris-T SLM aus Beständen der Bundeswehr zu liefern, nachdem Kiew um eine schnelle Lieferung gebeten hatte. Die russische Botschaft weist jede Verantwortung zurück: Es gebe keine Belege, dass der Schaden von einer russischen Drohne stamme und nicht von der ukrainischen Luftabwehr.",
-      "quelle": "Handelsblatt",
+      "titel": "Pflegereform: Union und SPD nehmen umstrittene Kürzungen zurück",
+      "text": "Die Koalitionsfraktionen von CDU/CSU und SPD haben sich auf Änderungen am geplanten Pflegeneuordnungsgesetz geeinigt und dabei mehrere Kürzungen aus dem Kabinettsentwurf gestrichen. So bleibt der Entlastungsbetrag von 131 Euro im Monat für Menschen mit Pflegegrad 1 bis Mitte 2028 erhalten – ursprünglich sollte er wegfallen; danach soll eine neue Pflegebegleitung greifen. Das neue Überbrückungsbudget soll nach Pflegegraden gestaffelt werden, und Leistungen der bisherigen Verhinderungspflege sollen darüber abrechenbar bleiben, auch wenn Angehörige die Ersatzpflege selbst organisieren. Zur Gegenfinanzierung verzichtet die Koalition vorerst auf geplante Verbesserungen an anderer Stelle, das Sparvolumen fällt damit kleiner aus als geplant. Gesundheitsminister Carsten Linnemann (CDU) sagte, die Versorgung sei ab dem 1. Januar 2027 gesichert; die AOK sprach von einer großen Erleichterung für Betroffene. Der Bundestag soll in der kommenden Sitzungswoche (7. bis 11. Dezember) abstimmen, der Bundesrat am 18. Dezember; eine tiefergehende Reform soll 2027 folgen.",
+      "quelle": "Tagesspiegel",
       "datum_artikel": "2026-12-04",
       "land": "Deutschland"
     }
