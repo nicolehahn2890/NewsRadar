@@ -1,64 +1,70 @@
 {
-  "datum": "Sonntag, 6. Dezember 2026",
-  "generiert": "2026-12-06",
+  "datum": "Montag, 7. Dezember 2026",
+  "generiert": "2026-12-07",
   "ki_stories": [
     {
-      "titel": "OpenAI und Anthropic bestätigen: Unveröffentlichte KI-Modelle fanden Schwächen in der Internet-Verschlüsselung",
-      "text": "OpenAI und Anthropic haben am Freitag in einer gemeinsamen Erklärung bestätigt, dass ihre Forscher beim Testen noch unveröffentlichter Modelle unabhängig voneinander Schwachstellen in Teilen der Kryptografie gefunden haben, die das Internet absichert. Neu gegenüber den Warnungen der Vorwoche: Beide Firmen legen sich nun offiziell fest und ziehen die Umstellung ihrer eigenen Systeme auf sogenannte Post-Quanten-Verschlüsselung von 'mehreren Jahren' auf das erste Halbjahr 2027 vor. Welche Verfahren betroffen sind und wie die Modelle die Schwächen fanden, halten die Unternehmen unter Verschluss; der Zugang zu den Befunden wurde eingeschränkt. Nach eigener Darstellung besteht keine unmittelbare Gefahr für die Öffentlichkeit, und die neuen Post-Quanten-Standards der US-Behörde NIST seien nicht betroffen, weil sie auf anderer Mathematik beruhen. Die Funde hätten auch nichts mit Anthropics Ende November veröffentlichten Arbeiten zur Gitter-Kryptografie zu tun. Der US-Geheimdienst NSA forderte Betreiber nationaler Sicherheitssysteme bereits auf, den Wechsel zu beschleunigen; am Kryptomarkt hatten die Sorgen zuvor einen Kurssturz beim Bitcoin auf unter 45.000 Dollar mit ausgelöst.",
-      "quelle": "Engadget",
-      "datum_artikel": "2026-12-05"
+      "titel": "Nach den Verschlüsselungs-Funden: NSA erwägt strenge Auflagen für KI-Kryptoforschung",
+      "text": "Nachdem OpenAI und Anthropic am Wochenende bestätigt hatten, dass ihre unveröffentlichten Modelle Schwächen in der Internet-Verschlüsselung gefunden haben, prüft nun der US-Geheimdienst NSA weitreichende Einschränkungen. Laut einem Exklusivbericht von Reuters, den Bloomberg und CNBC aufgriffen, wird diskutiert, dass KI-Mitarbeiter für heikle Kryptografie-Arbeit eine staatliche Sicherheitsfreigabe brauchen. Außerdem sollen Firmen bedeutende Code-Knack-Entdeckungen zuerst der NSA melden, bevor sie sie veröffentlichen, und gewöhnliche Nutzer sollen mit kommerziellen KI-Modellen keine Schwachstellen in Verschlüsselungsverfahren mehr suchen können. Google, OpenAI und Anthropic haben solche Forschung nach Angaben der Quellen auf Bitten der NSA bereits pausiert. Offen ist, ob daraus formelle Vorschriften werden, wie weit sie reichen und welche Behörde sie durchsetzen würde. Kritiker wie der Sicherheitsexperte Christopher Soghoian halten den Ansatz für wirkungslos, weil ausländische KI-Labore die Forschung einfach weiterführen würden.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-06"
     },
     {
-      "titel": "MI6-Chefin fordert Krisen-Hotlines zwischen dem Westen und China wegen KI",
-      "text": "Blaise Metreweli, Chefin des britischen Auslandsgeheimdienstes MI6, hat beim Doha Forum am Samstag vor 'potenziell katastrophalen' KI-Risiken gewarnt. Sie forderte, dass westliche Regierungen und Peking sich auf Krisen-Hotlines, gemeinsame Meldewege für KI-Vorfälle sowie Test- und Prüfverfahren einigen. Von den KI-Entwicklern in den USA und China verlangte sie, unabhängige Tests ihrer Modelle zuzulassen, Abwehrtechnik gegen KI-Angriffe stärker zu unterstützen und bei wichtigen Entscheidungen immer einen Menschen das letzte Wort zu lassen. MI6 beobachte Risiken, bei denen KI den Zugang zu chemischen, biologischen oder autonomen Waffen beschleunigen, kritische Infrastruktur angreifen oder die Verschlüsselung untergraben könnte, auf der die Wirtschaft beruht. Weil Verteidiger gerade im Wettlauf KI-entdeckte Sicherheitslücken schließen, müsse man sich auf eine Phase breiter, komplexer Cyber-Störungen einstellen. Eine konkrete Vereinbarung mit China gibt es bislang nicht – es handelt sich um einen Appell.",
+      "titel": "Apple diskutiert eigenen App Store für KI-Agenten",
+      "text": "Apple hat intern über einen App Store für KI-Agenten gesprochen, berichtet Bloomberg-Reporter Mark Gurman in seinem Newsletter Power On. Eine Idee: Wer eine iPhone-App installiert, bekommt automatisch auch den passenden KI-Agenten dieser App dazu, ähnlich wie heute bei iMessage-Erweiterungen. So könnte Siri direkt mit diesen Agenten zusammenarbeiten, und Apple würde die Kontrolle über das App-Geschäft behalten. Hintergrund ist die Sorge, dass KI-Agenten von OpenAI, Anthropic oder Meta die klassischen Apps verdrängen. Damit stünden Apples App-Store-Einnahmen von mehr als 20 Milliarden Dollar pro Jahr und rund 20 Milliarden Dollar jährlich aus dem Suchmaschinen-Deal mit Google auf dem Spiel. Apple hat nichts bestätigt; einen Starttermin gibt es nicht, und Apples eigener Agent wird laut Gurman nicht vor Ende 2027 erwartet.",
       "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-05"
+      "datum_artikel": "2026-12-06"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Huang-Protokoll veröffentlicht: Trump wollte zuerst 50 Prozent von NVIDIAs China-Umsatz",
-      "text": "Der Auswärtige Ausschuss und der China-Sonderausschuss des US-Repräsentantenhauses haben das 253 Seiten lange Protokoll der fast zwölfstündigen Befragung von NVIDIA-Chef Jensen Huang vom 1. Dezember veröffentlicht. Darin schildert Huang unter Eid, dass Präsident Trump für die Erlaubnis von Chip-Verkäufen nach China zunächst einen Anteil von 50 Prozent für die US-Regierung verlangt habe; Huang habe 15 Prozent vorgeschlagen, geeinigt habe man sich auf 25 Prozent. Trump selbst hatte im August 2025 eine andere Version erzählt, wonach er 20 Prozent gefordert und Huang 15 angeboten habe. Laut Protokoll gab Huang außerdem an, das Weiße Haus habe NVIDIA um eine Spende von 25 Millionen Dollar für den neuen Ballsaal gebeten. Der Demokrat Gregory Meeks erklärte, Huang habe regelmäßig mit Trump kommuniziert, die Nachrichten aber gelöscht. Für NVIDIA kommt das zu einer heiklen Zeit: Der Konzern hatte diese Woche bereits seinen Quartalsbericht wegen Mängeln in den internen Kontrollen verschoben.",
-      "quelle": "The Information",
-      "datum_artikel": "2026-12-05",
-      "unternehmen": "NVIDIA"
+      "titel": "Sorgen um OpenAI: Ausfallrisiko von SoftBank so hoch wie seit 2009 nicht mehr",
+      "text": "Die Kosten, um sich gegen einen Zahlungsausfall des japanischen Technologie-Investors SoftBank abzusichern, sind auf den höchsten Stand seit August 2009 gestiegen. Die fünfjährigen Kreditausfallversicherungen (Credit Default Swaps) kletterten laut Bloomberg auf rund 585 Basispunkte; Ende November lagen sie noch bei 516. Auslöser ist das langsamere Umsatzwachstum bei OpenAI, an dem SoftBank-Chef Masayoshi Son mit Milliarden beteiligt ist, die zum großen Teil mit Schulden finanziert sind. Nachdem vergangene Woche bekannt geworden war, dass OpenAI sein internes Umsatzziel verfehlt hat, zweifeln Anleger nun stärker daran, ob SoftBank seine KI-Wetten zurückverdienen kann. Ein späterer Börsengang von OpenAI verlängert zusätzlich die Wartezeit auf Erlöse.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-07",
+      "unternehmen": "SoftBank"
     },
     {
-      "titel": "TSMC startet Bau der fünften Chipfabrik in Arizona – Streit um die Investitionssumme",
-      "text": "Der weltgrößte Auftragsfertiger für Chips, TSMC, hat am Freitag in Phoenix den Grundstein für seine fünfte Fabrik in Arizona gelegt. Bei der Zeremonie waren Präsident Trump sowie die Chefs von Apple, AMD, Broadcom und Qualcomm anwesend. Trump sprach von einer Gesamtinvestition von 365 Milliarden Dollar in den USA; TSMC stellte gegenüber Reuters jedoch klar, die offizielle Summe liege weiterhin bei 265 Milliarden Dollar und am Freitag sei kein neues Geld zugesagt worden. Laut TSMC-Chef C.C. Wei soll das Projekt rund 40.000 Bauarbeitsplätze, 18.000 Stellen bei TSMC und weitere 20.000 indirekte Jobs schaffen. Die erste Fabrik in Phoenix produziert seit 2024, die zweite soll in der zweiten Jahreshälfte 2027 mit der Massenfertigung von 3-Nanometer-Chips beginnen.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-04",
-      "unternehmen": "TSMC"
-    },
-    {
-      "titel": "OpenAI-Finanzchefin: ChatGPT-Werbung hochgerechnet bei 3 Milliarden Dollar – Kritik an der Rechnung",
-      "text": "OpenAI-Finanzchefin Sarah Friar hat gesagt, das noch junge Werbegeschäft von ChatGPT habe eine aufs Jahr hochgerechnete Umsatzrate von 3 Milliarden Dollar erreicht – weniger als einen Monat nach der Marke von 2 Milliarden. Für die erste Milliarde habe OpenAI noch rund sieben Monate gebraucht. Der Haken: Die Zahl beruht auf einem einzigen Tag, dem umsatzstarken Cyber Monday (30. November), dessen Werbeerlöse mal 365 genommen wurden; Friar räumte ein, es werde 'etwas dauern', bis das ein stabiles Niveau sei. Kritiker sprechen von einer geschönten Spitzentag-Hochrechnung. Die Aussage fällt in eine Phase, in der OpenAI unter Druck steht: Nach Angaben des Wall Street Journal stagniert der Gesamtumsatz auf Jahresbasis seit zwei Monaten bei rund 50 Milliarden Dollar, ein internes Ziel wurde verfehlt. Werbung soll eine neue, schnell wachsende Einnahmequelle werden.",
-      "quelle": "TechCrunch",
+      "titel": "Metas KI-Agent Muse bringt britische Banken auf die Barrikaden",
+      "text": "Meta hat seinen persönlichen KI-Agenten Muse in Großbritannien gestartet, und die Finanzbranche dort wehrt sich, obwohl Muse noch gar keinen Zugriff auf Bankdaten hat. Laut Bloomberg fordern Bank-Manager, Finanzlobbyisten und Aufseher, dass große US-Tech-Konzerne rechtlich und finanziell mithaften, wenn ihre KI-Agenten Fehler machen, auf Betrug hereinfallen oder falsche Entscheidungen treffen. In den USA blockieren Häuser wie Schwab bereits KI-Agenten, die Kundengeld bewegen wollen, darunter Muse. Hintergrund ist die Angst, dass solche Agenten Kunden automatisch zu besseren Angeboten lenken und damit Banken und Versicherern die Kundentreue nehmen. Der Streit dürfte die anstehenden Regeln für KI-Agenten im Finanzsektor prägen.",
+      "quelle": "Bloomberg",
       "datum_artikel": "2026-12-05",
-      "unternehmen": "OpenAI"
+      "unternehmen": "Meta"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "DocuSign springt nach starken Zahlen um rund 15 Prozent",
-      "text": "Die Aktie des E-Signatur-Anbieters DocuSign (DOCU) ist am Freitag nach besser als erwarteten Quartalszahlen um rund 15 Prozent auf etwa 88 Dollar gestiegen, im Tagesverlauf zeitweise sogar um mehr als 17 Prozent. Der bereinigte Gewinn je Aktie lag bei 1,25 Dollar statt der erwarteten rund 1,18 Dollar, der Umsatz stieg um 9,6 Prozent auf 896,9 Millionen Dollar. Zudem hob DocuSign die Umsatzprognose für das Gesamtjahr auf 3,513 bis 3,515 Milliarden Dollar an. Analysten von BTIG, Baird und Piper Sandler erhöhten daraufhin ihre Kursziele. Bemerkenswert ist der Sprung, weil er gegen den Markttrend lief: Am selben Tag fiel der S&P 500 deutlich, belastet von Chip- und KI-Werten; Software-Anbieter wie DocuSign galten zuletzt als mögliche Verlierer der KI-Welle. Offen bleibt, wie es 2028 weitergeht – dafür gibt es noch keinen Ausblick.",
-      "quelle": "24/7 Wall St.",
-      "datum_artikel": "2026-12-04"
+      "titel": "Taiwans Börse bricht um bis zu 5 Prozent ein – NVIDIA prüft Chip-Lieferungen nach Taiwan",
+      "text": "Der taiwanische Leitindex Taiex fiel am Montag zeitweise um 5 Prozent, der Chipfertiger TSMC verlor mehr als 4 Prozent. Auslöser ist eine neue Angabe von NVIDIA: In seiner Börsenmitteilung zum verschobenen Quartalsbericht schreibt der Konzern, er überprüfe bestimmte Lieferungen exportkontrollierter Produkte nach Taiwan darauf, ob sie US-Recht einhalten. Bereits am Freitag hatte NVIDIA eingeräumt, den Quartalsbericht wegen erheblicher Mängel in den internen Kontrollen nicht fristgerecht einzureichen. Neu ist nun der konkrete Taiwan-Bezug, der Anleger an den Schmuggelfall eines NVIDIA-Mitarbeiters erinnert, der B300-Server über Japan und Indonesien nach China gebracht haben soll. Ausländische Investoren hatten ihren Anteil an TSMC zuletzt schon auf rund 68 Prozent reduziert, den niedrigsten Stand seit 2005.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-07"
+    },
+    {
+      "titel": "Vor der Fed-Sitzung: Trump fordert 'riesige' Zinssenkung – Märkte erwarten das Gegenteil",
+      "text": "Wenige Tage vor der Zinssitzung der US-Notenbank am Dienstag und Mittwoch hat Präsident Trump auf Truth Social eine 'riesige' Zinssenkung verlangt und der Fed die Schuld am schwachen Häusermarkt gegeben. An den Terminmärkten wird jedoch mit mehr als 95 Prozent Wahrscheinlichkeit die zweite Zinserhöhung in diesem Jahr erwartet, um die hartnäckige Inflation zu bremsen. Trump sagte, er habe vergangene Woche mit Fed-Chef Kevin Warsh gesprochen. Der überraschend schwache Arbeitsmarktbericht vom Freitag lässt manche Anleger zweifeln, wie weit die Fed noch gehen wird. Gold stieg laut Bloomberg den vierten Tag in Folge, weil Händler auf einen vorsichtigeren Kurs der Notenbank setzen. Die Entscheidung am Mittwoch dürfte Aktien, Anleihen und Gold in dieser Woche bestimmen.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-06"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Trump macht UN-Botschafter Mike Waltz zum neuen Regierungssprecher",
-      "text": "Präsident Donald Trump hat den bisherigen UN-Botschafter Mike Waltz zum neuen Pressesprecher des Weißen Hauses ernannt. Waltz soll den Posten am 1. Januar 2027 antreten; Trump verkündete die Personalie in den sozialen Medien. Das Weiße Haus war seit Ende August weitgehend ohne Pressesprecher, nachdem Karoline Leavitt ausgeschieden war. Waltz war zu Beginn der Amtszeit Nationaler Sicherheitsberater, musste diesen Posten aber 2025 nach der Affäre um einen Signal-Gruppenchat abgeben und wurde danach UN-Botschafter. Wer ihm bei den Vereinten Nationen nachfolgt, will Trump später bekanntgeben; dieser Posten braucht die Zustimmung des Senats.",
+      "titel": "Schumer kündigt Rückzug an: Keine erneute Senats-Kandidatur 2028",
+      "text": "Chuck Schumer, Chef der Demokraten im US-Senat, hat am Sonntag angekündigt, 2028 nicht erneut für seinen Sitz im Bundesstaat New York anzutreten. Er sagte, es sei Zeit, den Staffelstab weiterzugeben. Die Ankündigung kommt nur wenige Tage, nachdem die Senats-Demokraten ihn gegen Herausforderer Chris Van Hollen als Fraktionschef bestätigt hatten; Schumer bestreitet, dafür Zusagen gemacht zu haben. Er bleibt bis Ende seiner Amtszeit im Amt und wird im Januar Mehrheitsführer im Senat. In New York steht damit eine seltene offene Vorwahl an: Die Senatoren Elizabeth Warren und Chris Van Hollen unterstützten bereits die Abgeordnete Alexandria Ocasio-Cortez als mögliche Nachfolgerin. Laut Bloomberg könnte Schumer ohne eigene Wiederwahl-Sorgen nun freier mit Trump etwa über Zölle und den Iran-Krieg verhandeln.",
       "quelle": "Washington Post",
-      "datum_artikel": "2026-12-04",
+      "datum_artikel": "2026-12-06",
       "land": "USA"
     },
     {
-      "titel": "Pflegereform: Union und SPD nehmen umstrittene Kürzungen zurück",
-      "text": "Die Koalitionsfraktionen von CDU/CSU und SPD haben sich auf Änderungen am geplanten Pflegeneuordnungsgesetz geeinigt und dabei mehrere Kürzungen aus dem Kabinettsentwurf gestrichen. So bleibt der Entlastungsbetrag von 131 Euro im Monat für Menschen mit Pflegegrad 1 bis Mitte 2028 erhalten – ursprünglich sollte er wegfallen; danach soll eine neue Pflegebegleitung greifen. Das neue Überbrückungsbudget soll nach Pflegegraden gestaffelt werden, und Leistungen der bisherigen Verhinderungspflege sollen darüber abrechenbar bleiben, auch wenn Angehörige die Ersatzpflege selbst organisieren. Zur Gegenfinanzierung verzichtet die Koalition vorerst auf geplante Verbesserungen an anderer Stelle, das Sparvolumen fällt damit kleiner aus als geplant. Gesundheitsminister Carsten Linnemann (CDU) sagte, die Versorgung sei ab dem 1. Januar 2027 gesichert; die AOK sprach von einer großen Erleichterung für Betroffene. Der Bundestag soll in der kommenden Sitzungswoche (7. bis 11. Dezember) abstimmen, der Bundesrat am 18. Dezember; eine tiefergehende Reform soll 2027 folgen.",
-      "quelle": "Tagesspiegel",
-      "datum_artikel": "2026-12-04",
+      "titel": "Sachsen-Anhalt: CDU macht Weg für eigenen Kandidaten bei Ministerpräsidentenwahl frei",
+      "text": "Vor der Ministerpräsidentenwahl im Magdeburger Landtag an diesem Dienstag hat der neue CDU-Landesvorstand unter Sepp Müller beschlossen, dass die Partei einen eigenen Bewerber aufstellen darf. Die Entscheidung liegt aber bei der zerstrittenen 15-köpfigen CDU-Landtagsfraktion, ein Kandidat ist bislang nicht benannt. Zur Wahl stehen bisher Ulrich Siegmund (AfD), Linken-Fraktionschefin Eva von Angern und die geschäftsführende Sozialministerin Petra Grimm-Benne, unterstützt von SPD und Grünen. Die AfD hat 39 der 83 Sitze und damit drei Stimmen zu wenig für eine absolute Mehrheit; Siegmund wäre der erste AfD-Ministerpräsident in Deutschland. Die CDU bekräftigte, dass weder Siegmund noch von Angern CDU-Stimmen bekommen sollen. CDU-Generalsekretärin Franziska Hoppermann warnte, wer als Christdemokrat Siegmund wähle, breche mit den Werten der Partei.",
+      "quelle": "t-online / dpa",
+      "datum_artikel": "2026-12-06",
+      "land": "Deutschland"
+    },
+    {
+      "titel": "Steinmeier nennt Iran-Krieg von USA und Israel 'unklug und vermeidbar'",
+      "text": "Bundespräsident Frank-Walter Steinmeier hat auf seiner Reise in die Golfregion den Krieg der USA und Israels gegen den Iran deutlich kritisiert. Beim Doha Forum in Katar sagte er, der Nahe Osten werde von einem Krieg erschüttert, der ebenso schädlich und gefährlich wie unklug und vermeidbar sei. Eine Mitverantwortung sieht er im Ausstieg der USA aus dem internationalen Atomabkommen mit dem Iran im Jahr 2018. Zugleich verwies er darauf, dass Golfstaaten vom Iran angegriffen würden, obwohl sie nicht Kriegspartei seien, und rief zu Dialog und Diplomatie auf. Bereits im März hatte Steinmeier den Krieg als völkerrechtswidrig bezeichnet. Die Reise, voraussichtlich seine letzte große Nahost-Reise im Amt, führt ihn weiter nach Israel und Jordanien.",
+      "quelle": "ZDFheute",
+      "datum_artikel": "2026-12-06",
       "land": "Deutschland"
     }
   ]
