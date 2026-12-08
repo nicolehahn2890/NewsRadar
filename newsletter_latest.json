@@ -1,70 +1,56 @@
 {
-  "datum": "Montag, 7. Dezember 2026",
-  "generiert": "2026-12-07",
+  "datum": "Dienstag, 8. Dezember 2026",
+  "generiert": "2026-12-08",
   "ki_stories": [
     {
-      "titel": "Nach den Verschlüsselungs-Funden: NSA erwägt strenge Auflagen für KI-Kryptoforschung",
-      "text": "Nachdem OpenAI und Anthropic am Wochenende bestätigt hatten, dass ihre unveröffentlichten Modelle Schwächen in der Internet-Verschlüsselung gefunden haben, prüft nun der US-Geheimdienst NSA weitreichende Einschränkungen. Laut einem Exklusivbericht von Reuters, den Bloomberg und CNBC aufgriffen, wird diskutiert, dass KI-Mitarbeiter für heikle Kryptografie-Arbeit eine staatliche Sicherheitsfreigabe brauchen. Außerdem sollen Firmen bedeutende Code-Knack-Entdeckungen zuerst der NSA melden, bevor sie sie veröffentlichen, und gewöhnliche Nutzer sollen mit kommerziellen KI-Modellen keine Schwachstellen in Verschlüsselungsverfahren mehr suchen können. Google, OpenAI und Anthropic haben solche Forschung nach Angaben der Quellen auf Bitten der NSA bereits pausiert. Offen ist, ob daraus formelle Vorschriften werden, wie weit sie reichen und welche Behörde sie durchsetzen würde. Kritiker wie der Sicherheitsexperte Christopher Soghoian halten den Ansatz für wirkungslos, weil ausländische KI-Labore die Forschung einfach weiterführen würden.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-06"
-    },
-    {
-      "titel": "Apple diskutiert eigenen App Store für KI-Agenten",
-      "text": "Apple hat intern über einen App Store für KI-Agenten gesprochen, berichtet Bloomberg-Reporter Mark Gurman in seinem Newsletter Power On. Eine Idee: Wer eine iPhone-App installiert, bekommt automatisch auch den passenden KI-Agenten dieser App dazu, ähnlich wie heute bei iMessage-Erweiterungen. So könnte Siri direkt mit diesen Agenten zusammenarbeiten, und Apple würde die Kontrolle über das App-Geschäft behalten. Hintergrund ist die Sorge, dass KI-Agenten von OpenAI, Anthropic oder Meta die klassischen Apps verdrängen. Damit stünden Apples App-Store-Einnahmen von mehr als 20 Milliarden Dollar pro Jahr und rund 20 Milliarden Dollar jährlich aus dem Suchmaschinen-Deal mit Google auf dem Spiel. Apple hat nichts bestätigt; einen Starttermin gibt es nicht, und Apples eigener Agent wird laut Gurman nicht vor Ende 2027 erwartet.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-06"
-    }
-  ],
-  "unternehmen_stories": [
-    {
-      "titel": "Sorgen um OpenAI: Ausfallrisiko von SoftBank so hoch wie seit 2009 nicht mehr",
-      "text": "Die Kosten, um sich gegen einen Zahlungsausfall des japanischen Technologie-Investors SoftBank abzusichern, sind auf den höchsten Stand seit August 2009 gestiegen. Die fünfjährigen Kreditausfallversicherungen (Credit Default Swaps) kletterten laut Bloomberg auf rund 585 Basispunkte; Ende November lagen sie noch bei 516. Auslöser ist das langsamere Umsatzwachstum bei OpenAI, an dem SoftBank-Chef Masayoshi Son mit Milliarden beteiligt ist, die zum großen Teil mit Schulden finanziert sind. Nachdem vergangene Woche bekannt geworden war, dass OpenAI sein internes Umsatzziel verfehlt hat, zweifeln Anleger nun stärker daran, ob SoftBank seine KI-Wetten zurückverdienen kann. Ein späterer Börsengang von OpenAI verlängert zusätzlich die Wartezeit auf Erlöse.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-07",
-      "unternehmen": "SoftBank"
-    },
-    {
-      "titel": "Metas KI-Agent Muse bringt britische Banken auf die Barrikaden",
-      "text": "Meta hat seinen persönlichen KI-Agenten Muse in Großbritannien gestartet, und die Finanzbranche dort wehrt sich, obwohl Muse noch gar keinen Zugriff auf Bankdaten hat. Laut Bloomberg fordern Bank-Manager, Finanzlobbyisten und Aufseher, dass große US-Tech-Konzerne rechtlich und finanziell mithaften, wenn ihre KI-Agenten Fehler machen, auf Betrug hereinfallen oder falsche Entscheidungen treffen. In den USA blockieren Häuser wie Schwab bereits KI-Agenten, die Kundengeld bewegen wollen, darunter Muse. Hintergrund ist die Angst, dass solche Agenten Kunden automatisch zu besseren Angeboten lenken und damit Banken und Versicherern die Kundentreue nehmen. Der Streit dürfte die anstehenden Regeln für KI-Agenten im Finanzsektor prägen.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-05",
-      "unternehmen": "Meta"
-    }
-  ],
-  "boerse_stories": [
-    {
-      "titel": "Taiwans Börse bricht um bis zu 5 Prozent ein – NVIDIA prüft Chip-Lieferungen nach Taiwan",
-      "text": "Der taiwanische Leitindex Taiex fiel am Montag zeitweise um 5 Prozent, der Chipfertiger TSMC verlor mehr als 4 Prozent. Auslöser ist eine neue Angabe von NVIDIA: In seiner Börsenmitteilung zum verschobenen Quartalsbericht schreibt der Konzern, er überprüfe bestimmte Lieferungen exportkontrollierter Produkte nach Taiwan darauf, ob sie US-Recht einhalten. Bereits am Freitag hatte NVIDIA eingeräumt, den Quartalsbericht wegen erheblicher Mängel in den internen Kontrollen nicht fristgerecht einzureichen. Neu ist nun der konkrete Taiwan-Bezug, der Anleger an den Schmuggelfall eines NVIDIA-Mitarbeiters erinnert, der B300-Server über Japan und Indonesien nach China gebracht haben soll. Ausländische Investoren hatten ihren Anteil an TSMC zuletzt schon auf rund 68 Prozent reduziert, den niedrigsten Stand seit 2005.",
+      "titel": "Amodei: USA sollten KI-Entwicklung nur pausieren, wenn China mitmacht",
+      "text": "Anthropic-Chef Dario Amodei hat klargestellt, dass weder Anthropic noch die US-KI-Branche ihre Entwicklung im Alleingang stoppen sollten. In einem Beitrag auf X sagte er am Sonntag, er unterstütze nur eine weltweite, überprüfbare Pause, an der auch China teilnimmt. Die Chancen dafür nannte er 'sehr gering', man solle es aber trotzdem versuchen. Als realistischeren Weg schlägt er eine Art globale Verlangsamung vor: strenge Regulierung in den Demokratien, kombiniert mit Exportkontrollen für Chips, einem harten Vorgehen gegen das Kopieren von Modellen (Distillation) und besserer Sicherheit in den KI-Laboren, um China zu bremsen. Das könne der Forschung mindestens ein bis zwei zusätzliche Jahre für Sicherheitsarbeit verschaffen. Hintergrund: Amodei wirbt seit September für ein gebremstes Tempo, und Anthropic hatte Anfang Dezember das Training seines nächsten Modells verschoben. Die Anthropic-Aktie gab vorbörslich am Montag um rund 2,8 Prozent nach; seit dem Börsengang im November liegt sie aber noch gut 50 Prozent im Plus.",
       "quelle": "Bloomberg",
       "datum_artikel": "2026-12-07"
     },
     {
-      "titel": "Vor der Fed-Sitzung: Trump fordert 'riesige' Zinssenkung – Märkte erwarten das Gegenteil",
-      "text": "Wenige Tage vor der Zinssitzung der US-Notenbank am Dienstag und Mittwoch hat Präsident Trump auf Truth Social eine 'riesige' Zinssenkung verlangt und der Fed die Schuld am schwachen Häusermarkt gegeben. An den Terminmärkten wird jedoch mit mehr als 95 Prozent Wahrscheinlichkeit die zweite Zinserhöhung in diesem Jahr erwartet, um die hartnäckige Inflation zu bremsen. Trump sagte, er habe vergangene Woche mit Fed-Chef Kevin Warsh gesprochen. Der überraschend schwache Arbeitsmarktbericht vom Freitag lässt manche Anleger zweifeln, wie weit die Fed noch gehen wird. Gold stieg laut Bloomberg den vierten Tag in Folge, weil Händler auf einen vorsichtigeren Kurs der Notenbank setzen. Die Entscheidung am Mittwoch dürfte Aktien, Anleihen und Gold in dieser Woche bestimmen.",
+      "titel": "NVIDIA, OpenAI und Microsoft gründen Bündnis, damit KI-Agenten zusammenarbeiten können",
+      "text": "NVIDIA, Microsoft und OpenAI schließen sich gemeinsam mit dem Produktivitäts-Startup Notion zu einem Konsortium zusammen, das KI-Agenten untereinander kompatibel machen soll. KI-Agenten sind Programme, die selbstständig mehrstufige Aufgaben erledigen, bisher aber meist isoliert voneinander arbeiten. In einem offenen Brief verpflichten sich die Firmen, neue und bestehende Standards zu unterstützen, mit denen Daten und Zusammenhänge (Kontext) zwischen verschiedenen Agenten ausgetauscht werden können. Aufgebaut werden soll unter anderem auf Anthropics Model Context Protocol (MCP) und dem Format AGENTS.md. Nicht alles soll geteilt werden: Gesprächsverläufe, Erinnerungen und persönliche Einstellungen dürften laut dem Brief innerhalb einer Plattform privat bleiben. Andere Firmen sind zum Beitritt eingeladen; offen ist noch, wie das Bündnis organisiert wird und wie es sich zur bestehenden Agentic AI Foundation unter dem Dach der Linux Foundation verhält.",
       "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-06"
+      "datum_artikel": "2026-12-07"
+    }
+  ],
+  "unternehmen_stories": [
+    {
+      "titel": "Tesla und SpaceX brechen Fusionsgespräche ab – Tesla-Aktie stürzt um gut 10 Prozent",
+      "text": "Elon Musks Unternehmen Tesla und SpaceX haben ihre Gespräche über einen Zusammenschluss beendet. Beide Firmen teilten am Montag in Pflichtmitteilungen mit, dass sie sich nicht auf die Bedingungen einigen konnten, vor allem nicht auf die Bewertung. Laut Berichten war ein Aufschlag von 10 bis 30 Prozent auf den Tesla-Kurs im Gespräch. Vor der Nachricht war Tesla rund 1,62 Billionen Dollar wert, SpaceX rund 1,79 Billionen Dollar – es wäre die größte Fusion aller Zeiten gewesen. Die Tesla-Aktie fiel daraufhin um rund 10,4 Prozent, die SpaceX-Aktie um etwa 2,9 Prozent. Ein Deal hätte die Zustimmung von 50 Prozent aller ausstehenden Tesla-Aktien gebraucht, was Musk selbst eine 'ziemlich hohe Hürde' nannte. Tesla hat den eigens eingesetzten Sonderausschuss aufgelöst; bei gemeinsamen Projekten wie der Chipfabrik TERAFAB wollen beide Firmen weiter zusammenarbeiten. Einige Analysten halten das Thema trotzdem nicht für endgültig erledigt.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-07",
+      "unternehmen": "SpaceX / Tesla"
+    }
+  ],
+  "boerse_stories": [
+    {
+      "titel": "Cyberangriff legt Batterie-Riesen LG Energy Solution weltweit lahm – Aktie fällt",
+      "text": "Der südkoreanische Batteriehersteller LG Energy Solution, ein wichtiger Zulieferer unter anderem von Tesla und General Motors, hat nach einem Cyberangriff die Produktion in allen Werken weltweit gestoppt. Das Unternehmen hatte den Angriff am 6. Dezember entdeckt und daraufhin seine Netzwerke in Korea und im Ausland vom Netz genommen, damit sich der Schaden nicht ausbreitet. An der Börse in Seoul verlor die Aktie am Montag zeitweise bis zu 5,5 Prozent und fiel auf ein Zwei-Wochen-Tief, erholte sich im Handelsverlauf aber teilweise. Inzwischen läuft die Produktion wieder an: Laut Bloomberg arbeiten rund zwei Drittel der weltweiten Standorte wieder. Wann alle Werke wieder voll produzieren, ist offen. Analysten gehen davon aus, dass ein kurzer Ausfall über Lagerbestände abgefedert werden kann – dauert er länger, könnten Autohersteller Lieferengpässe bei Batterien bekommen.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-07"
+    },
+    {
+      "titel": "Goldminen-Übernahme: Northern Star lehnt auch nachgebessertes Angebot von Gold Fields ab",
+      "text": "Australiens größter Goldproduzent Northern Star Resources hat auch das verbesserte Übernahmeangebot des südafrikanischen Konkurrenten Gold Fields abgelehnt. Gold Fields hatte seinen Barteil um 2,50 australische Dollar je Aktie erhöht, der Aktienteil blieb gleich; insgesamt wird das Angebot auf rund 39,5 Milliarden australische Dollar (etwa 25,9 Milliarden US-Dollar) beziffert. Der Verwaltungsrat erklärte einstimmig, das Angebot sei nicht überzeugend genug, um weiter zu verhandeln oder Gold Fields Einblick in interne Unterlagen zu geben. Verwaltungsratschef Michael Ashforth sagte, es bleibe deutlich hinter dem wahren Wert des Unternehmens zurück. Bemerkenswert: Der aktivistische Investor Elliott, der rund 6 Prozent hält, drängt öffentlich auf Verhandlungen. Damit bleibt offen, ob Gold Fields noch einmal nachlegt oder aufgibt – die Übernahmeschlacht ist eine der größten im Goldsektor seit Jahren.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-07"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Schumer kündigt Rückzug an: Keine erneute Senats-Kandidatur 2028",
-      "text": "Chuck Schumer, Chef der Demokraten im US-Senat, hat am Sonntag angekündigt, 2028 nicht erneut für seinen Sitz im Bundesstaat New York anzutreten. Er sagte, es sei Zeit, den Staffelstab weiterzugeben. Die Ankündigung kommt nur wenige Tage, nachdem die Senats-Demokraten ihn gegen Herausforderer Chris Van Hollen als Fraktionschef bestätigt hatten; Schumer bestreitet, dafür Zusagen gemacht zu haben. Er bleibt bis Ende seiner Amtszeit im Amt und wird im Januar Mehrheitsführer im Senat. In New York steht damit eine seltene offene Vorwahl an: Die Senatoren Elizabeth Warren und Chris Van Hollen unterstützten bereits die Abgeordnete Alexandria Ocasio-Cortez als mögliche Nachfolgerin. Laut Bloomberg könnte Schumer ohne eigene Wiederwahl-Sorgen nun freier mit Trump etwa über Zölle und den Iran-Krieg verhandeln.",
-      "quelle": "Washington Post",
-      "datum_artikel": "2026-12-06",
+      "titel": "Shutdown-Drohung: Trump will bei Haushaltssperre Truppen abziehen und Ukraine-Hilfe stoppen",
+      "text": "Vier Tage vor Ablauf der Finanzierungsfrist hat US-Präsident Trump am Montag gedroht, bei einem Regierungsstillstand (Shutdown) US-Truppen aus Asien, Europa und Afrika abzuziehen und die Auslandshilfe einschließlich der Unterstützung für die Ukraine zu beenden. Laut CNN hat das Pentagon bereits einen entsprechenden Entwurf vorbereitet. Wie Axios berichtet, verlangt ein Shutdown solche Schritte rechtlich nicht; Trump erklärte auch nicht, warum sie nötig wären, und spielte die Shutdown-Gefahr später am Tag selbst herunter. Die aktuelle Finanzierung läuft am Freitag, 11. Dezember, um Mitternacht aus – ohne Einigung beginnt der Stillstand am Samstag. Hauptstreitpunkt ist der Iran-Krieg: Senatsdemokraten um Tammy Duckworth wollen Geld für Angriffe auf Iran ohne Zustimmung des Kongresses sperren, während die Republikaner im Repräsentantenhaus nur eine abgespeckte Übergangsfinanzierung vorbereiten. Gegenüber dem Stand von letzter Woche ist neu, dass der Senat seine Abstimmung verschoben hat und Trump nun mit außenpolitischen Folgen Druck macht. Ab dem 3. Januar übernehmen die Demokraten die Mehrheit in beiden Kammern, was die Verhandlungen weiter verändern würde.",
+      "quelle": "Associated Press",
+      "datum_artikel": "2026-12-07",
       "land": "USA"
     },
     {
-      "titel": "Sachsen-Anhalt: CDU macht Weg für eigenen Kandidaten bei Ministerpräsidentenwahl frei",
-      "text": "Vor der Ministerpräsidentenwahl im Magdeburger Landtag an diesem Dienstag hat der neue CDU-Landesvorstand unter Sepp Müller beschlossen, dass die Partei einen eigenen Bewerber aufstellen darf. Die Entscheidung liegt aber bei der zerstrittenen 15-köpfigen CDU-Landtagsfraktion, ein Kandidat ist bislang nicht benannt. Zur Wahl stehen bisher Ulrich Siegmund (AfD), Linken-Fraktionschefin Eva von Angern und die geschäftsführende Sozialministerin Petra Grimm-Benne, unterstützt von SPD und Grünen. Die AfD hat 39 der 83 Sitze und damit drei Stimmen zu wenig für eine absolute Mehrheit; Siegmund wäre der erste AfD-Ministerpräsident in Deutschland. Die CDU bekräftigte, dass weder Siegmund noch von Angern CDU-Stimmen bekommen sollen. CDU-Generalsekretärin Franziska Hoppermann warnte, wer als Christdemokrat Siegmund wähle, breche mit den Werten der Partei.",
-      "quelle": "t-online / dpa",
-      "datum_artikel": "2026-12-06",
-      "land": "Deutschland"
-    },
-    {
-      "titel": "Steinmeier nennt Iran-Krieg von USA und Israel 'unklug und vermeidbar'",
-      "text": "Bundespräsident Frank-Walter Steinmeier hat auf seiner Reise in die Golfregion den Krieg der USA und Israels gegen den Iran deutlich kritisiert. Beim Doha Forum in Katar sagte er, der Nahe Osten werde von einem Krieg erschüttert, der ebenso schädlich und gefährlich wie unklug und vermeidbar sei. Eine Mitverantwortung sieht er im Ausstieg der USA aus dem internationalen Atomabkommen mit dem Iran im Jahr 2018. Zugleich verwies er darauf, dass Golfstaaten vom Iran angegriffen würden, obwohl sie nicht Kriegspartei seien, und rief zu Dialog und Diplomatie auf. Bereits im März hatte Steinmeier den Krieg als völkerrechtswidrig bezeichnet. Die Reise, voraussichtlich seine letzte große Nahost-Reise im Amt, führt ihn weiter nach Israel und Jordanien.",
-      "quelle": "ZDFheute",
-      "datum_artikel": "2026-12-06",
+      "titel": "Rentenreform verschoben: Kabinett entscheidet erst 2027 – Rückschlag für Merz' Zeitplan",
+      "text": "Die schwarz-rote Koalition verschiebt den Kabinettsbeschluss zur großen Rentenreform ins kommende Jahr. Regierungskreise bestätigten der Deutschen Presse-Agentur einen entsprechenden Bericht der Bild-Zeitung. Bundeskanzler Friedrich Merz (CDU) wollte das Paket eigentlich noch vor Weihnachten im Kabinett beschließen lassen. Nachdem sich Union und SPD Anfang Dezember auf Kernpunkte geeinigt hatten, etwa die schrittweise Kürzung der Rente nach 45 Beitragsjahren, soll nun auch die geplante Kapitalrente in ein gemeinsames Gesamtpaket aufgenommen werden; ihr Start zum 1. Januar 2028 bleibt geplant. Druck kam vor allem von der Jungen Gruppe der Unionsfraktion: Deren Vorsitzender Pascal Reddig sagte, man baue ein einsturzgefährdetes Haus um, statt die Chance auf eine Komplettsanierung zu nutzen. Für Bürger bedeutet das: Der Bundestag dürfte erst im Frühjahr 2027 über die Reform abstimmen, konkrete Änderungen bei der Rente kommen also später als geplant.",
+      "quelle": "Handelsblatt",
+      "datum_artikel": "2026-12-07",
       "land": "Deutschland"
     }
   ]
