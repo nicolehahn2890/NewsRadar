@@ -1,57 +1,71 @@
 {
-  "datum": "Dienstag, 8. Dezember 2026",
-  "generiert": "2026-12-08",
+  "datum": "Mittwoch, 9. Dezember 2026",
+  "generiert": "2026-12-09",
   "ki_stories": [
     {
-      "titel": "Amodei: USA sollten KI-Entwicklung nur pausieren, wenn China mitmacht",
-      "text": "Anthropic-Chef Dario Amodei hat klargestellt, dass weder Anthropic noch die US-KI-Branche ihre Entwicklung im Alleingang stoppen sollten. In einem Beitrag auf X sagte er am Sonntag, er unterstütze nur eine weltweite, überprüfbare Pause, an der auch China teilnimmt. Die Chancen dafür nannte er 'sehr gering', man solle es aber trotzdem versuchen. Als realistischeren Weg schlägt er eine Art globale Verlangsamung vor: strenge Regulierung in den Demokratien, kombiniert mit Exportkontrollen für Chips, einem harten Vorgehen gegen das Kopieren von Modellen (Distillation) und besserer Sicherheit in den KI-Laboren, um China zu bremsen. Das könne der Forschung mindestens ein bis zwei zusätzliche Jahre für Sicherheitsarbeit verschaffen. Hintergrund: Amodei wirbt seit September für ein gebremstes Tempo, und Anthropic hatte Anfang Dezember das Training seines nächsten Modells verschoben. Die Anthropic-Aktie gab vorbörslich am Montag um rund 2,8 Prozent nach; seit dem Börsengang im November liegt sie aber noch gut 50 Prozent im Plus.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-07"
+      "titel": "Microsoft fordert KI-Sicherheitsgesetz: Staat soll gefährliche Modelle stoppen dürfen",
+      "text": "Microsoft-Präsident Brad Smith hat den US-Kongress aufgefordert, in der ersten Jahreshälfte 2027 ein umfassendes KI-Sicherheitsgesetz zu verabschieden. Kern des Vorschlags: Die leistungsfähigsten KI-Modelle sollen vor der Veröffentlichung verpflichtend vom Staat getestet werden, und Behörden sollen die Freigabe verzögern oder ganz verbieten dürfen, wenn ein Modell als zu gefährlich gilt. Der Fünf-Punkte-Plan umfasst außerdem gesetzliche Grenzen für besonders gefährliche Fähigkeiten – etwa KI, die Verschlüsselung knacken soll –, eine Pflicht für Cloud-Anbieter, ihre KI-Kunden zu kennen, eine bessere Vorbereitung auf KI-Zwischenfälle und mehr internationale Zusammenarbeit. Kleinere Firmen und offene Modelle (Open-Weight) sollen ausgenommen sein; erfasst würden nur Modelle an der absoluten Spitze. Smith begründet den Vorstoß damit, dass KI der Kontrolle zu entgleiten drohe und freiwillige Zusagen einzelner Konzerne nicht ausreichten. Microsoft schließt sich damit Anthropic an, das ähnliche Befugnisse für Regulierer fordert; ein solches Gesetz gibt es in den USA bislang nicht.",
+      "quelle": "NBC News",
+      "datum_artikel": "2026-12-08"
     },
     {
-      "titel": "NVIDIA, OpenAI und Microsoft gründen Bündnis, damit KI-Agenten zusammenarbeiten können",
-      "text": "NVIDIA, Microsoft und OpenAI schließen sich gemeinsam mit dem Produktivitäts-Startup Notion zu einem Konsortium zusammen, das KI-Agenten untereinander kompatibel machen soll. KI-Agenten sind Programme, die selbstständig mehrstufige Aufgaben erledigen, bisher aber meist isoliert voneinander arbeiten. In einem offenen Brief verpflichten sich die Firmen, neue und bestehende Standards zu unterstützen, mit denen Daten und Zusammenhänge (Kontext) zwischen verschiedenen Agenten ausgetauscht werden können. Aufgebaut werden soll unter anderem auf Anthropics Model Context Protocol (MCP) und dem Format AGENTS.md. Nicht alles soll geteilt werden: Gesprächsverläufe, Erinnerungen und persönliche Einstellungen dürften laut dem Brief innerhalb einer Plattform privat bleiben. Andere Firmen sind zum Beitritt eingeladen; offen ist noch, wie das Bündnis organisiert wird und wie es sich zur bestehenden Agentic AI Foundation unter dem Dach der Linux Foundation verhält.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-07"
+      "titel": "Google bringt Bildmodell Nano Banana 3: Fotos lassen sich jetzt in Ebenen zerlegen",
+      "text": "Google hat am 8. Dezember sein neues Bild-KI-Modell Nano Banana 3 vorgestellt. Die wichtigste Neuerung: Das Modell kann ein flaches Bild in getrennte Ebenen für Hintergrund, Objekte und Text zerlegen und dabei die verdeckten Bereiche hinter den Elementen automatisch ergänzen – eine Funktion, die bisher professioneller Bildbearbeitung vorbehalten war. Dazu kommen transparente Hintergründe, gezielte Bearbeitung einzelner Objekte, exakte Farbangaben per Hex-Code, Schriftsteuerung sowie Hochskalierung bis 8K. Das Modell wird weltweit in der Gemini-App, der Google-Suche, Docs, Slides und weiteren Diensten ausgerollt; Entwickler erhalten es über AI Studio und die Gemini-Schnittstelle. Jedes erzeugte Bild trägt ein unsichtbares SynthID-Wasserzeichen und C2PA-Herkunftsangaben. Beobachter werten den Start als Angriff auf Adobe, das kurz danach Quartalszahlen vorlegt.",
+      "quelle": "Quartz",
+      "datum_artikel": "2026-12-08"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Tesla und SpaceX brechen Fusionsgespräche ab – Tesla-Aktie stürzt um gut 10 Prozent",
-      "text": "Elon Musks Unternehmen Tesla und SpaceX haben ihre Gespräche über einen Zusammenschluss beendet. Beide Firmen teilten am Montag in Pflichtmitteilungen mit, dass sie sich nicht auf die Bedingungen einigen konnten, vor allem nicht auf die Bewertung. Laut Berichten war ein Aufschlag von 10 bis 30 Prozent auf den Tesla-Kurs im Gespräch. Vor der Nachricht war Tesla rund 1,62 Billionen Dollar wert, SpaceX rund 1,79 Billionen Dollar – es wäre die größte Fusion aller Zeiten gewesen. Die Tesla-Aktie fiel daraufhin um rund 10,4 Prozent, die SpaceX-Aktie um etwa 2,9 Prozent. Ein Deal hätte die Zustimmung von 50 Prozent aller ausstehenden Tesla-Aktien gebraucht, was Musk selbst eine 'ziemlich hohe Hürde' nannte. Tesla hat den eigens eingesetzten Sonderausschuss aufgelöst; bei gemeinsamen Projekten wie der Chipfabrik TERAFAB wollen beide Firmen weiter zusammenarbeiten. Einige Analysten halten das Thema trotzdem nicht für endgültig erledigt.",
+      "titel": "Chip-Schmuggel nach China: US-Anklage gegen Geschäftsmann im Umfeld von NVIDIA-Kunde Megaspeed",
+      "text": "Die Staatsanwaltschaft in Manhattan hat am 8. Dezember eine erweiterte Anklage gegen den chinesischen Unternehmer Shuwei 'Sam' Shao veröffentlicht. Er soll im Auftrag des in Singapur ansässigen Cloud-Anbieters Megaspeed Server mit NVIDIA-KI-Chips finanziert und unter Verstoß gegen US-Exportregeln nach China weitergeleitet haben – laut Berichten im Wert von rund 2,5 Milliarden Dollar. Dabei sollen Scheinfirmen und sogar Attrappen-Server genutzt worden sein, um Kontrollen zu umgehen; nach ABC-Angaben sind zwei weitere Männer mitangeklagt. Megaspeed selbst ist nicht angeklagt und hat Fehlverhalten bisher bestritten. Brisant für NVIDIA: Der Fall hängt mit der Affäre von Konzernchef Jensen Huang mit einer früheren Megaspeed-Managerin zusammen, die bereits zu Kongress-Befragungen und einem verspäteten Quartalsbericht geführt hat. NVIDIA erklärte, mit den US-Behörden zu kooperieren.",
       "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-07",
-      "unternehmen": "SpaceX / Tesla"
+      "datum_artikel": "2026-12-08",
+      "unternehmen": "NVIDIA"
+    },
+    {
+      "titel": "Anthropic verbietet, Claude zum Knacken von Verschlüsselung zu nutzen",
+      "text": "Anthropic hat am 8. Dezember seine Nutzungsregeln verschärft: Claude darf nicht mehr dafür eingesetzt werden, neue oder verbesserte Methoden zum Brechen weit verbreiteter Verschlüsselung zu entwickeln oder die mathematischen Probleme zu lösen, auf denen deren Sicherheit beruht. Das Verbot gilt für alle Kunden, ausdrücklich auch für Teilnehmer des Cyber-Verifizierungsprogramms, und umfasst auch neue, gegen Quantencomputer abgesicherte Verfahren. Erlaubt bleiben andere Sicherheitsarbeiten, etwa Verschlüsselung in Produkte einbauen oder Software-Fehler suchen. Technische Sperren laufen bereits in Claude Opus 5.5, Fable 5.2 und Mythos 5.2; laut Anthropic betrifft das weniger als 0,006 Prozent der Sitzungen, Fehlalarme seien aber möglich. Hintergrund: Anthropic und OpenAI hatten vergangene Woche bestätigt, dass unveröffentlichte Modelle Schwächen in Internet-Verschlüsselung gefunden haben, und die NSA erwägt eigene Auflagen. Der Sicherheitsforscher Lukasz Olejnik bezweifelt, dass die Regel ernsthafte Angreifer abschreckt.",
+      "quelle": "Engadget",
+      "datum_artikel": "2026-12-08",
+      "unternehmen": "Anthropic"
+    },
+    {
+      "titel": "Meta senkt Preise für kleinstes KI-Modell um 30 Prozent – Muse Ember 1.1",
+      "text": "Meta hat am 8. Dezember Muse Ember 1.1 veröffentlicht, eine verbesserte Version seines kleinsten KI-Modells, nur rund einen Monat nach Version 1.0. Die Preise für Entwickler sinken um etwa 30 Prozent auf 0,07 Dollar pro Million Eingabe-Tokens und 0,35 Dollar pro Million Ausgabe-Tokens; zwischengespeicherte Eingaben werden um die Hälfte billiger, der Aufpreis für lange Texte entfällt. Bis 15. Dezember ist das Modell in Metas eigenen Entwickler-Angeboten kostenlos. Meta verspricht bessere Ergebnisse bei Agenten-, Programmier- und Bildaufgaben und will damit günstiger sein als Claude Haiku 5.5 von Anthropic und GPT-6 Luna von OpenAI. Der unabhängige Tester Artificial Analysis bestätigt zwar höhere Punktzahlen, stellte aber fest, dass die neue Version häufiger Antworten erfindet als die alte.",
+      "quelle": "Yahoo Finance",
+      "datum_artikel": "2026-12-08",
+      "unternehmen": "Meta"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Cyberangriff legt Batterie-Riesen LG Energy Solution weltweit lahm – Aktie fällt",
-      "text": "Der südkoreanische Batteriehersteller LG Energy Solution, ein wichtiger Zulieferer unter anderem von Tesla und General Motors, hat nach einem Cyberangriff die Produktion in allen Werken weltweit gestoppt. Das Unternehmen hatte den Angriff am 6. Dezember entdeckt und daraufhin seine Netzwerke in Korea und im Ausland vom Netz genommen, damit sich der Schaden nicht ausbreitet. An der Börse in Seoul verlor die Aktie am Montag zeitweise bis zu 5,5 Prozent und fiel auf ein Zwei-Wochen-Tief, erholte sich im Handelsverlauf aber teilweise. Inzwischen läuft die Produktion wieder an: Laut Bloomberg arbeiten rund zwei Drittel der weltweiten Standorte wieder. Wann alle Werke wieder voll produzieren, ist offen. Analysten gehen davon aus, dass ein kurzer Ausfall über Lagerbestände abgefedert werden kann – dauert er länger, könnten Autohersteller Lieferengpässe bei Batterien bekommen.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-07"
+      "titel": "Comcast springt um fast 8 Prozent – Analysten setzen auf Abspaltung von NBCUniversal und Sky",
+      "text": "Die Comcast-Aktie (CMCSA) ist am Dienstag um rund 7,7 Prozent auf etwa 27,10 Dollar gestiegen und gehörte zu den meistgehandelten großen Werten an der Wall Street. Auslöser war eine Kaufempfehlung von Wolfe Research: Die Analysten stuften das Papier auf Outperform hoch und setzten ein Kursziel von 34 Dollar – rund 35 Prozent über dem Schlusskurs vom Montag. Sie begründen das mit der geplanten Abspaltung von NBCUniversal und Sky bis Mitte 2027, durch die die einzelnen Teile an der Börse höher bewertet werden könnten. Zusätzlich hatte der Finanzchef auf einer UBS-Konferenz Wachstum im Mobilfunk und Sparpotenzial in Aussicht gestellt, woraufhin auch Wells Fargo sein Kursziel anhob. Die Aktie hatte im Oktober noch bei rund 20,50 Dollar ein Tief markiert.",
+      "quelle": "Seeking Alpha",
+      "datum_artikel": "2026-12-08"
     },
     {
-      "titel": "Goldminen-Übernahme: Northern Star lehnt auch nachgebessertes Angebot von Gold Fields ab",
-      "text": "Australiens größter Goldproduzent Northern Star Resources hat auch das verbesserte Übernahmeangebot des südafrikanischen Konkurrenten Gold Fields abgelehnt. Gold Fields hatte seinen Barteil um 2,50 australische Dollar je Aktie erhöht, der Aktienteil blieb gleich; insgesamt wird das Angebot auf rund 39,5 Milliarden australische Dollar (etwa 25,9 Milliarden US-Dollar) beziffert. Der Verwaltungsrat erklärte einstimmig, das Angebot sei nicht überzeugend genug, um weiter zu verhandeln oder Gold Fields Einblick in interne Unterlagen zu geben. Verwaltungsratschef Michael Ashforth sagte, es bleibe deutlich hinter dem wahren Wert des Unternehmens zurück. Bemerkenswert: Der aktivistische Investor Elliott, der rund 6 Prozent hält, drängt öffentlich auf Verhandlungen. Damit bleibt offen, ob Gold Fields noch einmal nachlegt oder aufgibt – die Übernahmeschlacht ist eine der größten im Goldsektor seit Jahren.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-07"
+      "titel": "SoftBank-Aktie springt um 7,5 Prozent – Nikkei wieder über 60.000 Punkten",
+      "text": "Der japanische Leitindex Nikkei 225 hat am Dienstag 0,65 Prozent auf 60.012 Punkte zugelegt und damit die Marke von 60.000 Punkten zurückerobert – trotz schwacher Wirtschaftsdaten aus Japan. Wichtigster Treiber war SoftBank: Die Aktie des großen OpenAI-Geldgebers stieg um rund 7,5 Prozent auf 3.362 Yen und gehörte zu den aktivsten Werten Asiens. Konkrete Firmennachrichten gab es nicht; Marktbeobachter sehen den Sprung als Erholung des KI-Handels nach den Verlusten der Vorwoche. Zuvor hatten Sorgen um OpenAIs Umsatzziele und SoftBanks hohe Verschuldung die Aktie belastet – die Kosten zur Absicherung gegen einen SoftBank-Zahlungsausfall waren Anfang Dezember auf den höchsten Stand seit Jahren gestiegen.",
+      "quelle": "International Business Times",
+      "datum_artikel": "2026-12-08"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Shutdown-Drohung: Trump will bei Haushaltssperre Truppen abziehen und Ukraine-Hilfe stoppen",
-      "text": "Vier Tage vor Ablauf der Finanzierungsfrist hat US-Präsident Trump am Montag gedroht, bei einem Regierungsstillstand (Shutdown) US-Truppen aus Asien, Europa und Afrika abzuziehen und die Auslandshilfe einschließlich der Unterstützung für die Ukraine zu beenden. Laut CNN hat das Pentagon bereits einen entsprechenden Entwurf vorbereitet. Wie Axios berichtet, verlangt ein Shutdown solche Schritte rechtlich nicht; Trump erklärte auch nicht, warum sie nötig wären, und spielte die Shutdown-Gefahr später am Tag selbst herunter. Die aktuelle Finanzierung läuft am Freitag, 11. Dezember, um Mitternacht aus – ohne Einigung beginnt der Stillstand am Samstag. Hauptstreitpunkt ist der Iran-Krieg: Senatsdemokraten um Tammy Duckworth wollen Geld für Angriffe auf Iran ohne Zustimmung des Kongresses sperren, während die Republikaner im Repräsentantenhaus nur eine abgespeckte Übergangsfinanzierung vorbereiten. Gegenüber dem Stand von letzter Woche ist neu, dass der Senat seine Abstimmung verschoben hat und Trump nun mit außenpolitischen Folgen Druck macht. Ab dem 3. Januar übernehmen die Demokraten die Mehrheit in beiden Kammern, was die Verhandlungen weiter verändern würde.",
-      "quelle": "Associated Press",
-      "datum_artikel": "2026-12-07",
-      "land": "USA"
+      "titel": "Sachsen-Anhalt: Ulrich Siegmund ist erster AfD-Ministerpräsident Deutschlands",
+      "text": "Der Landtag von Sachsen-Anhalt hat am 8. Dezember den AfD-Politiker Ulrich Siegmund zum Ministerpräsidenten gewählt. Im ersten Wahlgang erhielt er 41 von 83 Stimmen und verfehlte die absolute Mehrheit um eine Stimme; im zweiten Wahlgang kam er auf 44 Stimmen. Da die AfD nur 39 Sitze hat, stimmten auch Abgeordnete anderer Fraktionen für ihn – die Wahl ist geheim. Siegmund folgt auf Sven Schulze (CDU) und ernannte noch am selben Tag sein Kabinett; die Vereidigung fand wegen eines Feueralarms unter ungewöhnlichen Umständen statt. Es ist das erste Mal, dass ein AfD-Politiker eine deutsche Landesregierung führt; der Landesverband gilt beim Verfassungsschutz als gesichert rechtsextrem. Bundeskanzler Merz gratulierte in einem Brief, sprach aber von einer 'tiefen Zäsur', nannte die Wahl demokratisch und rechtmäßig und mahnte, sich an die Regeln des Systems zu halten. Linken-Chef Luigi Pantisano forderte Merz' Rücktritt; im Bundesrat wird zudem über ein AfD-Verbotsverfahren beraten, dem Merz skeptisch gegenübersteht.",
+      "quelle": "ZDF heute",
+      "datum_artikel": "2026-12-08",
+      "land": "Deutschland"
     },
     {
-      "titel": "Rentenreform verschoben: Kabinett entscheidet erst 2027 – Rückschlag für Merz' Zeitplan",
-      "text": "Die schwarz-rote Koalition verschiebt den Kabinettsbeschluss zur großen Rentenreform ins kommende Jahr. Regierungskreise bestätigten der Deutschen Presse-Agentur einen entsprechenden Bericht der Bild-Zeitung. Bundeskanzler Friedrich Merz (CDU) wollte das Paket eigentlich noch vor Weihnachten im Kabinett beschließen lassen. Nachdem sich Union und SPD Anfang Dezember auf Kernpunkte geeinigt hatten, etwa die schrittweise Kürzung der Rente nach 45 Beitragsjahren, soll nun auch die geplante Kapitalrente in ein gemeinsames Gesamtpaket aufgenommen werden; ihr Start zum 1. Januar 2028 bleibt geplant. Druck kam vor allem von der Jungen Gruppe der Unionsfraktion: Deren Vorsitzender Pascal Reddig sagte, man baue ein einsturzgefährdetes Haus um, statt die Chance auf eine Komplettsanierung zu nutzen. Für Bürger bedeutet das: Der Bundestag dürfte erst im Frühjahr 2027 über die Reform abstimmen, konkrete Änderungen bei der Rente kommen also später als geplant.",
-      "quelle": "Handelsblatt",
-      "datum_artikel": "2026-12-07",
-      "land": "Deutschland"
+      "titel": "Shutdown-Frist am Freitag: Republikaner legen Übergangshaushalt bis 19. März vor",
+      "text": "Drei Tage vor Ablauf der US-Haushaltsmittel hat der republikanische Haushaltsausschuss-Chef Tom Cole am 8. Dezember den Text eines Übergangsgesetzes vorgelegt. Es würde die meisten Bundesbehörden auf dem Niveau des Haushaltsjahres 2026 bis zum 19. März 2027 weiterfinanzieren; Parlament, Militärbau und Veteranenbehörde bekämen bereits ein volles Jahresbudget. Nicht enthalten ist der vom Weißen Haus gewünschte Zusatzetat für den Iran-Krieg, wie das Büro der führenden Demokratin im Ausschuss, Rosa DeLauro, mitteilte. Nach einem Bericht will Sprecher Mike Johnson schon am Mittwoch abstimmen lassen; der Senat arbeitet allerdings an einem größeren Paket, und beide Kammern müssen denselben Text beschließen. Gelingt das bis Freitag, 11. Dezember, nicht, beginnt am Samstag ein Shutdown – Präsident Trump hatte für diesen Fall mit dem Abzug von Truppen und einem Stopp der Ukraine-Hilfe gedroht. Parallel stellte die Kongressführung den finalen Text des Verteidigungsgesetzes mit einem Volumen von 1,15 Billionen Dollar vor.",
+      "quelle": "NBC News",
+      "datum_artikel": "2026-12-08",
+      "land": "USA"
     }
   ]
 }
