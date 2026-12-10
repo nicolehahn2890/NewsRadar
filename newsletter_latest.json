@@ -1,70 +1,90 @@
 {
-  "datum": "Mittwoch, 9. Dezember 2026",
-  "generiert": "2026-12-09",
+  "datum": "Donnerstag, 10. Dezember 2026",
+  "generiert": "2026-12-10",
   "ki_stories": [
     {
-      "titel": "Microsoft fordert KI-Sicherheitsgesetz: Staat soll gefährliche Modelle stoppen dürfen",
-      "text": "Microsoft-Präsident Brad Smith hat den US-Kongress aufgefordert, in der ersten Jahreshälfte 2027 ein umfassendes KI-Sicherheitsgesetz zu verabschieden. Kern des Vorschlags: Die leistungsfähigsten KI-Modelle sollen vor der Veröffentlichung verpflichtend vom Staat getestet werden, und Behörden sollen die Freigabe verzögern oder ganz verbieten dürfen, wenn ein Modell als zu gefährlich gilt. Der Fünf-Punkte-Plan umfasst außerdem gesetzliche Grenzen für besonders gefährliche Fähigkeiten – etwa KI, die Verschlüsselung knacken soll –, eine Pflicht für Cloud-Anbieter, ihre KI-Kunden zu kennen, eine bessere Vorbereitung auf KI-Zwischenfälle und mehr internationale Zusammenarbeit. Kleinere Firmen und offene Modelle (Open-Weight) sollen ausgenommen sein; erfasst würden nur Modelle an der absoluten Spitze. Smith begründet den Vorstoß damit, dass KI der Kontrolle zu entgleiten drohe und freiwillige Zusagen einzelner Konzerne nicht ausreichten. Microsoft schließt sich damit Anthropic an, das ähnliche Befugnisse für Regulierer fordert; ein solches Gesetz gibt es in den USA bislang nicht.",
-      "quelle": "NBC News",
-      "datum_artikel": "2026-12-08"
+      "titel": "Google öffnet Gemini-Agent für Firmen weltweit – mit Claude und bald auch OpenAI-Modellen",
+      "text": "Google Cloud hat am 9. Dezember seinen KI-Agenten für Unternehmen, den Gemini-Agenten, für Firmen jeder Größe weltweit freigeschaltet. Bemerkenswert: Der Agent arbeitet nicht nur mit Googles eigenen Modellen, sondern kann Aufgaben auch an Anthropics Claude weiterleiten; Modelle von OpenAI sollen laut Google ab der kommenden Woche in einer Testphase dazukommen. Ein Google-Cloud-Manager sagte Axios, das Modell hinter einer bestimmten Aufgabe sei womöglich gar nicht von Google. Der Agent steckt in Google Workspace und lässt sich mit über 300 Unternehmensprogrammen verbinden, darunter Microsoft 365, Salesforce und Slack. Dazu kommen sogenannte Minis – spezialisierte Agenten für wiederkehrende Aufgaben, die vorerst nur in einer begrenzten Vorabversion verfügbar sind. Abgerechnet wird wahlweise nach Nutzung oder per Abo. Für den KI-Markt ist das ein Signal, dass Google im Firmengeschäft auf eine offene Plattform statt nur auf das eigene Modell setzt.",
+      "quelle": "Axios",
+      "datum_artikel": "2026-12-09"
     },
     {
-      "titel": "Google bringt Bildmodell Nano Banana 3: Fotos lassen sich jetzt in Ebenen zerlegen",
-      "text": "Google hat am 8. Dezember sein neues Bild-KI-Modell Nano Banana 3 vorgestellt. Die wichtigste Neuerung: Das Modell kann ein flaches Bild in getrennte Ebenen für Hintergrund, Objekte und Text zerlegen und dabei die verdeckten Bereiche hinter den Elementen automatisch ergänzen – eine Funktion, die bisher professioneller Bildbearbeitung vorbehalten war. Dazu kommen transparente Hintergründe, gezielte Bearbeitung einzelner Objekte, exakte Farbangaben per Hex-Code, Schriftsteuerung sowie Hochskalierung bis 8K. Das Modell wird weltweit in der Gemini-App, der Google-Suche, Docs, Slides und weiteren Diensten ausgerollt; Entwickler erhalten es über AI Studio und die Gemini-Schnittstelle. Jedes erzeugte Bild trägt ein unsichtbares SynthID-Wasserzeichen und C2PA-Herkunftsangaben. Beobachter werten den Start als Angriff auf Adobe, das kurz danach Quartalszahlen vorlegt.",
-      "quelle": "Quartz",
-      "datum_artikel": "2026-12-08"
+      "titel": "OpenAI testet: KI-Assistent Dots soll selbst Telefonate für Nutzer führen",
+      "text": "OpenAI testet mit einer kleinen Nutzergruppe, ob sein KI-Agent Dots im Auftrag von Nutzern eigenständig Telefonanrufe tätigen kann. Das bestätigte Samir Ahmed, der bei OpenAI die Entwicklung von Dots in ChatGPT leitet, auf der Plattform X. Der Assistent soll sich bei jedem Anruf immer als KI zu erkennen geben. Gedacht ist das etwa für mühsame Kundenservice-Anrufe oder lange Warteschleifen. Ob und wann die Funktion für alle Nutzer kommt, hat OpenAI nicht gesagt; auch zu Ländern und Telefonnetzen gibt es keine Angaben. Dots ist erst seit Anfang Dezember für zahlende Plus-Kunden verfügbar. Offen ist laut Bloomberg, ob Unternehmen auf der Gegenseite KI-Anrufer akzeptieren oder versuchen werden, sie zu blockieren.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-09"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Chip-Schmuggel nach China: US-Anklage gegen Geschäftsmann im Umfeld von NVIDIA-Kunde Megaspeed",
-      "text": "Die Staatsanwaltschaft in Manhattan hat am 8. Dezember eine erweiterte Anklage gegen den chinesischen Unternehmer Shuwei 'Sam' Shao veröffentlicht. Er soll im Auftrag des in Singapur ansässigen Cloud-Anbieters Megaspeed Server mit NVIDIA-KI-Chips finanziert und unter Verstoß gegen US-Exportregeln nach China weitergeleitet haben – laut Berichten im Wert von rund 2,5 Milliarden Dollar. Dabei sollen Scheinfirmen und sogar Attrappen-Server genutzt worden sein, um Kontrollen zu umgehen; nach ABC-Angaben sind zwei weitere Männer mitangeklagt. Megaspeed selbst ist nicht angeklagt und hat Fehlverhalten bisher bestritten. Brisant für NVIDIA: Der Fall hängt mit der Affäre von Konzernchef Jensen Huang mit einer früheren Megaspeed-Managerin zusammen, die bereits zu Kongress-Befragungen und einem verspäteten Quartalsbericht geführt hat. NVIDIA erklärte, mit den US-Behörden zu kooperieren.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-08",
+      "titel": "NVIDIA legt verspäteten Quartalsbericht vor – SEC, Justizministerium und Handelsministerium ermitteln",
+      "text": "Nachdem NVIDIA am vergangenen Freitag erstmals seit 2006 die Frist für seinen Quartalsbericht verpasst hatte, hat der Konzern den Bericht (10-Q) am 9. Dezember bei der US-Börsenaufsicht SEC nachgereicht. Neu ist vor allem, was darin steht: Die SEC, das Justizministerium und das Handelsministerium ermitteln gegen NVIDIA – unter anderem zu Verbindungen zu Kunden, zur Einhaltung der Exportregeln und zum Verhalten von Konzernchef Jensen Huang. Ausdrücklich genannt werden Ermittlungen zu 'Angelegenheiten rund um Megaspeed', jenem Cloud-Anbieter aus Singapur, in dessen Umfeld bereits eine Anklage wegen Chip-Schmuggels nach China erhoben wurde. Zudem räumt NVIDIA wesentliche Schwächen in seinen internen Finanzkontrollen ein. Drei frühere Bestätigungen dieser Kontrollen, darunter das Prüfurteil der Wirtschaftsprüfer von PricewaterhouseCoopers, sollen nicht mehr als verlässlich gelten. Die Aktie schloss am Mittwoch zum fünften Mal in Folge im Minus.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-12-09",
       "unternehmen": "NVIDIA"
     },
     {
-      "titel": "Anthropic verbietet, Claude zum Knacken von Verschlüsselung zu nutzen",
-      "text": "Anthropic hat am 8. Dezember seine Nutzungsregeln verschärft: Claude darf nicht mehr dafür eingesetzt werden, neue oder verbesserte Methoden zum Brechen weit verbreiteter Verschlüsselung zu entwickeln oder die mathematischen Probleme zu lösen, auf denen deren Sicherheit beruht. Das Verbot gilt für alle Kunden, ausdrücklich auch für Teilnehmer des Cyber-Verifizierungsprogramms, und umfasst auch neue, gegen Quantencomputer abgesicherte Verfahren. Erlaubt bleiben andere Sicherheitsarbeiten, etwa Verschlüsselung in Produkte einbauen oder Software-Fehler suchen. Technische Sperren laufen bereits in Claude Opus 5.5, Fable 5.2 und Mythos 5.2; laut Anthropic betrifft das weniger als 0,006 Prozent der Sitzungen, Fehlalarme seien aber möglich. Hintergrund: Anthropic und OpenAI hatten vergangene Woche bestätigt, dass unveröffentlichte Modelle Schwächen in Internet-Verschlüsselung gefunden haben, und die NSA erwägt eigene Auflagen. Der Sicherheitsforscher Lukasz Olejnik bezweifelt, dass die Regel ernsthafte Angreifer abschreckt.",
-      "quelle": "Engadget",
+      "titel": "New York Times verklagt Musks KI-Firma wegen Grok auf Milliarden-Schadenersatz",
+      "text": "Die New York Times hat vor einem Bundesgericht in San Francisco Klage gegen SpaceXSI eingereicht – so heißt die frühere KI-Firma xAI, die seit Februar zu Elon Musks SpaceX gehört. Der Vorwurf: Der Chatbot Grok sei ohne Erlaubnis mit Millionen Artikeln der Zeitung trainiert worden. Die Times fordert Schadenersatz in Milliardenhöhe und verlangt außerdem, dass die betroffenen Grok-Modelle vernichtet werden. Nach Angaben von Reuters ist es die erste Klage eines US-Nachrichtenmediums gegen SpaceXSI wegen des Grok-Trainings. Für Musk kommt der Fall zu einem ungünstigen Zeitpunkt: Wenige Tage zuvor hatte bereits der Bundesstaat New Mexico Musk, xAI, X und SpaceX wegen von Grok erzeugter Missbrauchsbilder verklagt. Die Times führt bereits seit 2023 einen ähnlichen Prozess gegen OpenAI und Microsoft.",
+      "quelle": "CNBC",
       "datum_artikel": "2026-12-08",
-      "unternehmen": "Anthropic"
+      "unternehmen": "xAI / SpaceX"
     },
     {
-      "titel": "Meta senkt Preise für kleinstes KI-Modell um 30 Prozent – Muse Ember 1.1",
-      "text": "Meta hat am 8. Dezember Muse Ember 1.1 veröffentlicht, eine verbesserte Version seines kleinsten KI-Modells, nur rund einen Monat nach Version 1.0. Die Preise für Entwickler sinken um etwa 30 Prozent auf 0,07 Dollar pro Million Eingabe-Tokens und 0,35 Dollar pro Million Ausgabe-Tokens; zwischengespeicherte Eingaben werden um die Hälfte billiger, der Aufpreis für lange Texte entfällt. Bis 15. Dezember ist das Modell in Metas eigenen Entwickler-Angeboten kostenlos. Meta verspricht bessere Ergebnisse bei Agenten-, Programmier- und Bildaufgaben und will damit günstiger sein als Claude Haiku 5.5 von Anthropic und GPT-6 Luna von OpenAI. Der unabhängige Tester Artificial Analysis bestätigt zwar höhere Punktzahlen, stellte aber fest, dass die neue Version häufiger Antworten erfindet als die alte.",
-      "quelle": "Yahoo Finance",
+      "titel": "EU stellt Cloud-Dienste von Amazon und Microsoft unter strenge Digitalmarkt-Regeln",
+      "text": "Die EU-Kommission hat Amazons Cloud-Sparte AWS und Microsofts Azure als sogenannte Gatekeeper (Torwächter) nach dem Digital Markets Act eingestuft – es sind die ersten Cloud-Dienste mit diesem Status. Begründung: AWS und Azure seien die größten Cloud-Anbieter in der EU und ein wichtiges Tor zwischen Unternehmen und ihren Kunden, auch wenn sie die festen Umsatz- und Nutzerschwellen des Gesetzes nicht erreichen. Beide Konzerne haben nun sechs Monate Zeit, die Auflagen zu erfüllen; bei Verstößen drohen Strafen von bis zu 10 Prozent des weltweiten Jahresumsatzes. Microsoft kritisierte, die EU ignoriere die wachsende Macht von Google Cloud und Gemini und verzerre damit den Wettbewerb. Amazon will laut Berichten gegen die Entscheidung vorgehen. Für Kunden könnte es künftig leichter werden, Anbieter zu wechseln oder Dienste verschiedener Anbieter zu kombinieren.",
+      "quelle": "Computer Weekly",
       "datum_artikel": "2026-12-08",
-      "unternehmen": "Meta"
+      "unternehmen": "Amazon / Microsoft"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Comcast springt um fast 8 Prozent – Analysten setzen auf Abspaltung von NBCUniversal und Sky",
-      "text": "Die Comcast-Aktie (CMCSA) ist am Dienstag um rund 7,7 Prozent auf etwa 27,10 Dollar gestiegen und gehörte zu den meistgehandelten großen Werten an der Wall Street. Auslöser war eine Kaufempfehlung von Wolfe Research: Die Analysten stuften das Papier auf Outperform hoch und setzten ein Kursziel von 34 Dollar – rund 35 Prozent über dem Schlusskurs vom Montag. Sie begründen das mit der geplanten Abspaltung von NBCUniversal und Sky bis Mitte 2027, durch die die einzelnen Teile an der Börse höher bewertet werden könnten. Zusätzlich hatte der Finanzchef auf einer UBS-Konferenz Wachstum im Mobilfunk und Sparpotenzial in Aussicht gestellt, woraufhin auch Wells Fargo sein Kursziel anhob. Die Aktie hatte im Oktober noch bei rund 20,50 Dollar ein Tief markiert.",
-      "quelle": "Seeking Alpha",
-      "datum_artikel": "2026-12-08"
+      "titel": "Fed erhöht Leitzins auf 4,00 bis 4,25 Prozent – und kündigt zwei weitere Erhöhungen für 2027 an",
+      "text": "Die US-Notenbank Fed hat am 9. Dezember ihren Leitzins um 0,25 Prozentpunkte auf eine Spanne von 4,00 bis 4,25 Prozent angehoben – einstimmig mit 12 zu 0 Stimmen und das höchste Niveau seit September 2025. Es ist die zweite Erhöhung unter Fed-Chef Kevin Warsh. Die Erhöhung selbst war erwartet worden, überraschend waren die Prognosen: Die Notenbanker rechnen im Mittel mit zwei weiteren Erhöhungen 2027 und einem Leitzins von rund 4,6 Prozent Ende 2027; im September war für 2027 noch keine Erhöhung vorgesehen. Präsident Trump hatte die Fed noch vor der Sitzung öffentlich zu einer kräftigen Senkung gedrängt. S&P 500 und Nasdaq fielen nach der Entscheidung zeitweise um 0,5 bis knapp 1 Prozent, machten die Verluste bis Handelsschluss aber weitgehend wieder wett. Die Rendite zweijähriger US-Staatsanleihen sprang zunächst auf etwa 4,86 Prozent und lag zum Schluss bei rund 4,80 Prozent. Für Sparer bedeutet das höhere Zinsen, für Kreditnehmer und Immobilienkäufer in den USA teurere Finanzierung.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-09"
     },
     {
-      "titel": "SoftBank-Aktie springt um 7,5 Prozent – Nikkei wieder über 60.000 Punkten",
-      "text": "Der japanische Leitindex Nikkei 225 hat am Dienstag 0,65 Prozent auf 60.012 Punkte zugelegt und damit die Marke von 60.000 Punkten zurückerobert – trotz schwacher Wirtschaftsdaten aus Japan. Wichtigster Treiber war SoftBank: Die Aktie des großen OpenAI-Geldgebers stieg um rund 7,5 Prozent auf 3.362 Yen und gehörte zu den aktivsten Werten Asiens. Konkrete Firmennachrichten gab es nicht; Marktbeobachter sehen den Sprung als Erholung des KI-Handels nach den Verlusten der Vorwoche. Zuvor hatten Sorgen um OpenAIs Umsatzziele und SoftBanks hohe Verschuldung die Aktie belastet – die Kosten zur Absicherung gegen einen SoftBank-Zahlungsausfall waren Anfang Dezember auf den höchsten Stand seit Jahren gestiegen.",
-      "quelle": "International Business Times",
-      "datum_artikel": "2026-12-08"
+      "titel": "Adobe übertrifft Erwartungen, doch schwacher Ausblick drückt Aktie nachbörslich um rund 6 Prozent",
+      "text": "Der Software-Konzern Adobe hat am 9. Dezember Zahlen für sein viertes Geschäftsquartal vorgelegt, die besser als erwartet ausfielen: Der Umsatz stieg um 11 Prozent auf 6,87 Milliarden Dollar, der bereinigte Gewinn je Aktie lag bei 6,38 Dollar. Enttäuschend war aber der Ausblick: Für das Geschäftsjahr 2027 rechnet Adobe mit 27,9 bis 28,1 Milliarden Dollar Umsatz, Analysten hatten mit rund 29,05 Milliarden gerechnet. Besonders schwach ist die Prognose für die wiederkehrenden Abo-Umsätze, die nur noch um etwa 3 Prozent wachsen sollen. Die Aktie fiel nachbörslich um etwa 5 bis 7 Prozent auf rund 195 Dollar, nach einem Schlusskurs von etwa 208 Dollar. Adobe hat in diesem Jahr bereits rund 40 Prozent an Wert verloren, weil Anleger fürchten, dass KI-Bildwerkzeuge – zuletzt etwa Googles Nano Banana 3 – das Kerngeschäft angreifen. Seit 1. Dezember führt Anil Chakravarthy den Konzern als Chef, Shantanu Narayen ist in den Verwaltungsrat gewechselt.",
+      "quelle": "Investing.com",
+      "datum_artikel": "2026-12-09"
+    },
+    {
+      "titel": "Micron springt um 11 Prozent – Sperre für milliardenschwere Aktienrückkäufe ist ausgelaufen",
+      "text": "Die Aktie des Speicherchip-Herstellers Micron ist am 9. Dezember um 11,1 Prozent auf 739,08 Dollar gestiegen. Auslöser: An diesem Tag ist eine zweijährige Sperre für Aktienrückkäufe ausgelaufen, die an Microns Fördergelder aus dem US-Chipgesetz (CHIPS Act) geknüpft war. Der Vorstand hatte bereits im Oktober ein Rückkaufprogramm über bis zu 35,16 Milliarden Dollar genehmigt, das laut Geschäftsbericht ab dem 9. Dezember starten darf. Zum Vergleich: Im gesamten Geschäftsjahr 2026 hatte Micron nur für rund 650 Millionen Dollar eigene Aktien zurückgekauft. Offen ist, wie viel des Rahmens das Unternehmen tatsächlich nutzt. Nächster wichtiger Termin für Anleger sind die Quartalszahlen am 17. Dezember.",
+      "quelle": "Motley Fool",
+      "datum_artikel": "2026-12-09"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Sachsen-Anhalt: Ulrich Siegmund ist erster AfD-Ministerpräsident Deutschlands",
-      "text": "Der Landtag von Sachsen-Anhalt hat am 8. Dezember den AfD-Politiker Ulrich Siegmund zum Ministerpräsidenten gewählt. Im ersten Wahlgang erhielt er 41 von 83 Stimmen und verfehlte die absolute Mehrheit um eine Stimme; im zweiten Wahlgang kam er auf 44 Stimmen. Da die AfD nur 39 Sitze hat, stimmten auch Abgeordnete anderer Fraktionen für ihn – die Wahl ist geheim. Siegmund folgt auf Sven Schulze (CDU) und ernannte noch am selben Tag sein Kabinett; die Vereidigung fand wegen eines Feueralarms unter ungewöhnlichen Umständen statt. Es ist das erste Mal, dass ein AfD-Politiker eine deutsche Landesregierung führt; der Landesverband gilt beim Verfassungsschutz als gesichert rechtsextrem. Bundeskanzler Merz gratulierte in einem Brief, sprach aber von einer 'tiefen Zäsur', nannte die Wahl demokratisch und rechtmäßig und mahnte, sich an die Regeln des Systems zu halten. Linken-Chef Luigi Pantisano forderte Merz' Rücktritt; im Bundesrat wird zudem über ein AfD-Verbotsverfahren beraten, dem Merz skeptisch gegenübersteht.",
-      "quelle": "ZDF heute",
-      "datum_artikel": "2026-12-08",
+      "titel": "Bundestag beschließt Widerspruchslösung: Organspender ist künftig, wer nicht widerspricht",
+      "text": "Der Bundestag hat am 9. Dezember die Widerspruchslösung bei der Organspende beschlossen. In einer namentlichen Abstimmung ohne Fraktionszwang stimmten nach Angaben des Bundestags 354 Abgeordnete dafür, 212 dagegen, 14 enthielten sich; andere Berichte nennen leicht abweichende Zahlen. Bisher durften Organe nur entnommen werden, wenn jemand ausdrücklich zugestimmt hatte. Künftig kommt jeder Erwachsene als Spender infrage, der zu Lebzeiten nicht widersprochen hat; Minderjährige ohne eigene Erklärung sind ausgenommen. Ein Widerspruch soll über das Organspende-Register, den Organspendeausweis oder eine andere schriftliche Erklärung jederzeit möglich und auffindbar sein. Angehörige werden weiter gefragt, ob der Verstorbene eine Erklärung hinterlassen hat, haben aber bei Erwachsenen kein eigenes Entscheidungsrecht mehr. Laut Handelsblatt soll die Regel ab 2030 gelten, vorher ist eine Aufklärungskampagne geplant. Der Gesetzentwurf war von 254 Abgeordneten aus CDU/CSU, SPD, Grünen und Linken eingebracht worden; ein erster Anlauf war 2020 gescheitert.",
+      "quelle": "Handelsblatt",
+      "datum_artikel": "2026-12-09",
       "land": "Deutschland"
     },
     {
-      "titel": "Shutdown-Frist am Freitag: Republikaner legen Übergangshaushalt bis 19. März vor",
-      "text": "Drei Tage vor Ablauf der US-Haushaltsmittel hat der republikanische Haushaltsausschuss-Chef Tom Cole am 8. Dezember den Text eines Übergangsgesetzes vorgelegt. Es würde die meisten Bundesbehörden auf dem Niveau des Haushaltsjahres 2026 bis zum 19. März 2027 weiterfinanzieren; Parlament, Militärbau und Veteranenbehörde bekämen bereits ein volles Jahresbudget. Nicht enthalten ist der vom Weißen Haus gewünschte Zusatzetat für den Iran-Krieg, wie das Büro der führenden Demokratin im Ausschuss, Rosa DeLauro, mitteilte. Nach einem Bericht will Sprecher Mike Johnson schon am Mittwoch abstimmen lassen; der Senat arbeitet allerdings an einem größeren Paket, und beide Kammern müssen denselben Text beschließen. Gelingt das bis Freitag, 11. Dezember, nicht, beginnt am Samstag ein Shutdown – Präsident Trump hatte für diesen Fall mit dem Abzug von Truppen und einem Stopp der Ukraine-Hilfe gedroht. Parallel stellte die Kongressführung den finalen Text des Verteidigungsgesetzes mit einem Volumen von 1,15 Billionen Dollar vor.",
-      "quelle": "NBC News",
-      "datum_artikel": "2026-12-08",
+      "titel": "Shutdown-Gefahr: Repräsentantenhaus beschließt Übergangshaushalt bis 19. März",
+      "text": "Das US-Repräsentantenhaus hat am 9. Dezember mit 344 zu 74 Stimmen einen Übergangshaushalt beschlossen, der die Bundesbehörden bis zum 19. März 2027 auf dem bisherigen Ausgabenniveau weiter finanziert. Nötig war eine Zweidrittelmehrheit, weil der Entwurf im Schnellverfahren behandelt wurde. Damit hat die Kammer den Plan umgesetzt, den die Republikaner Anfang der Woche vorgelegt hatten. Sprecher Mike Johnson sagte, er unterstütze zwar die Verhandlungen im Senat, wolle aber eine fertige Lösung bereithalten, falls diese scheitern. Der Senat hat noch nicht abgestimmt und seine eigene Abstimmung verschoben, weil er an einem anderen Paket arbeitet. Die bisherige Finanzierung läuft am Freitag um Mitternacht (Ortszeit Washington) aus. Stimmt der Senat bis dahin nicht zu, droht ab Samstag ein teilweiser Stillstand der Regierung mit unbezahlten Bundesbediensteten und geschlossenen Behörden.",
+      "quelle": "The Hill",
+      "datum_artikel": "2026-12-09",
+      "land": "USA"
+    },
+    {
+      "titel": "Supreme Court verhandelt über Abschiebungen in Drittländer",
+      "text": "Der Oberste Gerichtshof der USA hat am 9. Dezember erstmals mündlich über die Praxis der Trump-Regierung verhandelt, Migranten in Länder abzuschieben, die nicht ihre Heimatländer sind und nicht in ihren Abschiebebescheiden stehen. Der Fall heißt Department of Homeland Security gegen D.V.D. Im Kern geht es darum, ob Betroffene sich gegen eine solche Abschiebung wehren können, wenn ihnen im Zielland Folter oder Verfolgung drohen, und ob Bundesrichter solche Abschiebungen generell stoppen dürfen. Laut Washington Post fragten die Richter die Vertreter der Regierung kritisch aus. Das Gericht hatte die Abschiebungen im September vorläufig wieder erlaubt und den Fall zur Verhandlung angenommen. Ein Urteil wird bis Ende Juni 2027 erwartet; bis dahin können die Abschiebungen in Drittländer weiterlaufen.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-12-09",
+      "land": "USA"
+    },
+    {
+      "titel": "Kongress streicht Umbenennung des Pentagons in Kriegsministerium aus Verteidigungsgesetz",
+      "text": "Der US-Kongress hat die von der Regierung gewünschte Umbenennung des Verteidigungsministeriums in 'Department of War' (Kriegsministerium) aus dem jährlichen Verteidigungsgesetz NDAA gestrichen. Die zwischen Repräsentantenhaus und Senat ausgehandelte, nahezu endgültige Fassung des rund 1,15 Billionen Dollar schweren Gesetzes wurde am 8. Dezember veröffentlicht und enthält die Namensänderung nicht. Damit bleibt der gesetzliche Name Department of Defense; das Pentagon darf sich aber weiter inoffiziell Kriegsministerium nennen. Für eine echte Umbenennung wäre ein eigenes Gesetz nötig. Ebenfalls nicht im Text sind Beschränkungen für den Iran-Krieg, die Demokraten gefordert hatten; der führende Demokrat im Streitkräfteausschuss, Adam Smith, kündigte an, das Gesetz ohne solche Regeln nicht zu unterstützen. Die Schlussabstimmungen werden bis Ende Dezember erwartet, danach muss Präsident Trump unterschreiben.",
+      "quelle": "Military Times",
+      "datum_artikel": "2026-12-09",
       "land": "USA"
     }
   ]
