@@ -1,91 +1,59 @@
 {
-  "datum": "Donnerstag, 10. Dezember 2026",
-  "generiert": "2026-12-10",
+  "datum": "Freitag, 11. Dezember 2026",
+  "generiert": "2026-12-11",
   "ki_stories": [
     {
-      "titel": "Google öffnet Gemini-Agent für Firmen weltweit – mit Claude und bald auch OpenAI-Modellen",
-      "text": "Google Cloud hat am 9. Dezember seinen KI-Agenten für Unternehmen, den Gemini-Agenten, für Firmen jeder Größe weltweit freigeschaltet. Bemerkenswert: Der Agent arbeitet nicht nur mit Googles eigenen Modellen, sondern kann Aufgaben auch an Anthropics Claude weiterleiten; Modelle von OpenAI sollen laut Google ab der kommenden Woche in einer Testphase dazukommen. Ein Google-Cloud-Manager sagte Axios, das Modell hinter einer bestimmten Aufgabe sei womöglich gar nicht von Google. Der Agent steckt in Google Workspace und lässt sich mit über 300 Unternehmensprogrammen verbinden, darunter Microsoft 365, Salesforce und Slack. Dazu kommen sogenannte Minis – spezialisierte Agenten für wiederkehrende Aufgaben, die vorerst nur in einer begrenzten Vorabversion verfügbar sind. Abgerechnet wird wahlweise nach Nutzung oder per Abo. Für den KI-Markt ist das ein Signal, dass Google im Firmengeschäft auf eine offene Plattform statt nur auf das eigene Modell setzt.",
-      "quelle": "Axios",
-      "datum_artikel": "2026-12-09"
-    },
-    {
-      "titel": "OpenAI testet: KI-Assistent Dots soll selbst Telefonate für Nutzer führen",
-      "text": "OpenAI testet mit einer kleinen Nutzergruppe, ob sein KI-Agent Dots im Auftrag von Nutzern eigenständig Telefonanrufe tätigen kann. Das bestätigte Samir Ahmed, der bei OpenAI die Entwicklung von Dots in ChatGPT leitet, auf der Plattform X. Der Assistent soll sich bei jedem Anruf immer als KI zu erkennen geben. Gedacht ist das etwa für mühsame Kundenservice-Anrufe oder lange Warteschleifen. Ob und wann die Funktion für alle Nutzer kommt, hat OpenAI nicht gesagt; auch zu Ländern und Telefonnetzen gibt es keine Angaben. Dots ist erst seit Anfang Dezember für zahlende Plus-Kunden verfügbar. Offen ist laut Bloomberg, ob Unternehmen auf der Gegenseite KI-Anrufer akzeptieren oder versuchen werden, sie zu blockieren.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-09"
+      "titel": "Anthropic startet KI-Agent Claude Duet in über 150 Ländern – ohne Warteliste",
+      "text": "Anthropic hat seinen KI-Agenten Claude Duet aus der Testphase geholt und in mehr als 150 Ländern freigeschaltet, eine Warteliste gibt es nicht mehr. Duet arbeitet von sich aus: Der Agent beobachtet verbundene Dienste wie E-Mail, Kalender und Chat und beginnt selbstständig mit Aufgaben. Bevor er Nachrichten verschickt, Zahlungen auslöst, Dokumente unterschreibt oder Daten löscht, muss er aber nachfragen. Standardmäßig läuft Duet auf dem Modell Claude Opus 5.5, es gibt Apps für iOS, Android und Mac sowie eine Web-Version, und über 6.000 Anbindungen an andere Programme sind möglich. Enthalten ist der Agent in den Bezahl-Abos Pro, Max, Ultra und Team, laut Berichten ohne Aufpreis. Nicht dabei sind vorerst die EU bzw. der Europäische Wirtschaftsraum, Großbritannien und die Schweiz – Anthropic nennt sie als nächste Regionen, aber ohne Termin. Ende Oktober war Duet nur als Vorschau für US-Kunden gestartet; der Schritt verschärft den Wettbewerb mit ähnlichen Agenten von OpenAI und Google.",
+      "quelle": "The Korea Times",
+      "datum_artikel": "2026-12-11"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "NVIDIA legt verspäteten Quartalsbericht vor – SEC, Justizministerium und Handelsministerium ermitteln",
-      "text": "Nachdem NVIDIA am vergangenen Freitag erstmals seit 2006 die Frist für seinen Quartalsbericht verpasst hatte, hat der Konzern den Bericht (10-Q) am 9. Dezember bei der US-Börsenaufsicht SEC nachgereicht. Neu ist vor allem, was darin steht: Die SEC, das Justizministerium und das Handelsministerium ermitteln gegen NVIDIA – unter anderem zu Verbindungen zu Kunden, zur Einhaltung der Exportregeln und zum Verhalten von Konzernchef Jensen Huang. Ausdrücklich genannt werden Ermittlungen zu 'Angelegenheiten rund um Megaspeed', jenem Cloud-Anbieter aus Singapur, in dessen Umfeld bereits eine Anklage wegen Chip-Schmuggels nach China erhoben wurde. Zudem räumt NVIDIA wesentliche Schwächen in seinen internen Finanzkontrollen ein. Drei frühere Bestätigungen dieser Kontrollen, darunter das Prüfurteil der Wirtschaftsprüfer von PricewaterhouseCoopers, sollen nicht mehr als verlässlich gelten. Die Aktie schloss am Mittwoch zum fünften Mal in Folge im Minus.",
-      "quelle": "CNBC",
+      "titel": "Geld fehlt: Nscale stoppt Bau eines Riesen-Rechenzentrums für Anthropic",
+      "text": "Der britische Rechenzentrums-Betreiber Nscale hat den Bau seines Monarch-Campus in West Virginia vorübergehend gestoppt, wie Bloomberg berichtet. Hauptkunde des Projekts ist Anthropic, das sich verpflichtet hat, über sechs Jahre rund 45 Milliarden Dollar bei Nscale auszugeben. Nscale erklärte, die Finanzierung sei noch nicht vollständig gesichert und dauere wegen der Marktlage länger; weitergebaut werden soll nach Abschluss der Finanzierung, voraussichtlich im ersten Quartal 2027. Berichten zufolge braucht Nscale dafür mindestens rund 30 Milliarden Dollar zusätzlich, eine wichtige Kreditgarantie von NVIDIA verzögert sich, der geplante Börsengang wurde verschoben und die 1,65-Milliarden-Übernahme des Start-ups Anyscale abgesagt. Anthropic kann laut Berichten aus dem Vertrag aussteigen, wenn die Rechenleistung zu spät kommt. Die Nachricht traf am Donnerstag auch Caterpillar: Der Konzern hatte Stromgeneratoren mit zwei Gigawatt Leistung für den Campus in den Büchern, die Aktie verlor laut mehreren Berichten bis zu rund 8 Prozent. Der Fall gilt als Warnsignal, dass die Finanzierung des KI-Ausbaus schwieriger wird.",
+      "quelle": "Bloomberg",
       "datum_artikel": "2026-12-09",
-      "unternehmen": "NVIDIA"
+      "unternehmen": "Anthropic"
     },
     {
-      "titel": "New York Times verklagt Musks KI-Firma wegen Grok auf Milliarden-Schadenersatz",
-      "text": "Die New York Times hat vor einem Bundesgericht in San Francisco Klage gegen SpaceXSI eingereicht – so heißt die frühere KI-Firma xAI, die seit Februar zu Elon Musks SpaceX gehört. Der Vorwurf: Der Chatbot Grok sei ohne Erlaubnis mit Millionen Artikeln der Zeitung trainiert worden. Die Times fordert Schadenersatz in Milliardenhöhe und verlangt außerdem, dass die betroffenen Grok-Modelle vernichtet werden. Nach Angaben von Reuters ist es die erste Klage eines US-Nachrichtenmediums gegen SpaceXSI wegen des Grok-Trainings. Für Musk kommt der Fall zu einem ungünstigen Zeitpunkt: Wenige Tage zuvor hatte bereits der Bundesstaat New Mexico Musk, xAI, X und SpaceX wegen von Grok erzeugter Missbrauchsbilder verklagt. Die Times führt bereits seit 2023 einen ähnlichen Prozess gegen OpenAI und Microsoft.",
-      "quelle": "CNBC",
-      "datum_artikel": "2026-12-08",
-      "unternehmen": "xAI / SpaceX"
-    },
-    {
-      "titel": "EU stellt Cloud-Dienste von Amazon und Microsoft unter strenge Digitalmarkt-Regeln",
-      "text": "Die EU-Kommission hat Amazons Cloud-Sparte AWS und Microsofts Azure als sogenannte Gatekeeper (Torwächter) nach dem Digital Markets Act eingestuft – es sind die ersten Cloud-Dienste mit diesem Status. Begründung: AWS und Azure seien die größten Cloud-Anbieter in der EU und ein wichtiges Tor zwischen Unternehmen und ihren Kunden, auch wenn sie die festen Umsatz- und Nutzerschwellen des Gesetzes nicht erreichen. Beide Konzerne haben nun sechs Monate Zeit, die Auflagen zu erfüllen; bei Verstößen drohen Strafen von bis zu 10 Prozent des weltweiten Jahresumsatzes. Microsoft kritisierte, die EU ignoriere die wachsende Macht von Google Cloud und Gemini und verzerre damit den Wettbewerb. Amazon will laut Berichten gegen die Entscheidung vorgehen. Für Kunden könnte es künftig leichter werden, Anbieter zu wechseln oder Dienste verschiedener Anbieter zu kombinieren.",
-      "quelle": "Computer Weekly",
-      "datum_artikel": "2026-12-08",
-      "unternehmen": "Amazon / Microsoft"
+      "titel": "Broadcom verdoppelt fast den Umsatz – KI-Chip-Geschäft wächst um 245 Prozent",
+      "text": "Der Chipkonzern Broadcom hat am Mittwochabend Zahlen für sein viertes Geschäftsquartal vorgelegt und die Erwartungen übertroffen. Der Umsatz stieg um 97 Prozent auf 35,4 Milliarden Dollar (erwartet: 34,9 Milliarden), der bereinigte Gewinn je Aktie lag bei 3,91 Dollar statt der erwarteten 3,75 Dollar. Treiber ist das Geschäft mit KI-Chips, die Broadcom unter anderem für Google und andere Cloud-Konzerne maßschneidert: Es erreichte 22,3 Milliarden Dollar, ein Plus von 245 Prozent zum Vorjahr. Für das laufende Quartal peilt Broadcom rund 38,7 Milliarden Dollar Umsatz an, mehr als Analysten erwartet hatten. Zudem erhöht der Konzern die Quartalsdividende um 11 Prozent auf 0,72 Dollar und darf bis Ende 2027 eigene Aktien für bis zu 20 Milliarden Dollar zurückkaufen. Die Aktie legte nachbörslich zu – die Zahlen stehen im Kontrast zu den wachsenden Sorgen um die Finanzierung des KI-Booms.",
+      "quelle": "Benzinga",
+      "datum_artikel": "2026-12-09",
+      "unternehmen": "Broadcom"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Fed erhöht Leitzins auf 4,00 bis 4,25 Prozent – und kündigt zwei weitere Erhöhungen für 2027 an",
-      "text": "Die US-Notenbank Fed hat am 9. Dezember ihren Leitzins um 0,25 Prozentpunkte auf eine Spanne von 4,00 bis 4,25 Prozent angehoben – einstimmig mit 12 zu 0 Stimmen und das höchste Niveau seit September 2025. Es ist die zweite Erhöhung unter Fed-Chef Kevin Warsh. Die Erhöhung selbst war erwartet worden, überraschend waren die Prognosen: Die Notenbanker rechnen im Mittel mit zwei weiteren Erhöhungen 2027 und einem Leitzins von rund 4,6 Prozent Ende 2027; im September war für 2027 noch keine Erhöhung vorgesehen. Präsident Trump hatte die Fed noch vor der Sitzung öffentlich zu einer kräftigen Senkung gedrängt. S&P 500 und Nasdaq fielen nach der Entscheidung zeitweise um 0,5 bis knapp 1 Prozent, machten die Verluste bis Handelsschluss aber weitgehend wieder wett. Die Rendite zweijähriger US-Staatsanleihen sprang zunächst auf etwa 4,86 Prozent und lag zum Schluss bei rund 4,80 Prozent. Für Sparer bedeutet das höhere Zinsen, für Kreditnehmer und Immobilienkäufer in den USA teurere Finanzierung.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-09"
-    },
-    {
-      "titel": "Adobe übertrifft Erwartungen, doch schwacher Ausblick drückt Aktie nachbörslich um rund 6 Prozent",
-      "text": "Der Software-Konzern Adobe hat am 9. Dezember Zahlen für sein viertes Geschäftsquartal vorgelegt, die besser als erwartet ausfielen: Der Umsatz stieg um 11 Prozent auf 6,87 Milliarden Dollar, der bereinigte Gewinn je Aktie lag bei 6,38 Dollar. Enttäuschend war aber der Ausblick: Für das Geschäftsjahr 2027 rechnet Adobe mit 27,9 bis 28,1 Milliarden Dollar Umsatz, Analysten hatten mit rund 29,05 Milliarden gerechnet. Besonders schwach ist die Prognose für die wiederkehrenden Abo-Umsätze, die nur noch um etwa 3 Prozent wachsen sollen. Die Aktie fiel nachbörslich um etwa 5 bis 7 Prozent auf rund 195 Dollar, nach einem Schlusskurs von etwa 208 Dollar. Adobe hat in diesem Jahr bereits rund 40 Prozent an Wert verloren, weil Anleger fürchten, dass KI-Bildwerkzeuge – zuletzt etwa Googles Nano Banana 3 – das Kerngeschäft angreifen. Seit 1. Dezember führt Anil Chakravarthy den Konzern als Chef, Shantanu Narayen ist in den Verwaltungsrat gewechselt.",
-      "quelle": "Investing.com",
-      "datum_artikel": "2026-12-09"
-    },
-    {
-      "titel": "Micron springt um 11 Prozent – Sperre für milliardenschwere Aktienrückkäufe ist ausgelaufen",
-      "text": "Die Aktie des Speicherchip-Herstellers Micron ist am 9. Dezember um 11,1 Prozent auf 739,08 Dollar gestiegen. Auslöser: An diesem Tag ist eine zweijährige Sperre für Aktienrückkäufe ausgelaufen, die an Microns Fördergelder aus dem US-Chipgesetz (CHIPS Act) geknüpft war. Der Vorstand hatte bereits im Oktober ein Rückkaufprogramm über bis zu 35,16 Milliarden Dollar genehmigt, das laut Geschäftsbericht ab dem 9. Dezember starten darf. Zum Vergleich: Im gesamten Geschäftsjahr 2026 hatte Micron nur für rund 650 Millionen Dollar eigene Aktien zurückgekauft. Offen ist, wie viel des Rahmens das Unternehmen tatsächlich nutzt. Nächster wichtiger Termin für Anleger sind die Quartalszahlen am 17. Dezember.",
-      "quelle": "Motley Fool",
-      "datum_artikel": "2026-12-09"
+      "titel": "Dow Jones stürzt um fast 1.600 Punkte – Tag nach der Fed-Zinserhöhung",
+      "text": "Einen Tag nach der Zinserhöhung der US-Notenbank Fed (Thema im gestrigen Newsletter) sind die US-Börsen am Donnerstag massiv eingebrochen. Der Dow Jones verlor 1.586,58 Punkte oder 3,13 Prozent auf 49.148,59 Punkte – laut Motley Fool der zweitgrößte Punkteverlust des Jahres nach dem 5. November. Der S&P 500 fiel um 2,91 Prozent auf 7.046,57 Punkte, die Nasdaq um 3,03 Prozent, alle elf Branchen im S&P 500 lagen im Minus. Der Angstindex VIX stieg auf über 26. Auslöser war eine Mischung aus Zinssorgen und Inflation: Die Fed hatte am Mittwoch nicht nur erhöht, sondern zwei weitere Schritte für 2027 signalisiert, und neue Daten zeigten, dass die Inflation trotz eines leichten Rückgangs der Preise im November bei 3,7 Prozent im Jahresvergleich liegt. Dazu kamen neue Zweifel an der Finanzierung von KI-Rechenzentren, die besonders Tech- und Industriewerte belasteten. Für Anleger heißt das: Höhere Zinsen treffen jetzt gleichzeitig die teuer bewerteten KI-Aktien.",
+      "quelle": "Fox Business",
+      "datum_artikel": "2026-12-10"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Bundestag beschließt Widerspruchslösung: Organspender ist künftig, wer nicht widerspricht",
-      "text": "Der Bundestag hat am 9. Dezember die Widerspruchslösung bei der Organspende beschlossen. In einer namentlichen Abstimmung ohne Fraktionszwang stimmten nach Angaben des Bundestags 354 Abgeordnete dafür, 212 dagegen, 14 enthielten sich; andere Berichte nennen leicht abweichende Zahlen. Bisher durften Organe nur entnommen werden, wenn jemand ausdrücklich zugestimmt hatte. Künftig kommt jeder Erwachsene als Spender infrage, der zu Lebzeiten nicht widersprochen hat; Minderjährige ohne eigene Erklärung sind ausgenommen. Ein Widerspruch soll über das Organspende-Register, den Organspendeausweis oder eine andere schriftliche Erklärung jederzeit möglich und auffindbar sein. Angehörige werden weiter gefragt, ob der Verstorbene eine Erklärung hinterlassen hat, haben aber bei Erwachsenen kein eigenes Entscheidungsrecht mehr. Laut Handelsblatt soll die Regel ab 2030 gelten, vorher ist eine Aufklärungskampagne geplant. Der Gesetzentwurf war von 254 Abgeordneten aus CDU/CSU, SPD, Grünen und Linken eingebracht worden; ein erster Anlauf war 2020 gescheitert.",
-      "quelle": "Handelsblatt",
-      "datum_artikel": "2026-12-09",
-      "land": "Deutschland"
+      "titel": "Shutdown fast abgewendet: Senat stimmt über Übergangshaushalt des Repräsentantenhauses ab",
+      "text": "Kurz vor Ablauf der Haushaltsfrist um Mitternacht am Freitag (US-Ostküstenzeit) zeichnet sich in Washington eine Einigung ab. Nachdem das Repräsentantenhaus am Mittwoch einen Übergangshaushalt bis 19. März beschlossen hatte, scheiterte im Senat zunächst das größere Paket von Mehrheitsführer John Thune mit 45 zu 50 Stimmen – nötig wären 60 gewesen. Daraufhin gab Thune sein Paket auf und setzte für Freitag eine Abstimmung über die schlankere Fassung des Repräsentantenhauses an. Der Demokraten-Chef im Senat, Chuck Schumer, unterstützt diesen Entwurf, damit gilt ein Shutdown als weitgehend abgewendet. Das Gesetz hält die meisten Behördenbudgets auf dem bisherigen Stand und finanziert Militärbauten, Veteranenprogramme und den Kongress für das ganze Jahr; die vom Weißen Haus geforderten Zusatzmittel für Verteidigung fehlen. Wird der Senat nicht rechtzeitig fertig, könnte es Berichten zufolge einen sehr kurzen Shutdown geben. Danach muss Präsident Trump das Gesetz noch unterschreiben.",
+      "quelle": "CBS News",
+      "datum_artikel": "2026-12-10",
+      "land": "USA"
     },
     {
-      "titel": "Shutdown-Gefahr: Repräsentantenhaus beschließt Übergangshaushalt bis 19. März",
-      "text": "Das US-Repräsentantenhaus hat am 9. Dezember mit 344 zu 74 Stimmen einen Übergangshaushalt beschlossen, der die Bundesbehörden bis zum 19. März 2027 auf dem bisherigen Ausgabenniveau weiter finanziert. Nötig war eine Zweidrittelmehrheit, weil der Entwurf im Schnellverfahren behandelt wurde. Damit hat die Kammer den Plan umgesetzt, den die Republikaner Anfang der Woche vorgelegt hatten. Sprecher Mike Johnson sagte, er unterstütze zwar die Verhandlungen im Senat, wolle aber eine fertige Lösung bereithalten, falls diese scheitern. Der Senat hat noch nicht abgestimmt und seine eigene Abstimmung verschoben, weil er an einem anderen Paket arbeitet. Die bisherige Finanzierung läuft am Freitag um Mitternacht (Ortszeit Washington) aus. Stimmt der Senat bis dahin nicht zu, droht ab Samstag ein teilweiser Stillstand der Regierung mit unbezahlten Bundesbediensteten und geschlossenen Behörden.",
+      "titel": "Repräsentantenhaus stimmt zum vierten Mal für Ende des Iran-Kriegs ohne Kongress-Zustimmung",
+      "text": "Das US-Repräsentantenhaus hat am Donnerstag mit 213 zu 208 Stimmen eine Resolution beschlossen, die Präsident Trump verpflichten soll, US-Truppen aus den Kampfhandlungen gegen den Iran abzuziehen, solange der Kongress den Einsatz nicht ausdrücklich genehmigt. Eingebracht hatte sie der Republikaner Thomas Massie; neben allen Demokraten stimmten vier Republikaner dafür. Es ist die vierte solche Resolution im Repräsentantenhaus seit Kriegsbeginn im Februar, im September waren es noch sieben Republikaner gewesen. Das Weiße Haus erklärt, die Resolution beschneide die verfassungsmäßigen Befugnisse des Präsidenten, und hält das Kriegsvollmachten-Gesetz von 1973 für verfassungswidrig. Die Abstimmung beendet die Militäreinsätze nicht sofort: Als Nächstes muss der Senat zustimmen, der ähnliche Vorstöße zuletzt Mitte November mit 48 zu 51 Stimmen abgelehnt hatte. Selbst bei einer Mehrheit bräuchte die Resolution noch Trumps Unterschrift.",
       "quelle": "The Hill",
-      "datum_artikel": "2026-12-09",
+      "datum_artikel": "2026-12-10",
       "land": "USA"
     },
     {
-      "titel": "Supreme Court verhandelt über Abschiebungen in Drittländer",
-      "text": "Der Oberste Gerichtshof der USA hat am 9. Dezember erstmals mündlich über die Praxis der Trump-Regierung verhandelt, Migranten in Länder abzuschieben, die nicht ihre Heimatländer sind und nicht in ihren Abschiebebescheiden stehen. Der Fall heißt Department of Homeland Security gegen D.V.D. Im Kern geht es darum, ob Betroffene sich gegen eine solche Abschiebung wehren können, wenn ihnen im Zielland Folter oder Verfolgung drohen, und ob Bundesrichter solche Abschiebungen generell stoppen dürfen. Laut Washington Post fragten die Richter die Vertreter der Regierung kritisch aus. Das Gericht hatte die Abschiebungen im September vorläufig wieder erlaubt und den Fall zur Verhandlung angenommen. Ein Urteil wird bis Ende Juni 2027 erwartet; bis dahin können die Abschiebungen in Drittländer weiterlaufen.",
-      "quelle": "Washington Post",
-      "datum_artikel": "2026-12-09",
-      "land": "USA"
-    },
-    {
-      "titel": "Kongress streicht Umbenennung des Pentagons in Kriegsministerium aus Verteidigungsgesetz",
-      "text": "Der US-Kongress hat die von der Regierung gewünschte Umbenennung des Verteidigungsministeriums in 'Department of War' (Kriegsministerium) aus dem jährlichen Verteidigungsgesetz NDAA gestrichen. Die zwischen Repräsentantenhaus und Senat ausgehandelte, nahezu endgültige Fassung des rund 1,15 Billionen Dollar schweren Gesetzes wurde am 8. Dezember veröffentlicht und enthält die Namensänderung nicht. Damit bleibt der gesetzliche Name Department of Defense; das Pentagon darf sich aber weiter inoffiziell Kriegsministerium nennen. Für eine echte Umbenennung wäre ein eigenes Gesetz nötig. Ebenfalls nicht im Text sind Beschränkungen für den Iran-Krieg, die Demokraten gefordert hatten; der führende Demokrat im Streitkräfteausschuss, Adam Smith, kündigte an, das Gesetz ohne solche Regeln nicht zu unterstützen. Die Schlussabstimmungen werden bis Ende Dezember erwartet, danach muss Präsident Trump unterschreiben.",
-      "quelle": "Military Times",
-      "datum_artikel": "2026-12-09",
-      "land": "USA"
+      "titel": "Bundestag beschließt Ökostrom-Reform EEG 2027 und Netzpaket",
+      "text": "Der Bundestag hat am Donnerstag nach monatelangem Koalitionsstreit die Reform der Ökostrom-Förderung (EEG 2027), das sogenannte Netzanschlusspaket und eine Änderung des Bundesbedarfsplangesetzes für den Netzausbau beschlossen. Für die EEG-Novelle stimmten in namentlicher Abstimmung 308 Abgeordnete, 194 dagegen, 78 enthielten sich; Union und SPD stimmten dafür, AfD und Linke dagegen, die Grünen enthielten sich laut Fachpresse. Die Koalition hatte die ursprünglichen Pläne von Wirtschaftsministerin Katherina Reiche (CDU) deutlich abgeschwächt: Der geplante Wegfall von Entschädigungen bei Netzengpässen ist gestrichen. Stattdessen wird in stark ausgelasteten Netzgebieten begrenzt, wie viel Strom neue Wind- und Solaranlagen gleichzeitig einspeisen dürfen – teils auf rund die Hälfte ihrer Leistung. Die feste Aufteilung neuer Solarleistung je zur Hälfte auf Dächer und Freiflächen entfällt. Die Gesetze sollen ab 1. Januar 2027 gelten, vorher muss aber am 18. Dezember noch der Bundesrat zustimmen, und die EU-Kommission muss die Förderregeln beihilferechtlich genehmigen.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-10",
+      "land": "Deutschland"
     }
   ]
 }
