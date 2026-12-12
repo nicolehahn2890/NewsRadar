@@ -1,59 +1,91 @@
 {
-  "datum": "Freitag, 11. Dezember 2026",
-  "generiert": "2026-12-11",
+  "datum": "Samstag, 12. Dezember 2026",
+  "generiert": "2026-12-12",
   "ki_stories": [
     {
-      "titel": "Anthropic startet KI-Agent Claude Duet in über 150 Ländern – ohne Warteliste",
-      "text": "Anthropic hat seinen KI-Agenten Claude Duet aus der Testphase geholt und in mehr als 150 Ländern freigeschaltet, eine Warteliste gibt es nicht mehr. Duet arbeitet von sich aus: Der Agent beobachtet verbundene Dienste wie E-Mail, Kalender und Chat und beginnt selbstständig mit Aufgaben. Bevor er Nachrichten verschickt, Zahlungen auslöst, Dokumente unterschreibt oder Daten löscht, muss er aber nachfragen. Standardmäßig läuft Duet auf dem Modell Claude Opus 5.5, es gibt Apps für iOS, Android und Mac sowie eine Web-Version, und über 6.000 Anbindungen an andere Programme sind möglich. Enthalten ist der Agent in den Bezahl-Abos Pro, Max, Ultra und Team, laut Berichten ohne Aufpreis. Nicht dabei sind vorerst die EU bzw. der Europäische Wirtschaftsraum, Großbritannien und die Schweiz – Anthropic nennt sie als nächste Regionen, aber ohne Termin. Ende Oktober war Duet nur als Vorschau für US-Kunden gestartet; der Schritt verschärft den Wettbewerb mit ähnlichen Agenten von OpenAI und Google.",
-      "quelle": "The Korea Times",
+      "titel": "Trump ordnet an: Bundesbehörden sollen sich mit KI gegen KI-Hackerangriffe wappnen",
+      "text": "Präsident Donald Trump hat am Freitag ein nationales Sicherheitsmemorandum unterzeichnet, das zivile US-Bundesbehörden verpflichtet, KI-Werkzeuge einzusetzen, um Sicherheitslücken in ihren Systemen schneller zu finden und zu schließen. Hintergrund ist die Sorge, dass Angreifer mit Hilfe fortgeschrittener KI Schwachstellen schneller ausnutzen könnten, als der Staat sie beheben kann; die Cybersicherheitsbehörde CISA hatte zuletzt zahlreiche Vorfälle mit KI-Hackerwerkzeugen bei Behörden, Bundesstaaten und kritischer Infrastruktur registriert. Die Behörden müssen Risikobewertungen durchführen, Lücken schließen und innerhalb eines Jahres veraltete Technik ersetzen, soweit Geld dafür da ist. Binnen 30 Tagen soll zudem überprüft werden, wie Behörden auf Vorfälle reagieren und Informationen austauschen. Bundesstaaten, die bestimmte Bundeszuschüsse erhalten, sollen grundlegende Sicherheitsregeln einhalten. Der nationale Cyber-Direktor und der wissenschaftliche Berater des Weißen Hauses haben 60 Tage Zeit, Vorschläge für eine Zusammenarbeit von KI-Entwicklern und Sicherheitsfirmen beim Schutz kritischer Infrastruktur vorzulegen.",
+      "quelle": "Washington Post",
       "datum_artikel": "2026-12-11"
+    },
+    {
+      "titel": "Kalifornien bereitet Notabschaltung für gefährliche KI-Modelle vor",
+      "text": "Kaliforniens Gouverneur Gavin Newsom hat am 11. Dezember eine Verordnung (Executive Order) unterzeichnet, die die Landesbehörden anweist, Regeln für eine Notabschaltung gefährlicher KI-Modelle vorzubereiten. Außerdem geht es um unabhängige Aufsicht über besonders leistungsfähige Modelle, Grenzen für sich selbst verbessernde KI, die ohne menschliches Zutun ihren eigenen Nachfolger entwickelt, sowie um stärkere Verschlüsselung für staatliche Systeme. Die Verordnung gibt dem Staat selbst noch keine neue Befugnis, KI-Firmen zur Abschaltung zu zwingen: Sie richtet sich an Behörden, nicht an private Labore. Diese Macht soll erst durch anstehende Gesetze kommen, etwa den Entwurf AB 1, nach dem das kalifornische Katastrophenschutzamt einem Entwickler die Arbeit an einem Modell oder dessen Veröffentlichung untersagen könnte. Newsom steht kurz vor dem Ende seiner Amtszeit; rechtlich unklar bleibt, wie sich der Schritt mit Trumps Verordnung vom Dezember 2025 verträgt, die eigene KI-Regeln der Bundesstaaten ausbremsen soll.",
+      "quelle": "Washington Examiner",
+      "datum_artikel": "2026-12-11"
+    },
+    {
+      "titel": "Google-Ingenieur kündigt nach 14 Jahren: Konzern habe Versprechen zu KI-Waffen gebrochen",
+      "text": "Der langjährige Google-Ingenieur Jeff Klingner hat öffentlich gekündigt und wirft dem Konzern vor, sein Versprechen von 2018 gebrochen zu haben, keine KI für autonome Waffen zu entwickeln. Er verweist darauf, dass Google 2025 das Waffenverbot aus seinen KI-Grundsätzen gestrichen und in diesem Jahr einen Vertrag mit dem Pentagon geschlossen habe, der den Einsatz in tödlichen autonomen Waffen nicht ausschließe. Zudem warnt er vor einem 'verrückten Wettrennen' um sich selbst verbessernde KI: Wenn KI genutzt werde, um KI zu verbessern, gehe alles schneller, als man es beherrschen könne. Google widerspricht und erklärt, man halte daran fest, dass KI nicht ohne angemessene menschliche Kontrolle für autonome Waffen genutzt werden dürfe. Laut Berichten hatten zuvor schon über 600 Beschäftigte in einer Petition an Konzernchef Sundar Pichai gegen militärische KI-Nutzung protestiert; die Alphabet-Aktie gab am Freitag rund 2,8 Prozent nach.",
+      "quelle": "TechCrunch",
+      "datum_artikel": "2026-12-10"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Geld fehlt: Nscale stoppt Bau eines Riesen-Rechenzentrums für Anthropic",
-      "text": "Der britische Rechenzentrums-Betreiber Nscale hat den Bau seines Monarch-Campus in West Virginia vorübergehend gestoppt, wie Bloomberg berichtet. Hauptkunde des Projekts ist Anthropic, das sich verpflichtet hat, über sechs Jahre rund 45 Milliarden Dollar bei Nscale auszugeben. Nscale erklärte, die Finanzierung sei noch nicht vollständig gesichert und dauere wegen der Marktlage länger; weitergebaut werden soll nach Abschluss der Finanzierung, voraussichtlich im ersten Quartal 2027. Berichten zufolge braucht Nscale dafür mindestens rund 30 Milliarden Dollar zusätzlich, eine wichtige Kreditgarantie von NVIDIA verzögert sich, der geplante Börsengang wurde verschoben und die 1,65-Milliarden-Übernahme des Start-ups Anyscale abgesagt. Anthropic kann laut Berichten aus dem Vertrag aussteigen, wenn die Rechenleistung zu spät kommt. Die Nachricht traf am Donnerstag auch Caterpillar: Der Konzern hatte Stromgeneratoren mit zwei Gigawatt Leistung für den Campus in den Büchern, die Aktie verlor laut mehreren Berichten bis zu rund 8 Prozent. Der Fall gilt als Warnsignal, dass die Finanzierung des KI-Ausbaus schwieriger wird.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-09",
-      "unternehmen": "Anthropic"
+      "titel": "OpenAI verfehlt Umsatzziel für Firmenkunden um 42 Prozent",
+      "text": "Neue Details zur Umsatzschwäche bei OpenAI: Nachdem Anfang Dezember bekannt geworden war, dass der ChatGPT-Hersteller sein internes Gesamtziel um rund 20 Prozent verfehlt, berichtet das Wall Street Journal nun, dass das Geschäft mit Unternehmenskunden im November sogar 42 Prozent hinter dem Quartalsziel lag. Der hochgerechnete Jahresumsatz lag Ende November bei etwa 50 Milliarden Dollar und damit kaum höher als zwei Monate zuvor; intern angepeilt waren 62,5 Milliarden. Von Oktober auf November stieg der Umsatz insgesamt nur um 3 Prozent, bei Firmenkunden um 1 Prozent und bei Privatnutzern um 6 Prozent. Als ein Grund gilt das schwach aufgenommene neue Modell GPT-6.2 Astra; zudem haben einige Großkunden ihre Ausgaben deutlich gebremst. Die Zahlen stammen aus internen Unterlagen und wurden von OpenAI nicht bestätigt; sie verstärken die Sorge der Anleger, ob sich die riesigen KI-Investitionen auszahlen.",
+      "quelle": "Wall Street Journal",
+      "datum_artikel": "2026-12-11",
+      "unternehmen": "OpenAI"
     },
     {
-      "titel": "Broadcom verdoppelt fast den Umsatz – KI-Chip-Geschäft wächst um 245 Prozent",
-      "text": "Der Chipkonzern Broadcom hat am Mittwochabend Zahlen für sein viertes Geschäftsquartal vorgelegt und die Erwartungen übertroffen. Der Umsatz stieg um 97 Prozent auf 35,4 Milliarden Dollar (erwartet: 34,9 Milliarden), der bereinigte Gewinn je Aktie lag bei 3,91 Dollar statt der erwarteten 3,75 Dollar. Treiber ist das Geschäft mit KI-Chips, die Broadcom unter anderem für Google und andere Cloud-Konzerne maßschneidert: Es erreichte 22,3 Milliarden Dollar, ein Plus von 245 Prozent zum Vorjahr. Für das laufende Quartal peilt Broadcom rund 38,7 Milliarden Dollar Umsatz an, mehr als Analysten erwartet hatten. Zudem erhöht der Konzern die Quartalsdividende um 11 Prozent auf 0,72 Dollar und darf bis Ende 2027 eigene Aktien für bis zu 20 Milliarden Dollar zurückkaufen. Die Aktie legte nachbörslich zu – die Zahlen stehen im Kontrast zu den wachsenden Sorgen um die Finanzierung des KI-Booms.",
-      "quelle": "Benzinga",
-      "datum_artikel": "2026-12-09",
-      "unternehmen": "Broadcom"
+      "titel": "NVIDIA will KI-Systeme an regionale Clouds nur noch vermieten – Dell-Aktie fällt um 8 Prozent",
+      "text": "NVIDIA-Chef Jensen Huang hat vor dem Geheimdienstausschuss des US-Repräsentantenhauses ein neues Geschäftsmodell vorgestellt: Komplette KI-Rechnersysteme, beginnend mit der Generation Vera Rubin, sollen an regionale Cloud-Anbieter nicht mehr verkauft, sondern faktisch vermietet werden – NVIDIA bleibt über die gesamte Nutzungsdauer Eigentümer. Ziel ist es, den Schmuggel von Hochleistungschips nach China zu stoppen: Ein Anbieter könne keine Systeme weiterverkaufen, die ihm nicht gehören, so Huang. Die Kunden müssen ihre Endnutzer offenlegen, nötige Exportlizenzen besorgen und regelmäßige Kontrollen vor Ort zulassen; die großen US-Cloudkonzerne sind laut Berichten nicht betroffen. An der Börse traf das vor allem Serverhersteller: Die Dell-Aktie fiel am Freitag um gut 8 Prozent auf rund 303 Dollar, weil regionale Anbieter künftig direkt bei NVIDIA statt bei Dell kaufen könnten. Offen sind noch Preise, Vertragsbedingungen und welche Firmen genau als regionale Anbieter gelten.",
+      "quelle": "Wall Street Journal",
+      "datum_artikel": "2026-12-11",
+      "unternehmen": "NVIDIA"
+    },
+    {
+      "titel": "Meta sperrt konkurrierenden KI-Assistenten Instinct aus WhatsApp aus",
+      "text": "Meta schließt den KI-Assistenten Instinct ab dem 14. Dezember in den USA, Indien und mehreren weiteren Ländern von WhatsApp aus. Das hat Instinct-Gründer Noah Shinn mitgeteilt; ein Meta-Sprecher erklärte, allgemeine KI-Assistenten dürften die WhatsApp-Business-Schnittstelle nicht nutzen. Gleichzeitig baut Meta seinen eigenen Assistenten Muse massiv aus: Er ist innerhalb von weniger als einer Woche von 8 auf fast 50 Länder gewachsen. In Europa, Brasilien und der Türkei bleibt Instinct verfügbar, weil die EU-Kommission Meta im Juni angewiesen hatte, Konkurrenten bis zum Abschluss einer Untersuchung kostenlos zuzulassen. Die britische Wettbewerbsbehörde CMA prüft seit dem 9. Dezember, ob Meta seine Marktmacht missbraucht, indem es fremde KI-Agenten blockiert und Muse bevorzugt.",
+      "quelle": "Business Standard",
+      "datum_artikel": "2026-12-11",
+      "unternehmen": "Meta"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Dow Jones stürzt um fast 1.600 Punkte – Tag nach der Fed-Zinserhöhung",
-      "text": "Einen Tag nach der Zinserhöhung der US-Notenbank Fed (Thema im gestrigen Newsletter) sind die US-Börsen am Donnerstag massiv eingebrochen. Der Dow Jones verlor 1.586,58 Punkte oder 3,13 Prozent auf 49.148,59 Punkte – laut Motley Fool der zweitgrößte Punkteverlust des Jahres nach dem 5. November. Der S&P 500 fiel um 2,91 Prozent auf 7.046,57 Punkte, die Nasdaq um 3,03 Prozent, alle elf Branchen im S&P 500 lagen im Minus. Der Angstindex VIX stieg auf über 26. Auslöser war eine Mischung aus Zinssorgen und Inflation: Die Fed hatte am Mittwoch nicht nur erhöht, sondern zwei weitere Schritte für 2027 signalisiert, und neue Daten zeigten, dass die Inflation trotz eines leichten Rückgangs der Preise im November bei 3,7 Prozent im Jahresvergleich liegt. Dazu kamen neue Zweifel an der Finanzierung von KI-Rechenzentren, die besonders Tech- und Industriewerte belasteten. Für Anleger heißt das: Höhere Zinsen treffen jetzt gleichzeitig die teuer bewerteten KI-Aktien.",
-      "quelle": "Fox Business",
-      "datum_artikel": "2026-12-10"
+      "titel": "Ölpreis bricht um 6 Prozent ein – Energieaktien fallen, Airlines heben ab",
+      "text": "Der Ölpreis ist am Freitag auf den tiefsten Stand seit August gefallen: Die Nordseesorte Brent schloss bei 84,77 Dollar je Barrel, 6 Prozent unter dem Vortag; die US-Sorte WTI sank auf rund 77 Dollar. Anleger setzen auf eine Entspannung im Iran-Krieg, nachdem das US-Repräsentantenhaus am Donnerstag erneut für ein Ende der Militäreinsätze ohne Zustimmung des Kongresses gestimmt hatte. Die Internationale Energieagentur IEA senkte zwar gleichzeitig ihre Prognose für das Ölüberangebot im nächsten Jahr, das bremste den Rückgang aber kaum. An der Börse fielen Chevron und ExxonMobil jeweils um etwa 5 Prozent und drückten den Dow Jones ins Minus, während Fluggesellschaften wegen sinkender Treibstoffkosten kräftig zulegten – United Airlines laut Marktberichten um rund 11 Prozent. Für Verbraucher in den USA ist der Effekt schon spürbar: Benzin kostet im Schnitt 3,45 Dollar je Gallone, etwa 49 Cent weniger als vor einem Monat.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-12-11"
+    },
+    {
+      "titel": "GameStop-Aktie stürzt ab: bis zu 600 Millionen neue Aktien für eBay-Übernahme",
+      "text": "Der Videospielhändler GameStop hat bei der US-Börsenaufsicht SEC angemeldet, bis zu 600 Millionen neue Aktien schrittweise über die Börse zu verkaufen, abgewickelt über die Bank Jefferies. Zum Kurs vom 9. Dezember (25,33 Dollar) würde das rund 15 Milliarden Dollar einbringen – und die bisherigen Aktionäre stark verwässern. Das Geld kann unter anderem in das Übernahmeangebot für eBay fließen: GameStop bietet seit Mai 125 Dollar je eBay-Aktie, was den Online-Marktplatz mit insgesamt gut 53 Milliarden Dollar bewerten würde, und hält bereits rund 43 Millionen eBay-Aktien. Die GameStop-Aktie brach schon nachbörslich am Donnerstag um fast 15 Prozent ein und stand auch am Freitag unter starkem Druck. Ob eBay dem nicht bindenden Angebot zustimmt, ist weiter offen.",
+      "quelle": "Motley Fool",
+      "datum_artikel": "2026-12-11"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Shutdown fast abgewendet: Senat stimmt über Übergangshaushalt des Repräsentantenhauses ab",
-      "text": "Kurz vor Ablauf der Haushaltsfrist um Mitternacht am Freitag (US-Ostküstenzeit) zeichnet sich in Washington eine Einigung ab. Nachdem das Repräsentantenhaus am Mittwoch einen Übergangshaushalt bis 19. März beschlossen hatte, scheiterte im Senat zunächst das größere Paket von Mehrheitsführer John Thune mit 45 zu 50 Stimmen – nötig wären 60 gewesen. Daraufhin gab Thune sein Paket auf und setzte für Freitag eine Abstimmung über die schlankere Fassung des Repräsentantenhauses an. Der Demokraten-Chef im Senat, Chuck Schumer, unterstützt diesen Entwurf, damit gilt ein Shutdown als weitgehend abgewendet. Das Gesetz hält die meisten Behördenbudgets auf dem bisherigen Stand und finanziert Militärbauten, Veteranenprogramme und den Kongress für das ganze Jahr; die vom Weißen Haus geforderten Zusatzmittel für Verteidigung fehlen. Wird der Senat nicht rechtzeitig fertig, könnte es Berichten zufolge einen sehr kurzen Shutdown geben. Danach muss Präsident Trump das Gesetz noch unterschreiben.",
-      "quelle": "CBS News",
-      "datum_artikel": "2026-12-10",
+      "titel": "Shutdown abgewendet: Senat beschließt Übergangshaushalt bis 19. März",
+      "text": "Der US-Senat hat am Freitagabend wenige Stunden vor Ablauf der Frist um Mitternacht einen Übergangshaushalt mit 82 zu 14 Stimmen beschlossen – damit ist ein Stillstand der Bundesverwaltung (Shutdown) vorerst vom Tisch. Das Repräsentantenhaus hatte das Gesetz bereits Anfang der Woche mit 344 zu 74 Stimmen verabschiedet; Präsident Trump hat angekündigt, es zu unterschreiben. Die meisten Behörden sind damit bis zum 19. März 2027 finanziert, das Veteranenministerium, militärische Bauprojekte und das Parlament selbst sogar für das ganze Jahr. Außerdem wird eine neue Regel um zwei Jahre verschoben, nach der die Bundesstaaten einen Teil der Lebensmittelhilfe SNAP selbst bezahlen müssten. Die Abstimmung hatte sich verzögert, weil ein Senator eine Abstimmung über die Sommerzeit verlangte und die Demokraten zuvor ein eigenes Haushaltspaket der Republikaner blockiert hatten. Der nächste Haushaltsstreit steht damit im März an.",
+      "quelle": "NPR",
+      "datum_artikel": "2026-12-11",
       "land": "USA"
     },
     {
-      "titel": "Repräsentantenhaus stimmt zum vierten Mal für Ende des Iran-Kriegs ohne Kongress-Zustimmung",
-      "text": "Das US-Repräsentantenhaus hat am Donnerstag mit 213 zu 208 Stimmen eine Resolution beschlossen, die Präsident Trump verpflichten soll, US-Truppen aus den Kampfhandlungen gegen den Iran abzuziehen, solange der Kongress den Einsatz nicht ausdrücklich genehmigt. Eingebracht hatte sie der Republikaner Thomas Massie; neben allen Demokraten stimmten vier Republikaner dafür. Es ist die vierte solche Resolution im Repräsentantenhaus seit Kriegsbeginn im Februar, im September waren es noch sieben Republikaner gewesen. Das Weiße Haus erklärt, die Resolution beschneide die verfassungsmäßigen Befugnisse des Präsidenten, und hält das Kriegsvollmachten-Gesetz von 1973 für verfassungswidrig. Die Abstimmung beendet die Militäreinsätze nicht sofort: Als Nächstes muss der Senat zustimmen, der ähnliche Vorstöße zuletzt Mitte November mit 48 zu 51 Stimmen abgelehnt hatte. Selbst bei einer Mehrheit bräuchte die Resolution noch Trumps Unterschrift.",
-      "quelle": "The Hill",
-      "datum_artikel": "2026-12-10",
-      "land": "USA"
-    },
-    {
-      "titel": "Bundestag beschließt Ökostrom-Reform EEG 2027 und Netzpaket",
-      "text": "Der Bundestag hat am Donnerstag nach monatelangem Koalitionsstreit die Reform der Ökostrom-Förderung (EEG 2027), das sogenannte Netzanschlusspaket und eine Änderung des Bundesbedarfsplangesetzes für den Netzausbau beschlossen. Für die EEG-Novelle stimmten in namentlicher Abstimmung 308 Abgeordnete, 194 dagegen, 78 enthielten sich; Union und SPD stimmten dafür, AfD und Linke dagegen, die Grünen enthielten sich laut Fachpresse. Die Koalition hatte die ursprünglichen Pläne von Wirtschaftsministerin Katherina Reiche (CDU) deutlich abgeschwächt: Der geplante Wegfall von Entschädigungen bei Netzengpässen ist gestrichen. Stattdessen wird in stark ausgelasteten Netzgebieten begrenzt, wie viel Strom neue Wind- und Solaranlagen gleichzeitig einspeisen dürfen – teils auf rund die Hälfte ihrer Leistung. Die feste Aufteilung neuer Solarleistung je zur Hälfte auf Dächer und Freiflächen entfällt. Die Gesetze sollen ab 1. Januar 2027 gelten, vorher muss aber am 18. Dezember noch der Bundesrat zustimmen, und die EU-Kommission muss die Förderregeln beihilferechtlich genehmigen.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-10",
+      "titel": "Bundestag beschließt Spritpreisdeckel – 12-Uhr-Regel an Tankstellen fällt weg",
+      "text": "Der Bundestag hat am Freitag einen Preisdeckel für Benzin und Diesel beschlossen und zugleich die 12-Uhr-Regel abgeschafft, nach der Tankstellen ihre Preise nur einmal am Tag zur Mittagszeit erhöhen dürfen. Die Regel soll zum 1. Januar 2027 entfallen; der Preisdeckel könnte am 6. Januar erstmals greifen. Wie hoch der zulässige Höchstpreis genau ist und wie er berechnet wird, regelt eine Verordnung, der das Kabinett wegen Änderungen noch einmal zustimmen muss; die Länder sollen abweichende Höchstpreise festlegen können, und die Verordnungen sind auf vier Monate befristet. Das Wirtschaftsforschungsinstitut RWI rechnet bei 800 Litern Jahresverbrauch mit einer Ersparnis von nur 6 bis 8 Euro pro Jahr; der Grünen-Abgeordnete Michael Kellner nannte den Deckel im besten Fall wirkungslos, im schlimmsten Fall schädlich für den Wettbewerb. Das Ende der 12-Uhr-Regel begrüßen laut Berichten der ADAC und Branchenverbände. Als Nächstes muss der Bundesrat am 18. Dezember zustimmen.",
+      "quelle": "dpa-AFX",
+      "datum_artikel": "2026-12-11",
       "land": "Deutschland"
+    },
+    {
+      "titel": "Pflegereform beschlossen: Kinderlose und Gutverdiener zahlen ab Januar mehr",
+      "text": "Nach monatelangem Streit in der Koalition hat der Bundestag am Freitag die erste Stufe der Pflegereform mit 305 zu 269 Stimmen bei einer Enthaltung beschlossen; Anfang Dezember hatten Union und SPD bereits umstrittene Kürzungen zurückgenommen. Ab 1. Januar 2027 steigt der Beitragszuschlag für Kinderlose um 0,3 Punkte auf 0,9 Prozent, und die Beitragsbemessungsgrenze wird um 300 Euro im Monat angehoben, sodass höhere Einkommen stärker herangezogen werden. Ab 2028 sollen Ehepartner ohne eigenes Einkommen einen Zuschlag zahlen und Arbeitgeber Pflegebeiträge für Minijobber entrichten. Wer bereits Pflegegrad 1 hat, behält den Entlastungsbetrag von 131 Euro bis Ende Juni 2028, neue Fälle bekommen ihn ab Januar nicht mehr. Die Regierung rechnet für 2027 mit einer Finanzierungslücke von 7,6 Milliarden Euro, die das Gesetz weitgehend schließen soll; eine größere Reform ist für das nächste Jahr geplant.",
+      "quelle": "t-online",
+      "datum_artikel": "2026-12-11",
+      "land": "Deutschland"
+    },
+    {
+      "titel": "Machtwechsel in Israel: Gadi Eisenkot löst Netanyahu als Regierungschef ab",
+      "text": "Das israelische Parlament (Knesset) hat am 10. Dezember die Minderheitsregierung des früheren Armeechefs Gadi Eisenkot mit 58 zu 50 Stimmen bestätigt – damit endet die Amtszeit von Benjamin Netanyahu, der nun in die Opposition geht. Eisenkot ist der 15. Ministerpräsident Israels; es ist das erste Mal, dass nach einer Wahl eine Minderheitsregierung gebildet wird. Möglich wurde das durch die Unterstützung der arabischen Partei Raam, die nicht in die Regierung eintritt, sie aber duldet. Netanyahu kündigte an, die Koalition schneller zu stürzen, als man denke; Bezalel Smotrich von der Partei Religiöser Zionismus warf Eisenkot vor, sich auf Feinde Israels zu stützen. Der Machtwechsel gilt als wichtiges Signal für den Iran-Krieg, in den Israel gemeinsam mit den USA verwickelt ist.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-12-10",
+      "land": "International"
     }
   ]
 }
