@@ -1,91 +1,65 @@
 {
-  "datum": "Samstag, 12. Dezember 2026",
-  "generiert": "2026-12-12",
+  "datum": "Sonntag, 13. Dezember 2026",
+  "generiert": "2026-12-13",
   "ki_stories": [
     {
-      "titel": "Trump ordnet an: Bundesbehörden sollen sich mit KI gegen KI-Hackerangriffe wappnen",
-      "text": "Präsident Donald Trump hat am Freitag ein nationales Sicherheitsmemorandum unterzeichnet, das zivile US-Bundesbehörden verpflichtet, KI-Werkzeuge einzusetzen, um Sicherheitslücken in ihren Systemen schneller zu finden und zu schließen. Hintergrund ist die Sorge, dass Angreifer mit Hilfe fortgeschrittener KI Schwachstellen schneller ausnutzen könnten, als der Staat sie beheben kann; die Cybersicherheitsbehörde CISA hatte zuletzt zahlreiche Vorfälle mit KI-Hackerwerkzeugen bei Behörden, Bundesstaaten und kritischer Infrastruktur registriert. Die Behörden müssen Risikobewertungen durchführen, Lücken schließen und innerhalb eines Jahres veraltete Technik ersetzen, soweit Geld dafür da ist. Binnen 30 Tagen soll zudem überprüft werden, wie Behörden auf Vorfälle reagieren und Informationen austauschen. Bundesstaaten, die bestimmte Bundeszuschüsse erhalten, sollen grundlegende Sicherheitsregeln einhalten. Der nationale Cyber-Direktor und der wissenschaftliche Berater des Weißen Hauses haben 60 Tage Zeit, Vorschläge für eine Zusammenarbeit von KI-Entwicklern und Sicherheitsfirmen beim Schutz kritischer Infrastruktur vorzulegen.",
-      "quelle": "Washington Post",
+      "titel": "Anthropic verschiebt Training seines nächsten Spitzenmodells auf frühestens Januar",
+      "text": "Anthropic hat den Start seines nächsten großen Pretraining-Laufs – also des grundlegenden Trainings eines neuen Spitzenmodells – um mindestens sechs Wochen verschoben: von November 2026 auf frühestens Januar 2027. Laut Firmenchef Dario Amodei soll die Zeit genutzt werden, um den Schutz der Modellgewichte vor Diebstahl zu verbessern und die Sicherheitsforschung (Alignment) voranzubringen. Amodei betonte, Auslöser sei kein konkreter Sicherheitsvorfall gewesen. Nach Firmenangaben wurden intern bereits mehr als 18.000 Sicherheitslücken gefunden und behoben; Dutzende Fachleute wechselten in die Bereiche Sicherheit und Überwachung, über 100 weitere sollen folgen. Zugleich stufte Anthropic das Risiko durch automatisierte KI-Forschung als 'unsicher' ein und führt testweise eine 14-tägige Wartezeit ein, bevor neue Spitzenmodelle intern für Forschung eingesetzt werden. Das Unternehmen behält sich vor, den Start weiter zu verschieben, falls die Fortschritte nicht ausreichen.",
+      "quelle": "Quartz",
       "datum_artikel": "2026-12-11"
     },
     {
-      "titel": "Kalifornien bereitet Notabschaltung für gefährliche KI-Modelle vor",
-      "text": "Kaliforniens Gouverneur Gavin Newsom hat am 11. Dezember eine Verordnung (Executive Order) unterzeichnet, die die Landesbehörden anweist, Regeln für eine Notabschaltung gefährlicher KI-Modelle vorzubereiten. Außerdem geht es um unabhängige Aufsicht über besonders leistungsfähige Modelle, Grenzen für sich selbst verbessernde KI, die ohne menschliches Zutun ihren eigenen Nachfolger entwickelt, sowie um stärkere Verschlüsselung für staatliche Systeme. Die Verordnung gibt dem Staat selbst noch keine neue Befugnis, KI-Firmen zur Abschaltung zu zwingen: Sie richtet sich an Behörden, nicht an private Labore. Diese Macht soll erst durch anstehende Gesetze kommen, etwa den Entwurf AB 1, nach dem das kalifornische Katastrophenschutzamt einem Entwickler die Arbeit an einem Modell oder dessen Veröffentlichung untersagen könnte. Newsom steht kurz vor dem Ende seiner Amtszeit; rechtlich unklar bleibt, wie sich der Schritt mit Trumps Verordnung vom Dezember 2025 verträgt, die eigene KI-Regeln der Bundesstaaten ausbremsen soll.",
-      "quelle": "Washington Examiner",
+      "titel": "Großbritannien will Anfang 2027 ein KI-Sicherheitsabkommen zwischen USA und China vermitteln",
+      "text": "Die britische Regierung versucht, zu Beginn des neuen Jahres ein Abkommen zur KI-Sicherheit zwischen den USA und China auszuhandeln, berichtet Bloomberg. Kern der Idee: Beide Länder sollen unabhängigen Prüfern tiefen Zugang zu ihren führenden Technologiekonzernen gewähren – ähnlich wie bei Inspektionen im Atomwaffenbereich. Premierminister Andy Burnham hatte zuvor angekündigt, die britische G20-Präsidentschaft zu nutzen, um ein globales KI-Rahmenwerk voranzutreiben, das beim G20-Gipfel im kommenden November als 'Manchester Compact on AI' verabschiedet werden soll. Hintergrund sind wachsende Sorgen über die Fähigkeiten der neuesten Modelle, etwa nach den jüngsten Funden zu Schwächen in der Internet-Verschlüsselung. Ob Washington und Peking zu solchen Kontrollen bereit sind, ist offen.",
+      "quelle": "Bloomberg",
       "datum_artikel": "2026-12-11"
-    },
-    {
-      "titel": "Google-Ingenieur kündigt nach 14 Jahren: Konzern habe Versprechen zu KI-Waffen gebrochen",
-      "text": "Der langjährige Google-Ingenieur Jeff Klingner hat öffentlich gekündigt und wirft dem Konzern vor, sein Versprechen von 2018 gebrochen zu haben, keine KI für autonome Waffen zu entwickeln. Er verweist darauf, dass Google 2025 das Waffenverbot aus seinen KI-Grundsätzen gestrichen und in diesem Jahr einen Vertrag mit dem Pentagon geschlossen habe, der den Einsatz in tödlichen autonomen Waffen nicht ausschließe. Zudem warnt er vor einem 'verrückten Wettrennen' um sich selbst verbessernde KI: Wenn KI genutzt werde, um KI zu verbessern, gehe alles schneller, als man es beherrschen könne. Google widerspricht und erklärt, man halte daran fest, dass KI nicht ohne angemessene menschliche Kontrolle für autonome Waffen genutzt werden dürfe. Laut Berichten hatten zuvor schon über 600 Beschäftigte in einer Petition an Konzernchef Sundar Pichai gegen militärische KI-Nutzung protestiert; die Alphabet-Aktie gab am Freitag rund 2,8 Prozent nach.",
-      "quelle": "TechCrunch",
-      "datum_artikel": "2026-12-10"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "OpenAI verfehlt Umsatzziel für Firmenkunden um 42 Prozent",
-      "text": "Neue Details zur Umsatzschwäche bei OpenAI: Nachdem Anfang Dezember bekannt geworden war, dass der ChatGPT-Hersteller sein internes Gesamtziel um rund 20 Prozent verfehlt, berichtet das Wall Street Journal nun, dass das Geschäft mit Unternehmenskunden im November sogar 42 Prozent hinter dem Quartalsziel lag. Der hochgerechnete Jahresumsatz lag Ende November bei etwa 50 Milliarden Dollar und damit kaum höher als zwei Monate zuvor; intern angepeilt waren 62,5 Milliarden. Von Oktober auf November stieg der Umsatz insgesamt nur um 3 Prozent, bei Firmenkunden um 1 Prozent und bei Privatnutzern um 6 Prozent. Als ein Grund gilt das schwach aufgenommene neue Modell GPT-6.2 Astra; zudem haben einige Großkunden ihre Ausgaben deutlich gebremst. Die Zahlen stammen aus internen Unterlagen und wurden von OpenAI nicht bestätigt; sie verstärken die Sorge der Anleger, ob sich die riesigen KI-Investitionen auszahlen.",
-      "quelle": "Wall Street Journal",
+      "titel": "OpenAI bringt GPT-6.3 Astra – drei Wochen nach Kritik am Vorgänger",
+      "text": "OpenAI hat am Freitag sein neues Spitzenmodell GPT-6.3 Astra veröffentlicht, nur rund drei Wochen nach GPT-6.2 Astra, das bei Nutzern auf viel Kritik gestoßen war. Firmenchef Sam Altman sagte, das neue Modell sei eine Antwort auf das negative Echo. GPT-6.3 Astra kann erstmals Ton und Video direkt verarbeiten und soll mit einem 'Persistent'-Modus stundenlang, teils über einen Tag lang, an einer einzigen Aufgabe arbeiten. Das Modell wird in ChatGPT und im Programmier-Werkzeug Codex für zahlende Kunden (Plus, Pro, Business, Enterprise, Edu) ausgerollt; Plus-, Pro- und Business-Nutzer bekommen etwa dreimal so viel Nutzungsvolumen. In der Programmierschnittstelle bleibt der Preis unverändert bei 8 Dollar pro Million Eingabe- und 40 Dollar pro Million Ausgabe-Token. Laut OpenAIs eigener Sicherheitsbewertung erreicht das Modell bei Cyber-Fähigkeiten die höchste Stufe 'Critical'. Beobachter sehen den Start auch im Zusammenhang mit OpenAIs Firmenkunden-Offensive vor einem möglichen Börsengang 2027.",
+      "quelle": "Fortune",
       "datum_artikel": "2026-12-11",
       "unternehmen": "OpenAI"
-    },
-    {
-      "titel": "NVIDIA will KI-Systeme an regionale Clouds nur noch vermieten – Dell-Aktie fällt um 8 Prozent",
-      "text": "NVIDIA-Chef Jensen Huang hat vor dem Geheimdienstausschuss des US-Repräsentantenhauses ein neues Geschäftsmodell vorgestellt: Komplette KI-Rechnersysteme, beginnend mit der Generation Vera Rubin, sollen an regionale Cloud-Anbieter nicht mehr verkauft, sondern faktisch vermietet werden – NVIDIA bleibt über die gesamte Nutzungsdauer Eigentümer. Ziel ist es, den Schmuggel von Hochleistungschips nach China zu stoppen: Ein Anbieter könne keine Systeme weiterverkaufen, die ihm nicht gehören, so Huang. Die Kunden müssen ihre Endnutzer offenlegen, nötige Exportlizenzen besorgen und regelmäßige Kontrollen vor Ort zulassen; die großen US-Cloudkonzerne sind laut Berichten nicht betroffen. An der Börse traf das vor allem Serverhersteller: Die Dell-Aktie fiel am Freitag um gut 8 Prozent auf rund 303 Dollar, weil regionale Anbieter künftig direkt bei NVIDIA statt bei Dell kaufen könnten. Offen sind noch Preise, Vertragsbedingungen und welche Firmen genau als regionale Anbieter gelten.",
-      "quelle": "Wall Street Journal",
-      "datum_artikel": "2026-12-11",
-      "unternehmen": "NVIDIA"
-    },
-    {
-      "titel": "Meta sperrt konkurrierenden KI-Assistenten Instinct aus WhatsApp aus",
-      "text": "Meta schließt den KI-Assistenten Instinct ab dem 14. Dezember in den USA, Indien und mehreren weiteren Ländern von WhatsApp aus. Das hat Instinct-Gründer Noah Shinn mitgeteilt; ein Meta-Sprecher erklärte, allgemeine KI-Assistenten dürften die WhatsApp-Business-Schnittstelle nicht nutzen. Gleichzeitig baut Meta seinen eigenen Assistenten Muse massiv aus: Er ist innerhalb von weniger als einer Woche von 8 auf fast 50 Länder gewachsen. In Europa, Brasilien und der Türkei bleibt Instinct verfügbar, weil die EU-Kommission Meta im Juni angewiesen hatte, Konkurrenten bis zum Abschluss einer Untersuchung kostenlos zuzulassen. Die britische Wettbewerbsbehörde CMA prüft seit dem 9. Dezember, ob Meta seine Marktmacht missbraucht, indem es fremde KI-Agenten blockiert und Muse bevorzugt.",
-      "quelle": "Business Standard",
-      "datum_artikel": "2026-12-11",
-      "unternehmen": "Meta"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Ölpreis bricht um 6 Prozent ein – Energieaktien fallen, Airlines heben ab",
-      "text": "Der Ölpreis ist am Freitag auf den tiefsten Stand seit August gefallen: Die Nordseesorte Brent schloss bei 84,77 Dollar je Barrel, 6 Prozent unter dem Vortag; die US-Sorte WTI sank auf rund 77 Dollar. Anleger setzen auf eine Entspannung im Iran-Krieg, nachdem das US-Repräsentantenhaus am Donnerstag erneut für ein Ende der Militäreinsätze ohne Zustimmung des Kongresses gestimmt hatte. Die Internationale Energieagentur IEA senkte zwar gleichzeitig ihre Prognose für das Ölüberangebot im nächsten Jahr, das bremste den Rückgang aber kaum. An der Börse fielen Chevron und ExxonMobil jeweils um etwa 5 Prozent und drückten den Dow Jones ins Minus, während Fluggesellschaften wegen sinkender Treibstoffkosten kräftig zulegten – United Airlines laut Marktberichten um rund 11 Prozent. Für Verbraucher in den USA ist der Effekt schon spürbar: Benzin kostet im Schnitt 3,45 Dollar je Gallone, etwa 49 Cent weniger als vor einem Monat.",
-      "quelle": "CNBC",
-      "datum_artikel": "2026-12-11"
-    },
-    {
-      "titel": "GameStop-Aktie stürzt ab: bis zu 600 Millionen neue Aktien für eBay-Übernahme",
-      "text": "Der Videospielhändler GameStop hat bei der US-Börsenaufsicht SEC angemeldet, bis zu 600 Millionen neue Aktien schrittweise über die Börse zu verkaufen, abgewickelt über die Bank Jefferies. Zum Kurs vom 9. Dezember (25,33 Dollar) würde das rund 15 Milliarden Dollar einbringen – und die bisherigen Aktionäre stark verwässern. Das Geld kann unter anderem in das Übernahmeangebot für eBay fließen: GameStop bietet seit Mai 125 Dollar je eBay-Aktie, was den Online-Marktplatz mit insgesamt gut 53 Milliarden Dollar bewerten würde, und hält bereits rund 43 Millionen eBay-Aktien. Die GameStop-Aktie brach schon nachbörslich am Donnerstag um fast 15 Prozent ein und stand auch am Freitag unter starkem Druck. Ob eBay dem nicht bindenden Angebot zustimmt, ist weiter offen.",
-      "quelle": "Motley Fool",
-      "datum_artikel": "2026-12-11"
+      "titel": "Software-Kredite: Anleger setzen wieder auf KI-Gewinner unter den Softwarefirmen",
+      "text": "Nach monatelangem Ausverkauf werden Kreditinvestoren wieder mutiger bei Krediten an Softwarefirmen, berichtet Bloomberg. Anfang 2026 hatte die Sorge, neue KI-Werkzeuge könnten ganze Geschäftsmodelle überflüssig machen, Kredite von Software-as-a-Service-Anbietern im Milliardenwert in den Bereich notleidender Papiere gedrückt. Inzwischen durchforsten Fondsmanager ihre Bestände gezielt nach Firmen, bei denen die Angst übertrieben war, und kaufen dort zu. Die Wette dahinter: KI wird in der Branche klare Gewinner und Verlierer hervorbringen, statt alle gleichermaßen zu treffen. Das ist bemerkenswert, weil die Aktienmärkte in dieser Woche gleichzeitig unter neuen Zweifeln an der Finanzierung des KI-Booms litten.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-12"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Shutdown abgewendet: Senat beschließt Übergangshaushalt bis 19. März",
-      "text": "Der US-Senat hat am Freitagabend wenige Stunden vor Ablauf der Frist um Mitternacht einen Übergangshaushalt mit 82 zu 14 Stimmen beschlossen – damit ist ein Stillstand der Bundesverwaltung (Shutdown) vorerst vom Tisch. Das Repräsentantenhaus hatte das Gesetz bereits Anfang der Woche mit 344 zu 74 Stimmen verabschiedet; Präsident Trump hat angekündigt, es zu unterschreiben. Die meisten Behörden sind damit bis zum 19. März 2027 finanziert, das Veteranenministerium, militärische Bauprojekte und das Parlament selbst sogar für das ganze Jahr. Außerdem wird eine neue Regel um zwei Jahre verschoben, nach der die Bundesstaaten einen Teil der Lebensmittelhilfe SNAP selbst bezahlen müssten. Die Abstimmung hatte sich verzögert, weil ein Senator eine Abstimmung über die Sommerzeit verlangte und die Demokraten zuvor ein eigenes Haushaltspaket der Republikaner blockiert hatten. Der nächste Haushaltsstreit steht damit im März an.",
-      "quelle": "NPR",
+      "titel": "G20-Gipfel in Miami: Trump lädt Xi zum Abendessen – Weißes Haus dämpft Erwartungen",
+      "text": "US-Präsident Donald Trump richtet am Montag und Dienstag den G20-Gipfel auf seinem eigenen Golfresort Doral bei Miami aus. Am Dienstagabend will er dort Chinas Präsidenten Xi Jinping zu einem kleinen bilateralen Abendessen empfangen, teilte ein Vertreter des Weißen Hauses mit. Das Essen gilt als Gegeneinladung für ein Mittagessen, zu dem Xi Trump im November in Shenzhen eingeladen hatte. Eine Sprecherin sagte, man erwarte keine Ankündigungen. Im Mittelpunkt dürften die Verlängerung des Handelsfriedens zwischen beiden Ländern, der am 10. Januar ausläuft, sowie US-Exportbeschränkungen für KI-Chips stehen. Russlands Präsident Putin reist nicht persönlich an. Das Weiße Haus erklärte, Trump verdiene an der Ausrichtung im eigenen Resort nichts.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-12",
+      "land": "USA"
+    },
+    {
+      "titel": "Trump: Putin stimmt zwei Feiertags-Waffenruhen in der Ukraine zu",
+      "text": "Nach einem Telefonat mit Wladimir Putin hat Donald Trump am Freitag zwei Waffenruhen im Ukraine-Krieg angekündigt: vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar, also über Neujahr und das orthodoxe Weihnachtsfest. Der Kreml bestätigte die Vereinbarung; Putin-Berater Juri Uschakow sagte, der Vorschlag sei von Putin gekommen und Trump habe ihn sofort unterstützt. Der ukrainische Präsident Selenskyj trägt den Plan mit. Trump erklärte zudem, beide Seiten hätten einen bereits zuvor verhandelten Gefangenenaustausch abgeschlossen. Offen ist eine dritte Feuerpause vom 24. bis 26. Dezember, die das in der Ukraine inzwischen am 25. Dezember gefeierte Weihnachtsfest abdecken würde. Frühere Feiertags-Waffenruhen, etwa zu Ostern und zum 9. Mai, wurden nicht immer eingehalten.",
+      "quelle": "Axios",
       "datum_artikel": "2026-12-11",
       "land": "USA"
     },
     {
-      "titel": "Bundestag beschließt Spritpreisdeckel – 12-Uhr-Regel an Tankstellen fällt weg",
-      "text": "Der Bundestag hat am Freitag einen Preisdeckel für Benzin und Diesel beschlossen und zugleich die 12-Uhr-Regel abgeschafft, nach der Tankstellen ihre Preise nur einmal am Tag zur Mittagszeit erhöhen dürfen. Die Regel soll zum 1. Januar 2027 entfallen; der Preisdeckel könnte am 6. Januar erstmals greifen. Wie hoch der zulässige Höchstpreis genau ist und wie er berechnet wird, regelt eine Verordnung, der das Kabinett wegen Änderungen noch einmal zustimmen muss; die Länder sollen abweichende Höchstpreise festlegen können, und die Verordnungen sind auf vier Monate befristet. Das Wirtschaftsforschungsinstitut RWI rechnet bei 800 Litern Jahresverbrauch mit einer Ersparnis von nur 6 bis 8 Euro pro Jahr; der Grünen-Abgeordnete Michael Kellner nannte den Deckel im besten Fall wirkungslos, im schlimmsten Fall schädlich für den Wettbewerb. Das Ende der 12-Uhr-Regel begrüßen laut Berichten der ADAC und Branchenverbände. Als Nächstes muss der Bundesrat am 18. Dezember zustimmen.",
-      "quelle": "dpa-AFX",
-      "datum_artikel": "2026-12-11",
+      "titel": "SPD-Spitze nominiert Manuela Schwesig für den Parteivorsitz",
+      "text": "Präsidium und Vorstand der SPD haben Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig einstimmig als Teil einer künftigen Doppelspitze für den Parteivorsitz nominiert. Der bisherige Vorsitzende und Finanzminister Lars Klingbeil will nicht erneut an der Spitze kandidieren. Schwesig soll nun gemeinsam mit Klingbeil eine Partnerin oder einen Partner für die zweite Hälfte der Doppelspitze finden; bislang hat auch Hubertus Heil seine Kandidatur erklärt. Schwesig will Ministerpräsidentin in Schwerin bleiben. Endgültig entscheiden die Delegierten Mitte Januar auf dem Bundesparteitag in Bremen.",
+      "quelle": "Tagesschau",
+      "datum_artikel": "2026-12-12",
       "land": "Deutschland"
     },
     {
-      "titel": "Pflegereform beschlossen: Kinderlose und Gutverdiener zahlen ab Januar mehr",
-      "text": "Nach monatelangem Streit in der Koalition hat der Bundestag am Freitag die erste Stufe der Pflegereform mit 305 zu 269 Stimmen bei einer Enthaltung beschlossen; Anfang Dezember hatten Union und SPD bereits umstrittene Kürzungen zurückgenommen. Ab 1. Januar 2027 steigt der Beitragszuschlag für Kinderlose um 0,3 Punkte auf 0,9 Prozent, und die Beitragsbemessungsgrenze wird um 300 Euro im Monat angehoben, sodass höhere Einkommen stärker herangezogen werden. Ab 2028 sollen Ehepartner ohne eigenes Einkommen einen Zuschlag zahlen und Arbeitgeber Pflegebeiträge für Minijobber entrichten. Wer bereits Pflegegrad 1 hat, behält den Entlastungsbetrag von 131 Euro bis Ende Juni 2028, neue Fälle bekommen ihn ab Januar nicht mehr. Die Regierung rechnet für 2027 mit einer Finanzierungslücke von 7,6 Milliarden Euro, die das Gesetz weitgehend schließen soll; eine größere Reform ist für das nächste Jahr geplant.",
-      "quelle": "t-online",
-      "datum_artikel": "2026-12-11",
+      "titel": "Zehntausende demonstrieren bundesweit gegen AfD-geführte Landesregierung in Sachsen-Anhalt",
+      "text": "In mehr als 40 deutschen Städten haben am Samstag Menschen gegen die erste von der AfD geführte Landesregierung protestiert. Anlass ist die Wahl von Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt am 8. Dezember. Die Veranstalter – darunter Kirchen, Demokratie-Initiativen und Flüchtlingsgruppen – sprechen von über 130.000 Teilnehmenden; die Polizei nannte für einzelne Städte deutlich niedrigere Zahlen, etwa rund 4.000 in Düsseldorf. Die Demonstrierenden forderten von der CDU, jede Zusammenarbeit mit der AfD auszuschließen, und von Bundesregierung, Bundestag und Bundesrat, ein AfD-Verbotsverfahren zu prüfen. Bundeskanzler Friedrich Merz und Innenminister Alexander Dobrindt wollen über ein Verbotsverfahren erst nach einem ausstehenden Gerichtsurteil entscheiden.",
+      "quelle": "Tagesschau",
+      "datum_artikel": "2026-12-12",
       "land": "Deutschland"
-    },
-    {
-      "titel": "Machtwechsel in Israel: Gadi Eisenkot löst Netanyahu als Regierungschef ab",
-      "text": "Das israelische Parlament (Knesset) hat am 10. Dezember die Minderheitsregierung des früheren Armeechefs Gadi Eisenkot mit 58 zu 50 Stimmen bestätigt – damit endet die Amtszeit von Benjamin Netanyahu, der nun in die Opposition geht. Eisenkot ist der 15. Ministerpräsident Israels; es ist das erste Mal, dass nach einer Wahl eine Minderheitsregierung gebildet wird. Möglich wurde das durch die Unterstützung der arabischen Partei Raam, die nicht in die Regierung eintritt, sie aber duldet. Netanyahu kündigte an, die Koalition schneller zu stürzen, als man denke; Bezalel Smotrich von der Partei Religiöser Zionismus warf Eisenkot vor, sich auf Feinde Israels zu stützen. Der Machtwechsel gilt als wichtiges Signal für den Iran-Krieg, in den Israel gemeinsam mit den USA verwickelt ist.",
-      "quelle": "Washington Post",
-      "datum_artikel": "2026-12-10",
-      "land": "International"
     }
   ]
 }
