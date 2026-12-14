@@ -1,64 +1,56 @@
 {
-  "datum": "Sonntag, 13. Dezember 2026",
-  "generiert": "2026-12-13",
+  "datum": "Montag, 14. Dezember 2026",
+  "generiert": "2026-12-14",
   "ki_stories": [
     {
-      "titel": "Anthropic verschiebt Training seines nächsten Spitzenmodells auf frühestens Januar",
-      "text": "Anthropic hat den Start seines nächsten großen Pretraining-Laufs – also des grundlegenden Trainings eines neuen Spitzenmodells – um mindestens sechs Wochen verschoben: von November 2026 auf frühestens Januar 2027. Laut Firmenchef Dario Amodei soll die Zeit genutzt werden, um den Schutz der Modellgewichte vor Diebstahl zu verbessern und die Sicherheitsforschung (Alignment) voranzubringen. Amodei betonte, Auslöser sei kein konkreter Sicherheitsvorfall gewesen. Nach Firmenangaben wurden intern bereits mehr als 18.000 Sicherheitslücken gefunden und behoben; Dutzende Fachleute wechselten in die Bereiche Sicherheit und Überwachung, über 100 weitere sollen folgen. Zugleich stufte Anthropic das Risiko durch automatisierte KI-Forschung als 'unsicher' ein und führt testweise eine 14-tägige Wartezeit ein, bevor neue Spitzenmodelle intern für Forschung eingesetzt werden. Das Unternehmen behält sich vor, den Start weiter zu verschieben, falls die Fortschritte nicht ausreichen.",
-      "quelle": "Quartz",
-      "datum_artikel": "2026-12-11"
+      "titel": "OpenAI veröffentlicht angebliche Beweise für Riemann-Vermutung und abc-Vermutung",
+      "text": "OpenAI hat am 12. Dezember zwölf mathematische Manuskripte in sein öffentliches Mathe-Archiv gestellt, die Beweise für einige der berühmtesten offenen Probleme der Mathematik beanspruchen – darunter die erweiterte Riemann-Vermutung, die abc-Vermutung und die Schanuel-Vermutung. Die Arbeiten stammen laut OpenAI von einem nicht näher benannten internen KI-Modell. Ein Teil der Ergebnisse (laut Berichten rund 42 Prozent der Hauptaussagen) wurde in der Beweis-Software Lean formalisiert, also maschinell überprüfbar gemacht; OpenAI räumt selbst ein, dass nicht formalisierte Teile Fehler enthalten könnten. Der MIT-Mathematiker Andrew Sutherland ließ den Lean-Beweis zur erweiterten Riemann-Vermutung nach Berichten unabhängig prüfen, und er bestand alle Tests. Fachleute mahnen aber zur Vorsicht: Ein bestandener Lean-Check beweist nur, dass die formale Aussage stimmt – nicht automatisch, dass sie exakt der klassischen Vermutung entspricht. Eine Begutachtung durch Fachkollegen (Peer Review) steht noch aus. Wenige Tage zuvor hatte bereits ein Anthropic-Mathematiker Claude-gestützte Ergebnisse zur abc-Vermutung angekündigt.",
+      "quelle": "Implicator.ai",
+      "datum_artikel": "2026-12-12"
     },
     {
-      "titel": "Großbritannien will Anfang 2027 ein KI-Sicherheitsabkommen zwischen USA und China vermitteln",
-      "text": "Die britische Regierung versucht, zu Beginn des neuen Jahres ein Abkommen zur KI-Sicherheit zwischen den USA und China auszuhandeln, berichtet Bloomberg. Kern der Idee: Beide Länder sollen unabhängigen Prüfern tiefen Zugang zu ihren führenden Technologiekonzernen gewähren – ähnlich wie bei Inspektionen im Atomwaffenbereich. Premierminister Andy Burnham hatte zuvor angekündigt, die britische G20-Präsidentschaft zu nutzen, um ein globales KI-Rahmenwerk voranzutreiben, das beim G20-Gipfel im kommenden November als 'Manchester Compact on AI' verabschiedet werden soll. Hintergrund sind wachsende Sorgen über die Fähigkeiten der neuesten Modelle, etwa nach den jüngsten Funden zu Schwächen in der Internet-Verschlüsselung. Ob Washington und Peking zu solchen Kontrollen bereit sind, ist offen.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-11"
+      "titel": "G20-Gipfel in Miami: Großbritanniens Premier Burnham wirbt für weltweite KI-Sicherheitsregeln",
+      "text": "Der britische Premierminister Andy Burnham reist zum G20-Gipfel, der am 14. und 15. Dezember in Trumps Golfresort Doral bei Miami stattfindet, mit dem Ziel, eine internationale Vereinbarung zur Kontrolle fortgeschrittener KI anzustoßen. Er bringt Entwürfe für Sicherheitsstandards für Spitzen-KI-Modelle mit, die das britische AI Security Institute ausgearbeitet hat. Burnham will die Debatte um vier Grundsätze aufbauen: menschliche Kontrolle auf jeder Ebene, Transparenz der Entwickler, unabhängige Überprüfung und Nutzung von KI zum Wohl der Gesellschaft. Ein Abkommen soll im kommenden Jahr stehen – dann übernimmt Großbritannien die G20-Präsidentschaft, der nächste Gipfel ist für Ende November 2027 in Manchester geplant. Laut Reuters muss Burnham vorsichtig agieren, da US-Präsident Trump Regulierung skeptisch sieht; Beobachter erinnern daran, dass G20-Gipfel bei großen politischen Einigungen oft wenig liefern.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-13"
+    },
+    {
+      "titel": "David Sacks wirft Anthropic vor, sich Einfluss in Washington gekauft zu haben",
+      "text": "Der Investor David Sacks, der Präsident Trump in KI-Fragen beraten hat, hat Anthropic im All-In-Podcast scharf angegriffen. Anthropic und das Spender-Netzwerk um die Firma hätten 'Washington gekauft, einschließlich Journalisten', schrieb er anschließend auf X; er spricht von regulatorischer Vereinnahmung (regulatory capture). Als Belege nennt Sacks unter anderem hohe Lobby-Ausgaben, die Einstellung früherer KI-Mitarbeiter der Biden-Regierung sowie Geldflüsse aus dem Umfeld der Stiftung Coefficient Giving (früher Open Philanthropy) an Thinktanks und ein KI-Journalismus-Programm. Sein Kernargument: Strenge Sicherheitsregeln könnten finanzstarke Platzhirsche bevorzugen, die hohe Auflagen leichter stemmen. Anthropic hat solche Vorwürfe in der Vergangenheit zurückgewiesen; Firmenchef Dario Amodei argumentiert, die geplanten Regeln träfen vor allem die großen Spitzenlabore selbst. Es handelt sich um Sacks' Behauptungen, nicht um belegte Tatsachen – sie zeigen aber, wie aufgeheizt der Streit um KI-Regulierung in den USA ist.",
+      "quelle": "Yahoo Finance",
+      "datum_artikel": "2026-12-12"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "OpenAI bringt GPT-6.3 Astra – drei Wochen nach Kritik am Vorgänger",
-      "text": "OpenAI hat am Freitag sein neues Spitzenmodell GPT-6.3 Astra veröffentlicht, nur rund drei Wochen nach GPT-6.2 Astra, das bei Nutzern auf viel Kritik gestoßen war. Firmenchef Sam Altman sagte, das neue Modell sei eine Antwort auf das negative Echo. GPT-6.3 Astra kann erstmals Ton und Video direkt verarbeiten und soll mit einem 'Persistent'-Modus stundenlang, teils über einen Tag lang, an einer einzigen Aufgabe arbeiten. Das Modell wird in ChatGPT und im Programmier-Werkzeug Codex für zahlende Kunden (Plus, Pro, Business, Enterprise, Edu) ausgerollt; Plus-, Pro- und Business-Nutzer bekommen etwa dreimal so viel Nutzungsvolumen. In der Programmierschnittstelle bleibt der Preis unverändert bei 8 Dollar pro Million Eingabe- und 40 Dollar pro Million Ausgabe-Token. Laut OpenAIs eigener Sicherheitsbewertung erreicht das Modell bei Cyber-Fähigkeiten die höchste Stufe 'Critical'. Beobachter sehen den Start auch im Zusammenhang mit OpenAIs Firmenkunden-Offensive vor einem möglichen Börsengang 2027.",
-      "quelle": "Fortune",
-      "datum_artikel": "2026-12-11",
-      "unternehmen": "OpenAI"
+      "titel": "Weltweite Azure-Störung: Microsoft-Cloud fällt stundenlang aus – IndiGo streicht über 250 Flüge",
+      "text": "Eine Störung bei Microsofts Cloud-Speicherdienst Azure Storage hat ab Sonntagabend (13. Dezember, ca. 18:30 Uhr unserer Zeit) in den meisten Regionen weltweit mindestens ein Dutzend Azure-Dienste lahmgelegt, darunter virtuelle Server, Datenbanken wie Azure SQL und Cosmos DB, Backups und Web-Apps. Als wahrscheinliche Ursache nennt Microsoft einen Fehler im sogenannten Host Agent (RDAgent), einer Software, die die Server hinter Azure Storage steuert; vermutet wird ein fehlerhaftes Software- oder Konfigurations-Update. Hinweise auf einen Cyberangriff gibt es laut Microsoft nicht, Kundendaten seien nicht in Gefahr. Bis Montagfrüh waren nach Microsoft-Angaben rund 80 Prozent der betroffenen virtuellen Maschinen wieder in Betrieb, die vollständige Wiederherstellung lief noch. Besonders hart traf es Indiens größte Fluggesellschaft IndiGo, die am Montag mehr als 250 Flüge strich.",
+      "quelle": "Business Standard",
+      "datum_artikel": "2026-12-14",
+      "unternehmen": "Microsoft"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Software-Kredite: Anleger setzen wieder auf KI-Gewinner unter den Softwarefirmen",
-      "text": "Nach monatelangem Ausverkauf werden Kreditinvestoren wieder mutiger bei Krediten an Softwarefirmen, berichtet Bloomberg. Anfang 2026 hatte die Sorge, neue KI-Werkzeuge könnten ganze Geschäftsmodelle überflüssig machen, Kredite von Software-as-a-Service-Anbietern im Milliardenwert in den Bereich notleidender Papiere gedrückt. Inzwischen durchforsten Fondsmanager ihre Bestände gezielt nach Firmen, bei denen die Angst übertrieben war, und kaufen dort zu. Die Wette dahinter: KI wird in der Branche klare Gewinner und Verlierer hervorbringen, statt alle gleichermaßen zu treffen. Das ist bemerkenswert, weil die Aktienmärkte in dieser Woche gleichzeitig unter neuen Zweifeln an der Finanzierung des KI-Booms litten.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-12"
+      "titel": "FT: Mit KI-Chips besicherte Kredite steigen auf 232 Milliarden Dollar – Sorge vor Kreislauf-Risiken",
+      "text": "Laut Berechnungen der Financial Times sind inzwischen Kredite im Wert von rund 232 Milliarden Dollar aufgenommen worden, die mit KI-Chips als Sicherheit hinterlegt sind – fast alles davon im Jahr 2026, etwa die Hälfte erst seit Oktober. Das Prinzip: Eine Zweckgesellschaft kauft Grafikprozessoren oder Spezialchips auf Kredit und vermietet sie an KI-Firmen; der größte Einzelposten ist eine von Broadcom mitorganisierte Finanzierung für Chips, die an Anthropic vermietet werden, SpaceX schloss zuletzt einen Deal über 44 Milliarden Dollar. Die Ratingagentur KBRA warnt vor einem Kreislauf-Risiko, weil die Chiphersteller, deren Umsatz von der Rückzahlung abhängt, teils selbst für die Schulden bürgen; Fitch sieht den Wiederverkaufswert der Chips als Schwachstelle. Für Anleger ist das relevant, weil Aktien wie NVIDIA und Broadcom zuletzt bereits unter Sorgen um die Finanzierung des KI-Booms und schwächere OpenAI-Umsätze gelitten haben. JPMorgan erwartet, dass der Finanzierungsbedarf für Chips bis 2031 viermal so groß wird wie die Schulden für Rechenzentren.",
+      "quelle": "Financial Times",
+      "datum_artikel": "2026-12-13"
     }
   ],
   "politik_stories": [
     {
-      "titel": "G20-Gipfel in Miami: Trump lädt Xi zum Abendessen – Weißes Haus dämpft Erwartungen",
-      "text": "US-Präsident Donald Trump richtet am Montag und Dienstag den G20-Gipfel auf seinem eigenen Golfresort Doral bei Miami aus. Am Dienstagabend will er dort Chinas Präsidenten Xi Jinping zu einem kleinen bilateralen Abendessen empfangen, teilte ein Vertreter des Weißen Hauses mit. Das Essen gilt als Gegeneinladung für ein Mittagessen, zu dem Xi Trump im November in Shenzhen eingeladen hatte. Eine Sprecherin sagte, man erwarte keine Ankündigungen. Im Mittelpunkt dürften die Verlängerung des Handelsfriedens zwischen beiden Ländern, der am 10. Januar ausläuft, sowie US-Exportbeschränkungen für KI-Chips stehen. Russlands Präsident Putin reist nicht persönlich an. Das Weiße Haus erklärte, Trump verdiene an der Ausrichtung im eigenen Resort nichts.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-12",
-      "land": "USA"
-    },
-    {
-      "titel": "Trump: Putin stimmt zwei Feiertags-Waffenruhen in der Ukraine zu",
-      "text": "Nach einem Telefonat mit Wladimir Putin hat Donald Trump am Freitag zwei Waffenruhen im Ukraine-Krieg angekündigt: vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar, also über Neujahr und das orthodoxe Weihnachtsfest. Der Kreml bestätigte die Vereinbarung; Putin-Berater Juri Uschakow sagte, der Vorschlag sei von Putin gekommen und Trump habe ihn sofort unterstützt. Der ukrainische Präsident Selenskyj trägt den Plan mit. Trump erklärte zudem, beide Seiten hätten einen bereits zuvor verhandelten Gefangenenaustausch abgeschlossen. Offen ist eine dritte Feuerpause vom 24. bis 26. Dezember, die das in der Ukraine inzwischen am 25. Dezember gefeierte Weihnachtsfest abdecken würde. Frühere Feiertags-Waffenruhen, etwa zu Ostern und zum 9. Mai, wurden nicht immer eingehalten.",
+      "titel": "Vance warnt Konzernchefs: Ohne faire Verteilung der KI-Gewinne droht eine Revolution",
+      "text": "US-Vizepräsident JD Vance hat vor dem Unternehmerverband Business Roundtable in Miami Konzernchefs aufgefordert, ihre Beschäftigten an den Gewinnen durch künstliche Intelligenz zu beteiligen. Laut vorab veröffentlichtem Redetext sagt Vance, Superintelligenz werde die Produktivität explodieren lassen – steigen die Löhne nicht mit, 'haben wir eine Revolution am Hals'. Ein bedingungsloses Grundeinkommen lehnt er ab und wirbt stattdessen für mehr Aktienbeteiligung von Arbeitnehmern. Schon in einem Interview mit dem Wall Street Journal hatte Vance die Vermögensungleichheit als prägendes Thema der Zeit bezeichnet und auch steigende Wohn- und Gesundheitskosten genannt. Beobachter werten die Äußerungen als wirtschaftspopulistische Positionierung mit Blick auf eine mögliche Präsidentschaftskandidatur 2028. Konkrete Gesetzesvorschläge sind bislang nicht bekannt.",
       "quelle": "Axios",
-      "datum_artikel": "2026-12-11",
+      "datum_artikel": "2026-12-12",
       "land": "USA"
     },
     {
-      "titel": "SPD-Spitze nominiert Manuela Schwesig für den Parteivorsitz",
-      "text": "Präsidium und Vorstand der SPD haben Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig einstimmig als Teil einer künftigen Doppelspitze für den Parteivorsitz nominiert. Der bisherige Vorsitzende und Finanzminister Lars Klingbeil will nicht erneut an der Spitze kandidieren. Schwesig soll nun gemeinsam mit Klingbeil eine Partnerin oder einen Partner für die zweite Hälfte der Doppelspitze finden; bislang hat auch Hubertus Heil seine Kandidatur erklärt. Schwesig will Ministerpräsidentin in Schwerin bleiben. Endgültig entscheiden die Delegierten Mitte Januar auf dem Bundesparteitag in Bremen.",
-      "quelle": "Tagesschau",
-      "datum_artikel": "2026-12-12",
-      "land": "Deutschland"
-    },
-    {
-      "titel": "Zehntausende demonstrieren bundesweit gegen AfD-geführte Landesregierung in Sachsen-Anhalt",
-      "text": "In mehr als 40 deutschen Städten haben am Samstag Menschen gegen die erste von der AfD geführte Landesregierung protestiert. Anlass ist die Wahl von Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt am 8. Dezember. Die Veranstalter – darunter Kirchen, Demokratie-Initiativen und Flüchtlingsgruppen – sprechen von über 130.000 Teilnehmenden; die Polizei nannte für einzelne Städte deutlich niedrigere Zahlen, etwa rund 4.000 in Düsseldorf. Die Demonstrierenden forderten von der CDU, jede Zusammenarbeit mit der AfD auszuschließen, und von Bundesregierung, Bundestag und Bundesrat, ein AfD-Verbotsverfahren zu prüfen. Bundeskanzler Friedrich Merz und Innenminister Alexander Dobrindt wollen über ein Verbotsverfahren erst nach einem ausstehenden Gerichtsurteil entscheiden.",
-      "quelle": "Tagesschau",
-      "datum_artikel": "2026-12-12",
+      "titel": "INSA-Umfrage: AfD zehn Punkte vor der Union – Schwarz-Rot nur noch bei 34 Prozent",
+      "text": "Im neuen Sonntagstrend des Instituts INSA für die Bild-Zeitung legt die AfD um einen Punkt auf 29 Prozent zu, die Union fällt um einen Punkt auf 19 Prozent. Die SPD kommt auf 15 Prozent, die Grünen auf 14, die Linke auf 10; BSW und FDP lägen mit je 3 Prozent unter der Fünf-Prozent-Hürde. Befragt wurden vom 7. bis 11. Dezember 1.204 Menschen, also in der Woche, in der in Sachsen-Anhalt mit Ulrich Siegmund erstmals ein AfD-Politiker zum Ministerpräsidenten gewählt wurde. Die regierende Koalition aus Union und SPD käme zusammen nur noch auf 34 Prozent und hätte damit keine Mehrheit. Rechnerisch reichen würde es nur für Union, SPD und Grüne (48 Prozent) oder für AfD und Union (ebenfalls 48 Prozent), wobei CDU und CSU eine Zusammenarbeit mit der AfD ausschließen. Die Forschungsgruppe Wahlen hatte wenige Tage zuvor ein ähnliches Bild gemessen (AfD 28, Union 20 Prozent).",
+      "quelle": "Tagesspiegel",
+      "datum_artikel": "2026-12-13",
       "land": "Deutschland"
     }
   ]
