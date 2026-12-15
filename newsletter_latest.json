@@ -1,56 +1,70 @@
 {
-  "datum": "Montag, 14. Dezember 2026",
-  "generiert": "2026-12-14",
+  "datum": "Dienstag, 15. Dezember 2026",
+  "generiert": "2026-12-15",
   "ki_stories": [
     {
-      "titel": "OpenAI veröffentlicht angebliche Beweise für Riemann-Vermutung und abc-Vermutung",
-      "text": "OpenAI hat am 12. Dezember zwölf mathematische Manuskripte in sein öffentliches Mathe-Archiv gestellt, die Beweise für einige der berühmtesten offenen Probleme der Mathematik beanspruchen – darunter die erweiterte Riemann-Vermutung, die abc-Vermutung und die Schanuel-Vermutung. Die Arbeiten stammen laut OpenAI von einem nicht näher benannten internen KI-Modell. Ein Teil der Ergebnisse (laut Berichten rund 42 Prozent der Hauptaussagen) wurde in der Beweis-Software Lean formalisiert, also maschinell überprüfbar gemacht; OpenAI räumt selbst ein, dass nicht formalisierte Teile Fehler enthalten könnten. Der MIT-Mathematiker Andrew Sutherland ließ den Lean-Beweis zur erweiterten Riemann-Vermutung nach Berichten unabhängig prüfen, und er bestand alle Tests. Fachleute mahnen aber zur Vorsicht: Ein bestandener Lean-Check beweist nur, dass die formale Aussage stimmt – nicht automatisch, dass sie exakt der klassischen Vermutung entspricht. Eine Begutachtung durch Fachkollegen (Peer Review) steht noch aus. Wenige Tage zuvor hatte bereits ein Anthropic-Mathematiker Claude-gestützte Ergebnisse zur abc-Vermutung angekündigt.",
-      "quelle": "Implicator.ai",
-      "datum_artikel": "2026-12-12"
+      "titel": "Amodei bei 60 Minutes: Anthropic hält kein Modell für zu gefährlich, um es zu veröffentlichen",
+      "text": "Anthropic-Chef Dario Amodei hat in der US-Sendung 60 Minutes (CBS) im Gespräch mit Ross Douthat erklärt, sein Unternehmen halte derzeit kein KI-Modell zurück, weil es zu gefährlich oder unberechenbar wäre. Die Messlatte könne aber so weit steigen, dass Anthropic irgendwann stoppen müsse. KI sei eine komplexere und weniger vorhersehbare Technologie als andere; das Trainieren eines Modells gleiche eher dem Wachsenlassen einer Pflanze als dem Bau einer Brücke. Auf die von einem Anthropic-Forscher genannte Schätzung, das Risiko einer KI-Katastrophe für die Menschheit liege binnen zehn Jahren über 10 Prozent, sagte Amodei, er selbst sehe es deutlich niedriger. Als Nutzen nannte er die Medizin: Claude verkürze die Erstellung klinischer Studienberichte von Monaten auf wenige Tage. Das Interview wurde am Sonntagabend ausgestrahlt, wenige Tage nachdem Anthropic einen Risikobericht zu einem unveröffentlichten internen Modell vorgelegt hatte.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-14"
     },
     {
-      "titel": "G20-Gipfel in Miami: Großbritanniens Premier Burnham wirbt für weltweite KI-Sicherheitsregeln",
-      "text": "Der britische Premierminister Andy Burnham reist zum G20-Gipfel, der am 14. und 15. Dezember in Trumps Golfresort Doral bei Miami stattfindet, mit dem Ziel, eine internationale Vereinbarung zur Kontrolle fortgeschrittener KI anzustoßen. Er bringt Entwürfe für Sicherheitsstandards für Spitzen-KI-Modelle mit, die das britische AI Security Institute ausgearbeitet hat. Burnham will die Debatte um vier Grundsätze aufbauen: menschliche Kontrolle auf jeder Ebene, Transparenz der Entwickler, unabhängige Überprüfung und Nutzung von KI zum Wohl der Gesellschaft. Ein Abkommen soll im kommenden Jahr stehen – dann übernimmt Großbritannien die G20-Präsidentschaft, der nächste Gipfel ist für Ende November 2027 in Manchester geplant. Laut Reuters muss Burnham vorsichtig agieren, da US-Präsident Trump Regulierung skeptisch sieht; Beobachter erinnern daran, dass G20-Gipfel bei großen politischen Einigungen oft wenig liefern.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-13"
-    },
-    {
-      "titel": "David Sacks wirft Anthropic vor, sich Einfluss in Washington gekauft zu haben",
-      "text": "Der Investor David Sacks, der Präsident Trump in KI-Fragen beraten hat, hat Anthropic im All-In-Podcast scharf angegriffen. Anthropic und das Spender-Netzwerk um die Firma hätten 'Washington gekauft, einschließlich Journalisten', schrieb er anschließend auf X; er spricht von regulatorischer Vereinnahmung (regulatory capture). Als Belege nennt Sacks unter anderem hohe Lobby-Ausgaben, die Einstellung früherer KI-Mitarbeiter der Biden-Regierung sowie Geldflüsse aus dem Umfeld der Stiftung Coefficient Giving (früher Open Philanthropy) an Thinktanks und ein KI-Journalismus-Programm. Sein Kernargument: Strenge Sicherheitsregeln könnten finanzstarke Platzhirsche bevorzugen, die hohe Auflagen leichter stemmen. Anthropic hat solche Vorwürfe in der Vergangenheit zurückgewiesen; Firmenchef Dario Amodei argumentiert, die geplanten Regeln träfen vor allem die großen Spitzenlabore selbst. Es handelt sich um Sacks' Behauptungen, nicht um belegte Tatsachen – sie zeigen aber, wie aufgeheizt der Streit um KI-Regulierung in den USA ist.",
-      "quelle": "Yahoo Finance",
-      "datum_artikel": "2026-12-12"
+      "titel": "US-Senatoren fordern Stopp von NVIDIA-Exportlizenzen für China und Südostasien",
+      "text": "Vier Senatoren beider Parteien – Elizabeth Warren, Andy Kim (Demokraten), Jim Banks und John Kennedy (Republikaner) – haben Handelsminister Howard Lutnick am Montag schriftlich aufgefordert, die laufenden Exportlizenzen für NVIDIA-KI-Chips nach China und an Zwischenhändler in Malaysia, Thailand, Vietnam und Singapur auszusetzen oder zu widerrufen. Außerdem soll das Ministerium Schlupflöcher schließen und prüfen, ob Angaben von NVIDIA gegenüber Behörden irreführend waren. Die Senatoren verlangen eine schriftliche Zusage noch vor Lutnicks Anhörung im Bankenausschuss des Senats am Donnerstag. Hintergrund sind unter anderem Berichte vom Wochenende: Gelöschte Fehlerberichte auf GitHub deuten darauf hin, dass Baidu ein ERNIE-Modell auf einem Cluster mit geschätzt 6.144 NVIDIA-B300-Chips trainiert hat, die nicht nach China geliefert werden dürfen; bestätigt ist das nicht, und eine legale Anmietung im Ausland ist möglich. Ein Brief ändert noch keine Lizenz, Lutnick und NVIDIA haben sich bisher nicht geäußert.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-12-14"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Weltweite Azure-Störung: Microsoft-Cloud fällt stundenlang aus – IndiGo streicht über 250 Flüge",
-      "text": "Eine Störung bei Microsofts Cloud-Speicherdienst Azure Storage hat ab Sonntagabend (13. Dezember, ca. 18:30 Uhr unserer Zeit) in den meisten Regionen weltweit mindestens ein Dutzend Azure-Dienste lahmgelegt, darunter virtuelle Server, Datenbanken wie Azure SQL und Cosmos DB, Backups und Web-Apps. Als wahrscheinliche Ursache nennt Microsoft einen Fehler im sogenannten Host Agent (RDAgent), einer Software, die die Server hinter Azure Storage steuert; vermutet wird ein fehlerhaftes Software- oder Konfigurations-Update. Hinweise auf einen Cyberangriff gibt es laut Microsoft nicht, Kundendaten seien nicht in Gefahr. Bis Montagfrüh waren nach Microsoft-Angaben rund 80 Prozent der betroffenen virtuellen Maschinen wieder in Betrieb, die vollständige Wiederherstellung lief noch. Besonders hart traf es Indiens größte Fluggesellschaft IndiGo, die am Montag mehr als 250 Flüge strich.",
-      "quelle": "Business Standard",
+      "titel": "Anthropic-Aktie: Wall Street startet mit Kaufempfehlungen – heute endet die Haltefrist",
+      "text": "Nach dem Ende der Ruhephase nach dem Börsengang haben am Montag mindestens neun Großbanken die Analyse der Anthropic-Aktie (Kürzel ANT) aufgenommen – fast alle mit Kaufempfehlung. Morgan Stanley nennt Anthropic seinen Favoriten mit Kursziel 175 Dollar, Goldman Sachs sieht 164 Dollar, UBS 160 Dollar, Citi 185 Dollar. Barclays ist vorsichtiger und warnt, langsamere Einführung bei Firmenkunden, Verzögerungen beim Ausbau von Rechenzentren und mehr Konkurrenz könnten die Gewinne drücken. Die Aktie hatte am Freitag bei rund 121,64 Dollar geschlossen, deutlich über dem Ausgabepreis von 83 Dollar. Belastend wirkt, dass heute (15. Dezember) die Haltefrist für bis zu 303 Millionen Aktien von Altaktionären ausläuft – diese dürfen dann verkaufen; im nachbörslichen Handel gab die Aktie bereits nach.",
+      "quelle": "Bloomberg",
       "datum_artikel": "2026-12-14",
-      "unternehmen": "Microsoft"
+      "unternehmen": "Anthropic"
+    },
+    {
+      "titel": "Oracle: Cloud-Umsatz wächst um 80 Prozent – aber Auftragsbestand schrumpft",
+      "text": "Oracle hat im zweiten Geschäftsquartal (bis Ende November) 22,1 Milliarden Dollar umgesetzt, 38 Prozent mehr als im Vorjahr und klar über den Erwartungen von 21,3 Milliarden. Der Cloud-Umsatz stieg um 80 Prozent auf 14,3 Milliarden Dollar, das KI-Infrastrukturgeschäft sogar um 146 Prozent auf 10 Milliarden. Der bereinigte Gewinn je Aktie lag bei 2,04 Dollar (erwartet: 1,89), unterstützt durch einen Gewinn von 2,7 Milliarden aus dem Verkauf der Ampere-Beteiligung an SoftBank. Schwachpunkte: Der Auftragsbestand sank von 664 auf 638 Milliarden Dollar, und wegen Investitionen von 30,8 Milliarden Dollar war der freie Cashflow mit minus 24,4 Milliarden deutlich negativer als erwartet. Die Aktie, die in diesem Jahr fast die Hälfte ihres Werts verloren hatte, stieg nachbörslich um etwa 3 bis 4 Prozent; für das laufende Quartal erwartet Oracle 36 bis 40 Prozent Umsatzwachstum.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-12-14",
+      "unternehmen": "Oracle"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "FT: Mit KI-Chips besicherte Kredite steigen auf 232 Milliarden Dollar – Sorge vor Kreislauf-Risiken",
-      "text": "Laut Berechnungen der Financial Times sind inzwischen Kredite im Wert von rund 232 Milliarden Dollar aufgenommen worden, die mit KI-Chips als Sicherheit hinterlegt sind – fast alles davon im Jahr 2026, etwa die Hälfte erst seit Oktober. Das Prinzip: Eine Zweckgesellschaft kauft Grafikprozessoren oder Spezialchips auf Kredit und vermietet sie an KI-Firmen; der größte Einzelposten ist eine von Broadcom mitorganisierte Finanzierung für Chips, die an Anthropic vermietet werden, SpaceX schloss zuletzt einen Deal über 44 Milliarden Dollar. Die Ratingagentur KBRA warnt vor einem Kreislauf-Risiko, weil die Chiphersteller, deren Umsatz von der Rückzahlung abhängt, teils selbst für die Schulden bürgen; Fitch sieht den Wiederverkaufswert der Chips als Schwachstelle. Für Anleger ist das relevant, weil Aktien wie NVIDIA und Broadcom zuletzt bereits unter Sorgen um die Finanzierung des KI-Booms und schwächere OpenAI-Umsätze gelitten haben. JPMorgan erwartet, dass der Finanzierungsbedarf für Chips bis 2031 viermal so groß wird wie die Schulden für Rechenzentren.",
-      "quelle": "Financial Times",
-      "datum_artikel": "2026-12-13"
+      "titel": "Gerinnungshemmer floppt: Bristol-Myers stürzt um fast 9 Prozent – Bayer springt an die DAX-Spitze",
+      "text": "Die große Phase-3-Studie LIBREXIA Stroke zum Blutverdünner Milvexian von Bristol-Myers Squibb und Johnson & Johnson hat ihr Hauptziel verfehlt: Das Mittel senkte das Risiko erneuter Schlaganfälle nicht nachweisbar stärker als ein Placebo, erhöhte aber auch nicht das Blutungsrisiko. Die BMS-Aktie fiel daraufhin um rund 8,9 Prozent auf 54,57 Dollar, J&J verlor etwa 1 Prozent; Truist senkte das Kursziel für BMS von 70 auf 66 Dollar. Es ist bereits der zweite schwere Rückschlag für Milvexian, die letzte große Studie bei Vorhofflimmern soll im ersten Quartal 2027 Ergebnisse liefern. In Frankfurt profitierte Konkurrent Bayer: Die Aktie stieg zeitweise um mehr als 11 Prozent und schloss mit plus 4,8 Prozent bei 55,94 Euro als bester DAX-Wert, weil das Scheitern eines Rivalen die Marktchancen von Bayers eigenen Herz-Kreislauf-Mitteln verbessert.",
+      "quelle": "dpa-AFX",
+      "datum_artikel": "2026-12-14"
+    },
+    {
+      "titel": "Boeing auf 52-Wochen-Tief: Triebwerks-Reparatur für 777X fällt durch",
+      "text": "Eine geplante Lösung für ein Haltbarkeitsproblem am GE9X-Triebwerk von GE Aerospace, das den neuen Langstreckenjet Boeing 777X antreibt, hat die Prüftests nicht bestanden. Betroffen ist eine Dichtung, die vorderen und hinteren Teil des Triebwerks verbindet; GE arbeitet nun an einem alternativen Design. Die Boeing-Aktie fiel um rund 5,4 Prozent auf ein 52-Wochen-Tief, GE Aerospace verlor vorbörslich gut 2 Prozent. Boeing nannte keinen neuen Auslieferungstermin – unklar ist, ob der bereits verschobene Start im Jahr 2027 hält. Die 777X ist für Boeing ein wichtiges Großprojekt; weitere Verzögerungen belasten den Cashflow, die Zertifizierung läuft mit regelmäßigen Triebwerksinspektionen weiter.",
+      "quelle": "Seeking Alpha",
+      "datum_artikel": "2026-12-14"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Vance warnt Konzernchefs: Ohne faire Verteilung der KI-Gewinne droht eine Revolution",
-      "text": "US-Vizepräsident JD Vance hat vor dem Unternehmerverband Business Roundtable in Miami Konzernchefs aufgefordert, ihre Beschäftigten an den Gewinnen durch künstliche Intelligenz zu beteiligen. Laut vorab veröffentlichtem Redetext sagt Vance, Superintelligenz werde die Produktivität explodieren lassen – steigen die Löhne nicht mit, 'haben wir eine Revolution am Hals'. Ein bedingungsloses Grundeinkommen lehnt er ab und wirbt stattdessen für mehr Aktienbeteiligung von Arbeitnehmern. Schon in einem Interview mit dem Wall Street Journal hatte Vance die Vermögensungleichheit als prägendes Thema der Zeit bezeichnet und auch steigende Wohn- und Gesundheitskosten genannt. Beobachter werten die Äußerungen als wirtschaftspopulistische Positionierung mit Blick auf eine mögliche Präsidentschaftskandidatur 2028. Konkrete Gesetzesvorschläge sind bislang nicht bekannt.",
-      "quelle": "Axios",
-      "datum_artikel": "2026-12-12",
+      "titel": "G20-Gipfel in Miami: Trump verkündet Handelsabkommen mit Vietnam und Indien und F-35-Deal mit der Türkei",
+      "text": "Am ersten Tag des G20-Gipfels in Trumps Golfresort Doral bei Miami hat US-Präsident Donald Trump mehrere Abkommen bekanntgegeben. Mit Vietnams Parteichef To Lam unterzeichnete er ein Handelsabkommen, laut Berichten will Vietnam Zölle auf nahezu alle US-Waren abschaffen. Auch mit Indien wurde ein Abkommen unterzeichnet, das ein US-Handelsvertreter allerdings nur als Zwischenvereinbarung bezeichnete. Nach einem Treffen mit Präsident Erdogan sagte Trump, die Türkei gebe ihr russisches Raketenabwehrsystem S-400 auf und dürfe dafür F-35-Kampfjets kaufen; wo die Systeme geblieben sind, sagte er nicht, und nach US-Recht muss die Abgabe erst offiziell bestätigt werden. Kremlchef Putin sprach per Video zum Gipfel, was europäische Teilnehmer kritisierten. Heute, am zweiten Gipfeltag, treffen sich Trump und Chinas Staatschef Xi Jinping; es geht um die Verlängerung des Handelsfriedens, der am 10. Januar ausläuft.",
+      "quelle": "Associated Press",
+      "datum_artikel": "2026-12-14",
       "land": "USA"
     },
     {
-      "titel": "INSA-Umfrage: AfD zehn Punkte vor der Union – Schwarz-Rot nur noch bei 34 Prozent",
-      "text": "Im neuen Sonntagstrend des Instituts INSA für die Bild-Zeitung legt die AfD um einen Punkt auf 29 Prozent zu, die Union fällt um einen Punkt auf 19 Prozent. Die SPD kommt auf 15 Prozent, die Grünen auf 14, die Linke auf 10; BSW und FDP lägen mit je 3 Prozent unter der Fünf-Prozent-Hürde. Befragt wurden vom 7. bis 11. Dezember 1.204 Menschen, also in der Woche, in der in Sachsen-Anhalt mit Ulrich Siegmund erstmals ein AfD-Politiker zum Ministerpräsidenten gewählt wurde. Die regierende Koalition aus Union und SPD käme zusammen nur noch auf 34 Prozent und hätte damit keine Mehrheit. Rechnerisch reichen würde es nur für Union, SPD und Grüne (48 Prozent) oder für AfD und Union (ebenfalls 48 Prozent), wobei CDU und CSU eine Zusammenarbeit mit der AfD ausschließen. Die Forschungsgruppe Wahlen hatte wenige Tage zuvor ein ähnliches Bild gemessen (AfD 28, Union 20 Prozent).",
-      "quelle": "Tagesspiegel",
-      "datum_artikel": "2026-12-13",
+      "titel": "US-Senat bringt Agrargesetz auf den Weg – Kürzungen bei Lebensmittelhilfe werden verschoben",
+      "text": "Der US-Senat hat am Montag mit 83 zu 6 Stimmen beschlossen, über das fünfjährige Agrargesetz (Farm Bill, H.R. 11270) zu beraten – ein wichtiger Verfahrensschritt, aber noch nicht die Schlussabstimmung. Das Repräsentantenhaus hatte das Gesetz am Freitag mit 376 zu 43 Stimmen verabschiedet. Es verschiebt unter anderem um zwei Jahre eine Regel aus Trumps Steuergesetz von 2025, nach der die Bundesstaaten einen Teil der Kosten für die Lebensmittelhilfe SNAP selbst tragen müssten. Außerdem erlaubt es den ganzjährigen Verkauf von Benzin mit 15 Prozent Ethanol (E15). Mehrheitsführer John Thune will das Gesetz noch vor der Weihnachtspause auf Trumps Schreibtisch bringen; die Schlussabstimmung wird im Laufe der Woche erwartet. Wird es unverändert beschlossen, muss nur noch der Präsident unterschreiben.",
+      "quelle": "The Hill",
+      "datum_artikel": "2026-12-14",
+      "land": "USA"
+    },
+    {
+      "titel": "Merz sagt Regierungserklärung im Bundestag ab – EU-Haushaltsentscheidung auf Januar vertagt",
+      "text": "Bundeskanzler Friedrich Merz (CDU) hat seine für Mittwoch, den 16. Dezember, geplante Regierungserklärung im Bundestag abgesagt. Staatsminister Philipp Amthor begründete das mit der Entwicklung auf europäischer Ebene: EU-Ratspräsident António Costa hat die Entscheidung über den mehrjährigen EU-Haushalt 2028 bis 2034 auf Bitte des geschäftsführenden spanischen Regierungschefs Pedro Sánchez von der Tagesordnung des Dezember-Gipfels genommen. Ein Sondergipfel zum EU-Budget ist für Ende Januar geplant. Regierungssprecher Stefan Kornelius sagte, die Erklärung sei nur verschoben und werde in der zweiten Januarhälfte nachgeholt. Grünen-Fraktionschefin Katharina Dröge sagte, die Absage zeige, dass Merz 'offenbar völlig ratlos und sprachlos' sei; die Grünen verlangen, dass sich der Kanzler noch vor Weihnachten den Fragen der Abgeordneten stellt.",
+      "quelle": "dpa",
+      "datum_artikel": "2026-12-14",
       "land": "Deutschland"
     }
   ]
