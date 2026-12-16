@@ -1,71 +1,70 @@
 {
-  "datum": "Dienstag, 15. Dezember 2026",
-  "generiert": "2026-12-15",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "generiert": "2026-12-16",
   "ki_stories": [
     {
-      "titel": "Amodei bei 60 Minutes: Anthropic hält kein Modell für zu gefährlich, um es zu veröffentlichen",
-      "text": "Anthropic-Chef Dario Amodei hat in der US-Sendung 60 Minutes (CBS) im Gespräch mit Ross Douthat erklärt, sein Unternehmen halte derzeit kein KI-Modell zurück, weil es zu gefährlich oder unberechenbar wäre. Die Messlatte könne aber so weit steigen, dass Anthropic irgendwann stoppen müsse. KI sei eine komplexere und weniger vorhersehbare Technologie als andere; das Trainieren eines Modells gleiche eher dem Wachsenlassen einer Pflanze als dem Bau einer Brücke. Auf die von einem Anthropic-Forscher genannte Schätzung, das Risiko einer KI-Katastrophe für die Menschheit liege binnen zehn Jahren über 10 Prozent, sagte Amodei, er selbst sehe es deutlich niedriger. Als Nutzen nannte er die Medizin: Claude verkürze die Erstellung klinischer Studienberichte von Monaten auf wenige Tage. Das Interview wurde am Sonntagabend ausgestrahlt, wenige Tage nachdem Anthropic einen Risikobericht zu einem unveröffentlichten internen Modell vorgelegt hatte.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-14"
+      "titel": "OpenAI will eine neue US-Behörde, die mächtige KI-Modelle begrenzen und prüfen darf",
+      "text": "OpenAI-Chef Sam Altman und Präsident Greg Brockman haben am Dienstag in Washington bei Abgeordneten und Regierungsvertretern für eine neue Bundesbehörde zur Aufsicht über künstliche Intelligenz geworben. Laut einem Papier des Unternehmens soll die Behörde Obergrenzen für die Fähigkeiten der stärksten KI-Systeme festlegen, die Entwicklung selbst oder durch unabhängige Fachleute kontrollieren und Entwickler stoppen dürfen, die Sicherheitsstandards nicht einhalten. Ergänzend schlägt OpenAI eine internationale Partnerorganisation für gemeinsame Sicherheitsregeln vor. Offen bleiben Name, Budget, Strafen und die genauen technischen Schwellenwerte. Altman sagte, er hänge nicht an der Behörden-Idee, es gehe um gemeinsame Grenzen und Sicherheitsstandards. Beobachter geben dem Vorschlag im gespaltenen Kongress wenig Chancen; Kritiker warnen, er könne die Macht bei wenigen großen Anbietern bündeln und offene, frei herunterladbare Modelle benachteiligen.",
+      "quelle": "Associated Press",
+      "datum_artikel": "2026-12-15"
     },
     {
-      "titel": "US-Senatoren fordern Stopp von NVIDIA-Exportlizenzen für China und Südostasien",
-      "text": "Vier Senatoren beider Parteien – Elizabeth Warren, Andy Kim (Demokraten), Jim Banks und John Kennedy (Republikaner) – haben Handelsminister Howard Lutnick am Montag schriftlich aufgefordert, die laufenden Exportlizenzen für NVIDIA-KI-Chips nach China und an Zwischenhändler in Malaysia, Thailand, Vietnam und Singapur auszusetzen oder zu widerrufen. Außerdem soll das Ministerium Schlupflöcher schließen und prüfen, ob Angaben von NVIDIA gegenüber Behörden irreführend waren. Die Senatoren verlangen eine schriftliche Zusage noch vor Lutnicks Anhörung im Bankenausschuss des Senats am Donnerstag. Hintergrund sind unter anderem Berichte vom Wochenende: Gelöschte Fehlerberichte auf GitHub deuten darauf hin, dass Baidu ein ERNIE-Modell auf einem Cluster mit geschätzt 6.144 NVIDIA-B300-Chips trainiert hat, die nicht nach China geliefert werden dürfen; bestätigt ist das nicht, und eine legale Anmietung im Ausland ist möglich. Ein Brief ändert noch keine Lizenz, Lutnick und NVIDIA haben sich bisher nicht geäußert.",
+      "titel": "Pentagon will rund 50 Milliarden Dollar zusätzlich für KI-Rechenleistung",
+      "text": "Die Trump-Regierung bittet den Kongress laut Washington Post um etwa 50 Milliarden Dollar zusätzliche KI-Mittel für das Verteidigungsministerium. Der Großteil soll in Rechenleistung fließen, die Militär und Geheimdienste nach eigenen Angaben für KI-Einsätze im Gefecht und zur Auswertung von Geheimdienstdaten brauchen. Geplant ist, mehr kommerzielle KI-Modelle zu nutzen und womöglich eigene Rechenzentren für geheime Daten zu bauen. Ob das Geld kommt, ist unsicher: Der Verteidigungshaushalt über 1,5 Billionen Dollar hängt im Kongress fest, und der Bau abgesicherter Rechenzentren dauert wegen strenger Personalregeln lange. Pentagon-Forschungschef Emil Michael nannte die Summe einen Bruchteil dessen, was private Firmen für KI ausgeben. Der Bericht stützt sich auf anonyme Regierungsvertreter; Pentagon und NSA äußerten sich nicht.",
       "quelle": "Washington Post",
-      "datum_artikel": "2026-12-14"
+      "datum_artikel": "2026-12-15"
+    },
+    {
+      "titel": "Google bringt Musik-KI Lyria 4: Songs lassen sich abschnittsweise bearbeiten",
+      "text": "Google hat am Dienstag sein neues Musikmodell Lyria 4 vorgestellt. Die KI erstellt vor dem eigentlichen Audio einen Plan mit Zeitmarken für Songteile, Tempo, Instrumente, Stil und Text, sodass Nutzer gezielt nur einen Abschnitt oder ein Instrument ändern können, ohne den ganzen Song neu zu erzeugen. Stücke können nun 45 Sekunden bis fünf Minuten lang sein, beim Vorgänger Lyria 3 Pro war bei drei Minuten Schluss. Man kann auch eigene Aufnahmen oder eine gesummte Melodie hochladen, um die herum die KI ein Arrangement baut. Lyria 4 ist in Google Flow Music, der Gemini-Schnittstelle für Entwickler und Google AI Studio verfügbar, in der Gemini-App zunächst als Vorschau für Ultra-Abonnenten; laut Berichten kostet jede Erzeugung oder Bearbeitung 0,10 Dollar. Alle Stücke tragen ein unsichtbares SynthID-Wasserzeichen, zugleich laufen weiter Klagen wegen der Trainingsdaten von Lyria.",
+      "quelle": "Google",
+      "datum_artikel": "2026-12-15"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Anthropic-Aktie: Wall Street startet mit Kaufempfehlungen – heute endet die Haltefrist",
-      "text": "Nach dem Ende der Ruhephase nach dem Börsengang haben am Montag mindestens neun Großbanken die Analyse der Anthropic-Aktie (Kürzel ANT) aufgenommen – fast alle mit Kaufempfehlung. Morgan Stanley nennt Anthropic seinen Favoriten mit Kursziel 175 Dollar, Goldman Sachs sieht 164 Dollar, UBS 160 Dollar, Citi 185 Dollar. Barclays ist vorsichtiger und warnt, langsamere Einführung bei Firmenkunden, Verzögerungen beim Ausbau von Rechenzentren und mehr Konkurrenz könnten die Gewinne drücken. Die Aktie hatte am Freitag bei rund 121,64 Dollar geschlossen, deutlich über dem Ausgabepreis von 83 Dollar. Belastend wirkt, dass heute (15. Dezember) die Haltefrist für bis zu 303 Millionen Aktien von Altaktionären ausläuft – diese dürfen dann verkaufen; im nachbörslichen Handel gab die Aktie bereits nach.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-14",
-      "unternehmen": "Anthropic"
-    },
-    {
-      "titel": "Oracle: Cloud-Umsatz wächst um 80 Prozent – aber Auftragsbestand schrumpft",
-      "text": "Oracle hat im zweiten Geschäftsquartal (bis Ende November) 22,1 Milliarden Dollar umgesetzt, 38 Prozent mehr als im Vorjahr und klar über den Erwartungen von 21,3 Milliarden. Der Cloud-Umsatz stieg um 80 Prozent auf 14,3 Milliarden Dollar, das KI-Infrastrukturgeschäft sogar um 146 Prozent auf 10 Milliarden. Der bereinigte Gewinn je Aktie lag bei 2,04 Dollar (erwartet: 1,89), unterstützt durch einen Gewinn von 2,7 Milliarden aus dem Verkauf der Ampere-Beteiligung an SoftBank. Schwachpunkte: Der Auftragsbestand sank von 664 auf 638 Milliarden Dollar, und wegen Investitionen von 30,8 Milliarden Dollar war der freie Cashflow mit minus 24,4 Milliarden deutlich negativer als erwartet. Die Aktie, die in diesem Jahr fast die Hälfte ihres Werts verloren hatte, stieg nachbörslich um etwa 3 bis 4 Prozent; für das laufende Quartal erwartet Oracle 36 bis 40 Prozent Umsatzwachstum.",
-      "quelle": "CNBC",
-      "datum_artikel": "2026-12-14",
-      "unternehmen": "Oracle"
+      "titel": "NVIDIA stoppt Lieferungen exportkonformer KI-Chips nach China",
+      "text": "NVIDIA hat chinesischen Kunden laut Reuters mitgeteilt, dass es die Auslieferung mehrerer KI-Chips stoppt, die eigens so gebaut wurden, dass sie die US-Exportregeln einhalten. Betroffen sind laut Berichten unter anderem L20, RTX Pro 5000 und RTX Pro 6000D; eine Dezember-Bestellung des RTX Pro 5500 wurde demnach storniert. Damit rückt NVIDIA von seiner bisherigen Strategie ab, China mit abgespeckten, regelkonformen Produkten zu beliefern – nach Berichten geht es um Bestellungen von ByteDance, Alibaba und Tencent im Wert von über 35 Milliarden Dollar. Gründe und Dauer des Stopps nannte der Konzern nicht. Der Schritt folgt auf wachsenden Druck aus Washington: Erst am Montag hatten US-Senatoren gefordert, NVIDIAs Exportlizenzen für China zu stoppen. Handelsminister Howard Lutnick soll am 17. Dezember vor dem Bankenausschuss des Senats aussagen; die NVIDIA-Aktie verlor am Dienstag 3,6 Prozent.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-15",
+      "unternehmen": "NVIDIA"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Gerinnungshemmer floppt: Bristol-Myers stürzt um fast 9 Prozent – Bayer springt an die DAX-Spitze",
-      "text": "Die große Phase-3-Studie LIBREXIA Stroke zum Blutverdünner Milvexian von Bristol-Myers Squibb und Johnson & Johnson hat ihr Hauptziel verfehlt: Das Mittel senkte das Risiko erneuter Schlaganfälle nicht nachweisbar stärker als ein Placebo, erhöhte aber auch nicht das Blutungsrisiko. Die BMS-Aktie fiel daraufhin um rund 8,9 Prozent auf 54,57 Dollar, J&J verlor etwa 1 Prozent; Truist senkte das Kursziel für BMS von 70 auf 66 Dollar. Es ist bereits der zweite schwere Rückschlag für Milvexian, die letzte große Studie bei Vorhofflimmern soll im ersten Quartal 2027 Ergebnisse liefern. In Frankfurt profitierte Konkurrent Bayer: Die Aktie stieg zeitweise um mehr als 11 Prozent und schloss mit plus 4,8 Prozent bei 55,94 Euro als bester DAX-Wert, weil das Scheitern eines Rivalen die Marktchancen von Bayers eigenen Herz-Kreislauf-Mitteln verbessert.",
-      "quelle": "dpa-AFX",
-      "datum_artikel": "2026-12-14"
+      "titel": "Heiße Erzeugerpreise: Dow verliert fast 800 Punkte – Fed-Zinserhöhung im Januar immer wahrscheinlicher",
+      "text": "Die US-Erzeugerpreise für November haben am Dienstag die Börse belastet. Zwar fielen die Preise insgesamt um 0,1 Prozent zum Vormonat, vor allem weil Benzin deutlich billiger wurde, doch die Kernrate ohne Energie und Lebensmittel stieg um 0,4 Prozent – doppelt so stark wie erwartet. Händler setzen nun laut CME FedWatch mit rund 80 Prozent Wahrscheinlichkeit darauf, dass die Fed die Zinsen bei ihrer Sitzung am 26. und 27. Januar erneut anhebt, nachdem sie erst vergangene Woche erhöht hatte. Der Dow Jones fiel um 1,6 Prozent auf 47.713 Punkte und liegt damit wieder unter dem Stand vom Jahresende 2025, der S&P 500 verlor 1,3 Prozent auf 6.893 Punkte, der Nasdaq 0,9 Prozent. NVIDIA war mit minus 3,6 Prozent größter Verlierer im Dow. Als nächster wichtiger Datenpunkt stehen die Einzelhandelsumsätze an.",
+      "quelle": "Associated Press",
+      "datum_artikel": "2026-12-15"
     },
     {
-      "titel": "Boeing auf 52-Wochen-Tief: Triebwerks-Reparatur für 777X fällt durch",
-      "text": "Eine geplante Lösung für ein Haltbarkeitsproblem am GE9X-Triebwerk von GE Aerospace, das den neuen Langstreckenjet Boeing 777X antreibt, hat die Prüftests nicht bestanden. Betroffen ist eine Dichtung, die vorderen und hinteren Teil des Triebwerks verbindet; GE arbeitet nun an einem alternativen Design. Die Boeing-Aktie fiel um rund 5,4 Prozent auf ein 52-Wochen-Tief, GE Aerospace verlor vorbörslich gut 2 Prozent. Boeing nannte keinen neuen Auslieferungstermin – unklar ist, ob der bereits verschobene Start im Jahr 2027 hält. Die 777X ist für Boeing ein wichtiges Großprojekt; weitere Verzögerungen belasten den Cashflow, die Zertifizierung läuft mit regelmäßigen Triebwerksinspektionen weiter.",
-      "quelle": "Seeking Alpha",
-      "datum_artikel": "2026-12-14"
+      "titel": "Cloudflare springt um rund 10 Prozent – Milliardenauftrag eines KI-Konzerns",
+      "text": "Cloudflare hat einen Siebenjahresvertrag über mehr als 8,6 Milliarden Dollar mit einem nicht genannten US-KI-Unternehmen abgeschlossen. Darin enthalten sind 7,9 Milliarden Dollar für Rechenleistung auf herkömmlichen Prozessoren (CPU) und mehr als 750 Millionen Dollar für Cloud-Dienste, im Schnitt über 1,2 Milliarden Dollar pro Jahr. Für neue Hardware will Cloudflare rund 2,3 Milliarden Dollar aus eigenen Mitteln investieren; 45 Prozent der Kapazität sollen bis Mitte 2027, der Rest bis Ende 2027 stehen. Zugleich hob das Unternehmen die Umsatzprognose für das vierte Quartal auf 875 bis 876 Millionen Dollar und für das Gesamtjahr auf rund 2,99 Milliarden Dollar an. Die Aktie stieg am Dienstag gegen den schwachen Gesamtmarkt um rund 10 Prozent; Analysten weisen allerdings auf die bereits hohe Bewertung hin.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-15"
     }
   ],
   "politik_stories": [
     {
-      "titel": "G20-Gipfel in Miami: Trump verkündet Handelsabkommen mit Vietnam und Indien und F-35-Deal mit der Türkei",
-      "text": "Am ersten Tag des G20-Gipfels in Trumps Golfresort Doral bei Miami hat US-Präsident Donald Trump mehrere Abkommen bekanntgegeben. Mit Vietnams Parteichef To Lam unterzeichnete er ein Handelsabkommen, laut Berichten will Vietnam Zölle auf nahezu alle US-Waren abschaffen. Auch mit Indien wurde ein Abkommen unterzeichnet, das ein US-Handelsvertreter allerdings nur als Zwischenvereinbarung bezeichnete. Nach einem Treffen mit Präsident Erdogan sagte Trump, die Türkei gebe ihr russisches Raketenabwehrsystem S-400 auf und dürfe dafür F-35-Kampfjets kaufen; wo die Systeme geblieben sind, sagte er nicht, und nach US-Recht muss die Abgabe erst offiziell bestätigt werden. Kremlchef Putin sprach per Video zum Gipfel, was europäische Teilnehmer kritisierten. Heute, am zweiten Gipfeltag, treffen sich Trump und Chinas Staatschef Xi Jinping; es geht um die Verlängerung des Handelsfriedens, der am 10. Januar ausläuft.",
+      "titel": "Sherrod Brown zurück im US-Senat – Republikaner-Mehrheit schrumpft auf 52 zu 48",
+      "text": "Der Demokrat Sherrod Brown aus Ohio ist am Dienstag als Senator vereidigt worden. Er hatte bei den Zwischenwahlen eine Sonderwahl gegen den Republikaner Jon Husted gewonnen, der den Sitz nach J.D. Vances Wechsel ins Vizepräsidentenamt übernommen hatte. Den Amtseid nahm Senats-Präsident pro tempore Chuck Grassley ab, weil Vance nicht anwesend war; Ohios republikanischer Senator Bernie Moreno, ein langjähriger Rivale Browns, begleitete ihn in den Saal. Brown verliert seine frühere Dienstzeit von 18 Jahren und ist nun Ohios Junior-Senator. Durch seinen Einzug sinkt die republikanische Mehrheit in den letzten Tagen der laufenden Sitzungsperiode auf 52 zu 48 Sitze. Browns Amtszeit endet 2028; Moreno kündigte an, Brown solle nur zwei Jahre im Amt bleiben.",
       "quelle": "Associated Press",
-      "datum_artikel": "2026-12-14",
+      "datum_artikel": "2026-12-15",
       "land": "USA"
     },
     {
-      "titel": "US-Senat bringt Agrargesetz auf den Weg – Kürzungen bei Lebensmittelhilfe werden verschoben",
-      "text": "Der US-Senat hat am Montag mit 83 zu 6 Stimmen beschlossen, über das fünfjährige Agrargesetz (Farm Bill, H.R. 11270) zu beraten – ein wichtiger Verfahrensschritt, aber noch nicht die Schlussabstimmung. Das Repräsentantenhaus hatte das Gesetz am Freitag mit 376 zu 43 Stimmen verabschiedet. Es verschiebt unter anderem um zwei Jahre eine Regel aus Trumps Steuergesetz von 2025, nach der die Bundesstaaten einen Teil der Kosten für die Lebensmittelhilfe SNAP selbst tragen müssten. Außerdem erlaubt es den ganzjährigen Verkauf von Benzin mit 15 Prozent Ethanol (E15). Mehrheitsführer John Thune will das Gesetz noch vor der Weihnachtspause auf Trumps Schreibtisch bringen; die Schlussabstimmung wird im Laufe der Woche erwartet. Wird es unverändert beschlossen, muss nur noch der Präsident unterschreiben.",
-      "quelle": "The Hill",
-      "datum_artikel": "2026-12-14",
+      "titel": "Verteidigungsgesetz steckt fest: Streit um Iran-Klausel, Trump droht mit Veto",
+      "text": "Das jährliche US-Verteidigungsgesetz (NDAA) hängt kurz vor Ende der Sitzungsperiode fest. Im Repräsentantenhaus scheiterte eine Verfahrensabstimmung knapp, weil mehrere Republikaner mit den Demokraten stimmten; die Fraktionsführung bereitet nun einen zweiten Anlauf vor. Kern des Streits: Die Demokraten um Hakeem Jeffries und im Senat wollen nur zustimmen, wenn das Gesetz offensive Militäreinsätze gegen Iran begrenzt. Präsident Trump sagte dagegen, er würde ein solches Gesetz wohl mit einem Veto stoppen, weil man womöglich offensiv vorgehen und die Sache beenden müsse. Senats-Mehrheitsführer John Thune sprach von laufenden Gesprächen mit dem Weißen Haus ohne Einigung; nach Berichten zeigt sich das Weiße Haus offen für eine begrenzte Iran-Formulierung. Für die Überstimmung eines Vetos fehlen in beiden Kammern die nötigen Zweidrittelmehrheiten.",
+      "quelle": "Roll Call",
+      "datum_artikel": "2026-12-15",
       "land": "USA"
     },
     {
-      "titel": "Merz sagt Regierungserklärung im Bundestag ab – EU-Haushaltsentscheidung auf Januar vertagt",
-      "text": "Bundeskanzler Friedrich Merz (CDU) hat seine für Mittwoch, den 16. Dezember, geplante Regierungserklärung im Bundestag abgesagt. Staatsminister Philipp Amthor begründete das mit der Entwicklung auf europäischer Ebene: EU-Ratspräsident António Costa hat die Entscheidung über den mehrjährigen EU-Haushalt 2028 bis 2034 auf Bitte des geschäftsführenden spanischen Regierungschefs Pedro Sánchez von der Tagesordnung des Dezember-Gipfels genommen. Ein Sondergipfel zum EU-Budget ist für Ende Januar geplant. Regierungssprecher Stefan Kornelius sagte, die Erklärung sei nur verschoben und werde in der zweiten Januarhälfte nachgeholt. Grünen-Fraktionschefin Katharina Dröge sagte, die Absage zeige, dass Merz 'offenbar völlig ratlos und sprachlos' sei; die Grünen verlangen, dass sich der Kanzler noch vor Weihnachten den Fragen der Abgeordneten stellt.",
-      "quelle": "dpa",
-      "datum_artikel": "2026-12-14",
-      "land": "Deutschland"
+      "titel": "Repräsentantenhaus beschließt überarbeitetes Gesetz zum College-Sport",
+      "text": "Das US-Repräsentantenhaus hat am Dienstag mit 218 zu 205 Stimmen den Protect College Sports Act verabschiedet, nachdem eine von Präsident Trump unterstützte Senatsfassung in der Vorwoche gescheitert war. Die neue Fassung enthält zusätzlich Beschränkungen für internationale Athleten und für Abfindungen von Trainern. Einige Demokraten stimmten mit der republikanischen Mehrheit. Das Gesetz soll den milliardenschweren Hochschulsport in den USA bundesweit neu regeln. Die Senats-Initiatoren Ted Cruz und Maria Cantwell begrüßten die Fassung; ob der Senat in den verbleibenden Tagen der Sitzungsperiode mit ähnlich breiter Mehrheit zustimmt, ist offen.",
+      "quelle": "Associated Press",
+      "datum_artikel": "2026-12-15",
+      "land": "USA"
     }
   ]
 }
