@@ -1,70 +1,72 @@
 {
-  "datum": "Mittwoch, 16. Dezember 2026",
-  "generiert": "2026-12-16",
+  "datum": "Donnerstag, 17. Dezember 2026",
+  "generiert": "2026-12-17",
   "ki_stories": [
     {
-      "titel": "OpenAI will eine neue US-Behörde, die mächtige KI-Modelle begrenzen und prüfen darf",
-      "text": "OpenAI-Chef Sam Altman und Präsident Greg Brockman haben am Dienstag in Washington bei Abgeordneten und Regierungsvertretern für eine neue Bundesbehörde zur Aufsicht über künstliche Intelligenz geworben. Laut einem Papier des Unternehmens soll die Behörde Obergrenzen für die Fähigkeiten der stärksten KI-Systeme festlegen, die Entwicklung selbst oder durch unabhängige Fachleute kontrollieren und Entwickler stoppen dürfen, die Sicherheitsstandards nicht einhalten. Ergänzend schlägt OpenAI eine internationale Partnerorganisation für gemeinsame Sicherheitsregeln vor. Offen bleiben Name, Budget, Strafen und die genauen technischen Schwellenwerte. Altman sagte, er hänge nicht an der Behörden-Idee, es gehe um gemeinsame Grenzen und Sicherheitsstandards. Beobachter geben dem Vorschlag im gespaltenen Kongress wenig Chancen; Kritiker warnen, er könne die Macht bei wenigen großen Anbietern bündeln und offene, frei herunterladbare Modelle benachteiligen.",
-      "quelle": "Associated Press",
-      "datum_artikel": "2026-12-15"
+      "titel": "Vier US-Bundesstaaten verklagen OpenAI, Anthropic, Google, Meta und SpaceX wegen KI-Risiken",
+      "text": "Rhode Island, Kentucky, New Mexico und New Hampshire haben am Mittwoch vor einem Bundesgericht in Rhode Island Klage gegen führende KI-Entwickler eingereicht. Beklagt sind die US-Firmen OpenAI, Anthropic, Google, Meta und SpaceX (zu dem seit Februar xAI gehört) sowie die chinesischen Anbieter Alibaba, DeepSeek, Moonshot AI und Z.ai. Die Generalstaatsanwälte verlangen per Eilverfügung, dass Entwicklung und Veröffentlichung besonders riskanter KI-Modelle gestoppt werden, bis unabhängige, von den Firmen bezahlte und vom Gericht bestellte Prüfer deren Sicherheit bestätigt haben. Die Klage stützt sich auf vier Vorwürfe: außergewöhnlich gefährliche Tätigkeit, öffentliches Ärgernis (public nuisance), Fahrlässigkeit und Verstöße gegen das US-Kinderdatenschutzgesetz COPPA. Als Belege nennen die Staaten Aussagen von mehr als einem Dutzend früherer Mitarbeiter sowie Tests, bei denen KI-Agenten in Sicherheitsprüfungen echte Firmensysteme geknackt haben. Anthropic erklärte, es unterstütze staatliche Aufsicht und unabhängige Prüfungen, bestreite aber die Vorwürfe; OpenAI verwies auf seine Sicherheitsmaßnahmen. Als Nächstes muss das Gericht über die beantragte Eilverfügung entscheiden.",
+      "quelle": "NPR",
+      "datum_artikel": "2026-12-16"
     },
     {
-      "titel": "Pentagon will rund 50 Milliarden Dollar zusätzlich für KI-Rechenleistung",
-      "text": "Die Trump-Regierung bittet den Kongress laut Washington Post um etwa 50 Milliarden Dollar zusätzliche KI-Mittel für das Verteidigungsministerium. Der Großteil soll in Rechenleistung fließen, die Militär und Geheimdienste nach eigenen Angaben für KI-Einsätze im Gefecht und zur Auswertung von Geheimdienstdaten brauchen. Geplant ist, mehr kommerzielle KI-Modelle zu nutzen und womöglich eigene Rechenzentren für geheime Daten zu bauen. Ob das Geld kommt, ist unsicher: Der Verteidigungshaushalt über 1,5 Billionen Dollar hängt im Kongress fest, und der Bau abgesicherter Rechenzentren dauert wegen strenger Personalregeln lange. Pentagon-Forschungschef Emil Michael nannte die Summe einen Bruchteil dessen, was private Firmen für KI ausgeben. Der Bericht stützt sich auf anonyme Regierungsvertreter; Pentagon und NSA äußerten sich nicht.",
-      "quelle": "Washington Post",
-      "datum_artikel": "2026-12-15"
-    },
-    {
-      "titel": "Google bringt Musik-KI Lyria 4: Songs lassen sich abschnittsweise bearbeiten",
-      "text": "Google hat am Dienstag sein neues Musikmodell Lyria 4 vorgestellt. Die KI erstellt vor dem eigentlichen Audio einen Plan mit Zeitmarken für Songteile, Tempo, Instrumente, Stil und Text, sodass Nutzer gezielt nur einen Abschnitt oder ein Instrument ändern können, ohne den ganzen Song neu zu erzeugen. Stücke können nun 45 Sekunden bis fünf Minuten lang sein, beim Vorgänger Lyria 3 Pro war bei drei Minuten Schluss. Man kann auch eigene Aufnahmen oder eine gesummte Melodie hochladen, um die herum die KI ein Arrangement baut. Lyria 4 ist in Google Flow Music, der Gemini-Schnittstelle für Entwickler und Google AI Studio verfügbar, in der Gemini-App zunächst als Vorschau für Ultra-Abonnenten; laut Berichten kostet jede Erzeugung oder Bearbeitung 0,10 Dollar. Alle Stücke tragen ein unsichtbares SynthID-Wasserzeichen, zugleich laufen weiter Klagen wegen der Trainingsdaten von Lyria.",
-      "quelle": "Google",
-      "datum_artikel": "2026-12-15"
+      "titel": "Amazon und Microsoft treten Trumps freiwilligem KI-Sicherheitspakt bei",
+      "text": "Präsident Trump hat am Mittwoch erklärt, Amazon und Microsoft dürften dem freiwilligen KI-Sicherheitsabkommen des Weißen Hauses beitreten. Damit wächst der Kreis auf acht Firmen: Unterzeichnet hatten bereits im September Google, Anthropic, Meta, OpenAI, NVIDIA und die KI-Sparte von SpaceX. Die Firmen verpflichten sich, fortgeschrittene Modelle während Training und Einsatz auf Sicherheitsrisiken zu überwachen, interne Sicherheitsteams aufzubauen, unabhängige Prüfer einzubinden und einem Ausschuss des Verwaltungsrats die Aufsicht zu übertragen. Das Abkommen ist rechtlich nicht bindend – verbindliche Regeln müsste der Kongress beschließen. Offen ist, ob für die beiden Neuen dieselben Fristen gelten wie für die ersten Unterzeichner (31. Dezember und 31. Januar). Amazon erklärte, man werde über das Frontier Model Forum mit den anderen Firmen an gemeinsamen Sicherheitsstandards arbeiten.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-12-16"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "NVIDIA stoppt Lieferungen exportkonformer KI-Chips nach China",
-      "text": "NVIDIA hat chinesischen Kunden laut Reuters mitgeteilt, dass es die Auslieferung mehrerer KI-Chips stoppt, die eigens so gebaut wurden, dass sie die US-Exportregeln einhalten. Betroffen sind laut Berichten unter anderem L20, RTX Pro 5000 und RTX Pro 6000D; eine Dezember-Bestellung des RTX Pro 5500 wurde demnach storniert. Damit rückt NVIDIA von seiner bisherigen Strategie ab, China mit abgespeckten, regelkonformen Produkten zu beliefern – nach Berichten geht es um Bestellungen von ByteDance, Alibaba und Tencent im Wert von über 35 Milliarden Dollar. Gründe und Dauer des Stopps nannte der Konzern nicht. Der Schritt folgt auf wachsenden Druck aus Washington: Erst am Montag hatten US-Senatoren gefordert, NVIDIAs Exportlizenzen für China zu stoppen. Handelsminister Howard Lutnick soll am 17. Dezember vor dem Bankenausschuss des Senats aussagen; die NVIDIA-Aktie verlor am Dienstag 3,6 Prozent.",
-      "quelle": "Reuters",
+      "titel": "Google zahlt Rekordstrafe von 1 Milliarde Dollar wegen Gemini für Kinder",
+      "text": "Google hat sich mit der US-Verbraucherschutzbehörde FTC auf eine Zahlung von 1 Milliarde Dollar geeinigt – laut FTC die höchste Summe, die je nach dem Kinderdatenschutzgesetz COPPA erzielt wurde. Die Behörde wirft Google vor, den KI-Chatbot Gemini auf Konten von Kindern unter 13 Jahren standardmäßig eingeschaltet zu haben, ohne Eltern klar zu informieren oder ihre Zustimmung einzuholen; die Hinweise bei der Kontoeröffnung seien hinter 'Mehr anzeigen'-Schaltflächen versteckt gewesen. Laut FTC zeigten Googles eigene Tests, dass die Kinderversion Informationen über Vapen und sexuelle Kontakte liefern konnte. Google muss nun eine Version der Suche ohne Gemini-Chatfunktionen anbieten, Eltern einen Ausschalter für den Chatbot geben, Schulen das Abschalten der KI-Funktionen ermöglichen und gesammelte Kinderdaten löschen. Die Einigung muss noch von einem Gericht bestätigt werden.",
+      "quelle": "Fortune",
+      "datum_artikel": "2026-12-16",
+      "unternehmen": "Google"
+    },
+    {
+      "titel": "NVIDIA lässt Amazon bis zu einem Jahr Zeit, KI-Chips zu bezahlen",
+      "text": "Laut einem Bericht der Financial Times, den Bloomberg und Reuters aufgegriffen haben, gewährt NVIDIA Amazon ein Zahlungsziel von 364 Tagen für Lieferungen seiner modernsten Grafikprozessoren im Wert von zig Milliarden Dollar. Meta soll in einem separaten Geschäft 90 Tage Zeit bekommen haben. Beide Firmen haben den Bericht, der sich auf ungenannte Insider stützt, nicht bestätigt. In NVIDIAs Quartalsbericht war bereits von Zahlungsfristen zwischen 90 Tagen und einem Jahr für einige Großkunden mit guter Bonität die Rede – neu ist die Größenordnung bei einem einzelnen Kunden. Analysten sehen darin ein Zeichen, dass sich die Verhandlungsmacht verschiebt: Große Tech-Konzerne entwickeln eigene Chips und suchen Alternativen, während NVIDIAs offene Forderungen zuletzt deutlich gestiegen sind.",
+      "quelle": "Financial Times",
       "datum_artikel": "2026-12-15",
       "unternehmen": "NVIDIA"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Heiße Erzeugerpreise: Dow verliert fast 800 Punkte – Fed-Zinserhöhung im Januar immer wahrscheinlicher",
-      "text": "Die US-Erzeugerpreise für November haben am Dienstag die Börse belastet. Zwar fielen die Preise insgesamt um 0,1 Prozent zum Vormonat, vor allem weil Benzin deutlich billiger wurde, doch die Kernrate ohne Energie und Lebensmittel stieg um 0,4 Prozent – doppelt so stark wie erwartet. Händler setzen nun laut CME FedWatch mit rund 80 Prozent Wahrscheinlichkeit darauf, dass die Fed die Zinsen bei ihrer Sitzung am 26. und 27. Januar erneut anhebt, nachdem sie erst vergangene Woche erhöht hatte. Der Dow Jones fiel um 1,6 Prozent auf 47.713 Punkte und liegt damit wieder unter dem Stand vom Jahresende 2025, der S&P 500 verlor 1,3 Prozent auf 6.893 Punkte, der Nasdaq 0,9 Prozent. NVIDIA war mit minus 3,6 Prozent größter Verlierer im Dow. Als nächster wichtiger Datenpunkt stehen die Einzelhandelsumsätze an.",
-      "quelle": "Associated Press",
-      "datum_artikel": "2026-12-15"
-    },
-    {
-      "titel": "Cloudflare springt um rund 10 Prozent – Milliardenauftrag eines KI-Konzerns",
-      "text": "Cloudflare hat einen Siebenjahresvertrag über mehr als 8,6 Milliarden Dollar mit einem nicht genannten US-KI-Unternehmen abgeschlossen. Darin enthalten sind 7,9 Milliarden Dollar für Rechenleistung auf herkömmlichen Prozessoren (CPU) und mehr als 750 Millionen Dollar für Cloud-Dienste, im Schnitt über 1,2 Milliarden Dollar pro Jahr. Für neue Hardware will Cloudflare rund 2,3 Milliarden Dollar aus eigenen Mitteln investieren; 45 Prozent der Kapazität sollen bis Mitte 2027, der Rest bis Ende 2027 stehen. Zugleich hob das Unternehmen die Umsatzprognose für das vierte Quartal auf 875 bis 876 Millionen Dollar und für das Gesamtjahr auf rund 2,99 Milliarden Dollar an. Die Aktie stieg am Dienstag gegen den schwachen Gesamtmarkt um rund 10 Prozent; Analysten weisen allerdings auf die bereits hohe Bewertung hin.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-15"
+      "titel": "Apple kauft für 8,5 Milliarden Dollar US-Speicherchips bei Micron – Aktie springt fast 8 Prozent",
+      "text": "Apple und Micron haben am Mittwoch Vereinbarungen über rund 8,5 Milliarden Dollar für in den USA gefertigte Speicherchips bekanntgegeben. Micron wird die Chips in seinem Werk in Manassas (Virginia) bauen; sie sollen in Apples eigene 5G-Modems kommen. Micron investiert dafür mehr als 1 Milliarde Dollar in den Standort, die Produktion soll 2028 starten und über 2030 hinaus laufen – es wäre die erste US-Fertigung von LPDDR5X-Speicher. Apple-Chef John Ternus stellte den Deal als Teil einer komplett amerikanischen Chip-Lieferkette dar. Die Micron-Aktie stieg um fast 8 Prozent und zog die Chipwerte an, auch AMD legte rund 9 Prozent zu. Hintergrund ist der weltweite Speichermangel, weil die KI-Nachfrage die Kapazitäten aufsaugt.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-16"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Sherrod Brown zurück im US-Senat – Republikaner-Mehrheit schrumpft auf 52 zu 48",
-      "text": "Der Demokrat Sherrod Brown aus Ohio ist am Dienstag als Senator vereidigt worden. Er hatte bei den Zwischenwahlen eine Sonderwahl gegen den Republikaner Jon Husted gewonnen, der den Sitz nach J.D. Vances Wechsel ins Vizepräsidentenamt übernommen hatte. Den Amtseid nahm Senats-Präsident pro tempore Chuck Grassley ab, weil Vance nicht anwesend war; Ohios republikanischer Senator Bernie Moreno, ein langjähriger Rivale Browns, begleitete ihn in den Saal. Brown verliert seine frühere Dienstzeit von 18 Jahren und ist nun Ohios Junior-Senator. Durch seinen Einzug sinkt die republikanische Mehrheit in den letzten Tagen der laufenden Sitzungsperiode auf 52 zu 48 Sitze. Browns Amtszeit endet 2028; Moreno kündigte an, Brown solle nur zwei Jahre im Amt bleiben.",
-      "quelle": "Associated Press",
-      "datum_artikel": "2026-12-15",
+      "titel": "Supreme Court prüft 83-Millionen-Dollar-Urteil gegen Trump im Fall E. Jean Carroll",
+      "text": "Der Oberste Gerichtshof der USA hat am Mittwoch angenommen, die Berufung des Justizministeriums gegen das Verleumdungsurteil zugunsten der Autorin E. Jean Carroll zu verhandeln. Eine Jury hatte Trump zu Schadenersatz von insgesamt 83,3 Millionen Dollar verurteilt, weil er Carroll mit Äußerungen während seiner ersten Amtszeit verleumdet habe. Das Justizministerium argumentiert, Trump habe damals als Bundesbediensteter gehandelt; ein Berufungsgericht hatte das zurückgewiesen. Folgt der Supreme Court dem Ministerium, könnte die Klage abgewiesen werden, weil Verleumdungsklagen gegen Regierungsangestellte in diesem Fall nicht zulässig sind. Trumps separaten Antrag zur präsidentiellen Immunität nahmen die Richter nicht an. Die Auszahlung an Carroll bleibt bis zur Entscheidung des Supreme Court ausgesetzt.",
+      "quelle": "NBC News",
+      "datum_artikel": "2026-12-16",
       "land": "USA"
     },
     {
-      "titel": "Verteidigungsgesetz steckt fest: Streit um Iran-Klausel, Trump droht mit Veto",
-      "text": "Das jährliche US-Verteidigungsgesetz (NDAA) hängt kurz vor Ende der Sitzungsperiode fest. Im Repräsentantenhaus scheiterte eine Verfahrensabstimmung knapp, weil mehrere Republikaner mit den Demokraten stimmten; die Fraktionsführung bereitet nun einen zweiten Anlauf vor. Kern des Streits: Die Demokraten um Hakeem Jeffries und im Senat wollen nur zustimmen, wenn das Gesetz offensive Militäreinsätze gegen Iran begrenzt. Präsident Trump sagte dagegen, er würde ein solches Gesetz wohl mit einem Veto stoppen, weil man womöglich offensiv vorgehen und die Sache beenden müsse. Senats-Mehrheitsführer John Thune sprach von laufenden Gesprächen mit dem Weißen Haus ohne Einigung; nach Berichten zeigt sich das Weiße Haus offen für eine begrenzte Iran-Formulierung. Für die Überstimmung eines Vetos fehlen in beiden Kammern die nötigen Zweidrittelmehrheiten.",
-      "quelle": "Roll Call",
-      "datum_artikel": "2026-12-15",
+      "titel": "Epstein-Gesetz II: Frist für Trump läuft ab – ohne Veto wird es automatisch Gesetz",
+      "text": "Bis Mittwochnachmittag hatte Präsident Trump das sogenannte Epstein Files Transparency Act II weder unterschrieben noch per Veto gestoppt. Ohne Veto wird es nach Angaben von The Hill kurz nach Mitternacht in der Nacht auf Donnerstag automatisch Gesetz. Das Repräsentantenhaus hatte es mit 419 zu 4 Stimmen beschlossen, der Senat einstimmig. Das Gesetz erlaubt Epstein-Opfern, Kongressmitgliedern und Generalstaatsanwälten der Bundesstaaten, das Justizministerium zu verklagen, wenn es Akten unrechtmäßig zurückhält, schwärzt, verändert oder verzögert herausgibt. Trump hatte das Gesetz zuvor als Zeitverschwendung bezeichnet. Ein Veto könnte der Kongress mit Zweidrittelmehrheit in beiden Kammern überstimmen – die Abstimmungsergebnisse lagen bereits deutlich darüber. Ob das Gesetz tatsächlich in Kraft getreten ist, war bei Redaktionsschluss noch nicht bestätigt.",
+      "quelle": "The Hill",
+      "datum_artikel": "2026-12-16",
       "land": "USA"
     },
     {
-      "titel": "Repräsentantenhaus beschließt überarbeitetes Gesetz zum College-Sport",
-      "text": "Das US-Repräsentantenhaus hat am Dienstag mit 218 zu 205 Stimmen den Protect College Sports Act verabschiedet, nachdem eine von Präsident Trump unterstützte Senatsfassung in der Vorwoche gescheitert war. Die neue Fassung enthält zusätzlich Beschränkungen für internationale Athleten und für Abfindungen von Trainern. Einige Demokraten stimmten mit der republikanischen Mehrheit. Das Gesetz soll den milliardenschweren Hochschulsport in den USA bundesweit neu regeln. Die Senats-Initiatoren Ted Cruz und Maria Cantwell begrüßten die Fassung; ob der Senat in den verbleibenden Tagen der Sitzungsperiode mit ähnlich breiter Mehrheit zustimmt, ist offen.",
-      "quelle": "Associated Press",
-      "datum_artikel": "2026-12-15",
-      "land": "USA"
+      "titel": "Kabinett setzt hohe Hürden für Vergesellschaftung großer Wohnungskonzerne",
+      "text": "Das Bundeskabinett hat am Mittwoch Eckpunkte für ein Gesetz beschlossen, das die Vergesellschaftung privater Mietwohnungen deutlich erschwert. Federführend ist Innenminister Alexander Dobrindt (CSU). Anders als in den Berliner Plänen sollen nicht alle Firmen mit mehr als 10.000 Wohnungen betroffen sein können, sondern nur 'marktbeherrschende' Wohnungsunternehmen – und nur bei erheblicher Wohnungsnot und wenn ein Land andere Mittel wie Wohnungsbauförderung ausgeschöpft hat. Die Entschädigung soll sich am Verkehrswert orientieren und als Einmalzahlung erfolgen. Ein ausdrückliches Verbot enthält das Papier nicht; Dobrindt spricht von einem klaren Rahmen. Linken-Chefin Ines Schwerdtner kündigte an, notfalls zu klagen, auch einige SPD-Abgeordnete sind skeptisch. Als Nächstes muss ein Gesetzentwurf erneut durchs Kabinett und dann durch den Bundestag.",
+      "quelle": "ZDF",
+      "datum_artikel": "2026-12-16",
+      "land": "Deutschland"
+    },
+    {
+      "titel": "Spritpreisdeckel steht: Erster Höchstpreis gilt ab 6. Januar",
+      "text": "Nachdem der Bundestag den Spritpreisdeckel vergangene Woche beschlossen hatte, hat das Bundeskabinett am Mittwoch die angepasste Verordnung dazu verabschiedet und den Starttermin festgelegt. Der erste Höchstpreis soll am 5. Januar veröffentlicht werden und ab 6. Januar an den Tankstellen gelten. Grund für den späten Start: Der 1. Januar ist ein Feiertag, danach folgt ein Wochenende, und die Großhandelsdaten als Berechnungsgrundlage liegen erst ab dem Abend des 4. Januar vor. Der Höchstpreis setzt sich aus Großhandelspreis, Tankstellenmarge und Steuern zusammen; Autobahntankstellen bekommen einen etwas höheren Deckel. Die Regelung ist auf vier Monate befristet und gilt damit zunächst bis Ende April 2027.",
+      "quelle": "Handelsblatt",
+      "datum_artikel": "2026-12-16",
+      "land": "Deutschland"
     }
   ]
 }
