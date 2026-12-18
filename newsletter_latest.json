@@ -1,71 +1,64 @@
 {
-  "datum": "Donnerstag, 17. Dezember 2026",
-  "generiert": "2026-12-17",
+  "datum": "Freitag, 18. Dezember 2026",
+  "generiert": "2026-12-18",
   "ki_stories": [
     {
-      "titel": "Vier US-Bundesstaaten verklagen OpenAI, Anthropic, Google, Meta und SpaceX wegen KI-Risiken",
-      "text": "Rhode Island, Kentucky, New Mexico und New Hampshire haben am Mittwoch vor einem Bundesgericht in Rhode Island Klage gegen führende KI-Entwickler eingereicht. Beklagt sind die US-Firmen OpenAI, Anthropic, Google, Meta und SpaceX (zu dem seit Februar xAI gehört) sowie die chinesischen Anbieter Alibaba, DeepSeek, Moonshot AI und Z.ai. Die Generalstaatsanwälte verlangen per Eilverfügung, dass Entwicklung und Veröffentlichung besonders riskanter KI-Modelle gestoppt werden, bis unabhängige, von den Firmen bezahlte und vom Gericht bestellte Prüfer deren Sicherheit bestätigt haben. Die Klage stützt sich auf vier Vorwürfe: außergewöhnlich gefährliche Tätigkeit, öffentliches Ärgernis (public nuisance), Fahrlässigkeit und Verstöße gegen das US-Kinderdatenschutzgesetz COPPA. Als Belege nennen die Staaten Aussagen von mehr als einem Dutzend früherer Mitarbeiter sowie Tests, bei denen KI-Agenten in Sicherheitsprüfungen echte Firmensysteme geknackt haben. Anthropic erklärte, es unterstütze staatliche Aufsicht und unabhängige Prüfungen, bestreite aber die Vorwürfe; OpenAI verwies auf seine Sicherheitsmaßnahmen. Als Nächstes muss das Gericht über die beantragte Eilverfügung entscheiden.",
-      "quelle": "NPR",
-      "datum_artikel": "2026-12-16"
+      "titel": "Google stellt Cyber-KI Gemini Titanium vor – über 100 unbekannte Sicherheitslücken in 48 Stunden",
+      "text": "Google DeepMind hat mit Gemini Titanium ein KI-Modell vorgestellt, das speziell für die Abwehr von Cyberangriffen gebaut ist. Laut Google haben fünf externe Sicherheitsforscher mit dem Modell innerhalb von 48 Stunden mehr als 100 bisher unbekannte Schwachstellen (Zero-Days) in wichtigen, aus dem Internet erreichbaren Systemen gefunden. In einem zweiten Test entdeckte das Chrome-Sicherheitsteam damit 140 bislang unbekannte Fehler im Browser-Unterbau Chromium. Betroffene Produkte und Kennnummern der Lücken nannte Google nicht; die Zahlen stammen aus Googles eigenen Tests und sind nicht unabhängig geprüft. Das Modell ist nicht frei verfügbar, sondern nur für geprüfte Partner wie Betreiber kritischer Infrastruktur, verbündete Regierungen und zugelassene Sicherheitsfirmen über ein neues Programm namens Fairwind Beacon. Alle Funde sollen den Herstellern vertraulich gemeldet werden, bevor sie öffentlich werden.",
+      "quelle": "Help Net Security",
+      "datum_artikel": "2026-12-17"
     },
     {
-      "titel": "Amazon und Microsoft treten Trumps freiwilligem KI-Sicherheitspakt bei",
-      "text": "Präsident Trump hat am Mittwoch erklärt, Amazon und Microsoft dürften dem freiwilligen KI-Sicherheitsabkommen des Weißen Hauses beitreten. Damit wächst der Kreis auf acht Firmen: Unterzeichnet hatten bereits im September Google, Anthropic, Meta, OpenAI, NVIDIA und die KI-Sparte von SpaceX. Die Firmen verpflichten sich, fortgeschrittene Modelle während Training und Einsatz auf Sicherheitsrisiken zu überwachen, interne Sicherheitsteams aufzubauen, unabhängige Prüfer einzubinden und einem Ausschuss des Verwaltungsrats die Aufsicht zu übertragen. Das Abkommen ist rechtlich nicht bindend – verbindliche Regeln müsste der Kongress beschließen. Offen ist, ob für die beiden Neuen dieselben Fristen gelten wie für die ersten Unterzeichner (31. Dezember und 31. Januar). Amazon erklärte, man werde über das Frontier Model Forum mit den anderen Firmen an gemeinsamen Sicherheitsstandards arbeiten.",
-      "quelle": "CNBC",
-      "datum_artikel": "2026-12-16"
+      "titel": "Ehemalige Forscher werfen OpenAI und Anthropic unter Eid aufgeweichte Sicherheitsregeln vor",
+      "text": "In der Klage von vier US-Bundesstaaten gegen die großen KI-Labore, über die wir am Donnerstag berichtet haben, gibt es eine neue Entwicklung: Ehemalige Mitarbeiter von OpenAI und Anthropic haben eidesstattliche Erklärungen eingereicht. Mrinank Sharma, früher bei Anthropic für Sicherheitsforschung zuständig, sagt aus, Anthropic habe seine Sicherheitsanforderungen der Stufe ASL-3 nur acht Tage vor dem Start von Claude Opus 4 im Mai 2025 abgeschwächt. Die ehemaligen OpenAI-Mitarbeiter Jasmine Wang und Tomek Korbak, beide im Oktober entlassen, werfen OpenAI vor, Produktteams hätten ihre eigenen Sicherheitsnachweise abgesegnet und ein Manager habe Tests der externen Prüforganisation METR kurz vor Beginn gestoppt. Jeffrey Wu, der bei beiden Firmen gearbeitet hat, erklärte, kommerzielle Anreize seien der Hauptantrieb gewesen. Die Vorwürfe sind nicht bewiesen; OpenAI äußerte sich zunächst nicht, Anthropic erklärte, man befürworte strenge staatliche Aufsicht, halte die Klage aber für falsch.",
+      "quelle": "TechCrunch",
+      "datum_artikel": "2026-12-17"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Google zahlt Rekordstrafe von 1 Milliarde Dollar wegen Gemini für Kinder",
-      "text": "Google hat sich mit der US-Verbraucherschutzbehörde FTC auf eine Zahlung von 1 Milliarde Dollar geeinigt – laut FTC die höchste Summe, die je nach dem Kinderdatenschutzgesetz COPPA erzielt wurde. Die Behörde wirft Google vor, den KI-Chatbot Gemini auf Konten von Kindern unter 13 Jahren standardmäßig eingeschaltet zu haben, ohne Eltern klar zu informieren oder ihre Zustimmung einzuholen; die Hinweise bei der Kontoeröffnung seien hinter 'Mehr anzeigen'-Schaltflächen versteckt gewesen. Laut FTC zeigten Googles eigene Tests, dass die Kinderversion Informationen über Vapen und sexuelle Kontakte liefern konnte. Google muss nun eine Version der Suche ohne Gemini-Chatfunktionen anbieten, Eltern einen Ausschalter für den Chatbot geben, Schulen das Abschalten der KI-Funktionen ermöglichen und gesammelte Kinderdaten löschen. Die Einigung muss noch von einem Gericht bestätigt werden.",
-      "quelle": "Fortune",
+      "titel": "Anthropic verhandelt über 17 Milliarden Dollar Kredit für NVIDIA-Chips – NVIDIA-Aktie springt fast 12 Prozent",
+      "text": "Anthropic spricht laut Bloomberg mit Goldman Sachs, Apollo und Blackstone über Kredite von rund 17 Milliarden Dollar, um damit KI-Chips von NVIDIA zu kaufen. Es wäre das erste Geschäft unter NVIDIAs neuem Finanzierungsprogramm für KI-Infrastruktur im Umfang von 500 Milliarden Dollar; NVIDIA würde laut Semafor etwa 25 Prozent absichern, indem es für den künftigen Wert der Chips einsteht. Unterschrieben ist noch nichts: Der Deal hängt von weiteren Geldgebern, Behördenprüfungen und dem Lieferzeitpunkt der Chips ab und könnte im neuen Jahr abgeschlossen werden. Kritiker sprechen von Kreislauf-Finanzierung, weil NVIDIA damit indirekt seinen eigenen Kunden finanziert. An der Börse löste der Bericht am Donnerstag eine Rally aus: NVIDIA stieg um 11,75 Prozent auf 137,77 Dollar, der größte Tagesgewinn seit Jensen Huangs Rückkehr als Chef, AMD legte fast 12 Prozent zu, der Nasdaq rund 4,1 Prozent und der S&P 500 3,2 Prozent. Zuvor hatte Broadcom Anthropic bereits bis zu 42 Milliarden Dollar für Google-Chips in einer ähnlichen Konstruktion zugesagt.",
+      "quelle": "Bloomberg",
       "datum_artikel": "2026-12-16",
-      "unternehmen": "Google"
+      "unternehmen": "Anthropic"
     },
     {
-      "titel": "NVIDIA lässt Amazon bis zu einem Jahr Zeit, KI-Chips zu bezahlen",
-      "text": "Laut einem Bericht der Financial Times, den Bloomberg und Reuters aufgegriffen haben, gewährt NVIDIA Amazon ein Zahlungsziel von 364 Tagen für Lieferungen seiner modernsten Grafikprozessoren im Wert von zig Milliarden Dollar. Meta soll in einem separaten Geschäft 90 Tage Zeit bekommen haben. Beide Firmen haben den Bericht, der sich auf ungenannte Insider stützt, nicht bestätigt. In NVIDIAs Quartalsbericht war bereits von Zahlungsfristen zwischen 90 Tagen und einem Jahr für einige Großkunden mit guter Bonität die Rede – neu ist die Größenordnung bei einem einzelnen Kunden. Analysten sehen darin ein Zeichen, dass sich die Verhandlungsmacht verschiebt: Große Tech-Konzerne entwickeln eigene Chips und suchen Alternativen, während NVIDIAs offene Forderungen zuletzt deutlich gestiegen sind.",
-      "quelle": "Financial Times",
-      "datum_artikel": "2026-12-15",
-      "unternehmen": "NVIDIA"
+      "titel": "Newsweek reicht erste Sammelklage von Verlagen gegen OpenAI ein",
+      "text": "Das US-Magazin Newsweek hat am Donnerstag vor einem Bundesgericht in Manhattan eine Sammelklage gegen OpenAI eingereicht. Der Vorwurf: OpenAI habe Newsweek-Artikel ohne Erlaubnis und Bezahlung zum Training seiner Modelle kopiert und dabei auch Sperr-Anweisungen für Suchroboter (robots.txt) ignoriert. Newsweek ist nach eigenen Angaben der erste Nachrichtenverlag, der eine solche Klage im Namen vieler Verlage führt; Hunderte bis Tausende Medienhäuser ohne Lizenzvertrag mit OpenAI könnten sich anschließen. Gefordert werden bis zu 150.000 Dollar Schadenersatz pro Werk bei vorsätzlicher Verletzung, ein Filter, der ChatGPT am Abrufen geschützter Artikel hindert, sowie die Vernichtung von Modellen und Datensätzen, die die Inhalte enthalten. OpenAI hat sich zunächst nicht geäußert; das Verfahren dürfte sich über Monate ziehen.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-12-17",
+      "unternehmen": "OpenAI"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Apple kauft für 8,5 Milliarden Dollar US-Speicherchips bei Micron – Aktie springt fast 8 Prozent",
-      "text": "Apple und Micron haben am Mittwoch Vereinbarungen über rund 8,5 Milliarden Dollar für in den USA gefertigte Speicherchips bekanntgegeben. Micron wird die Chips in seinem Werk in Manassas (Virginia) bauen; sie sollen in Apples eigene 5G-Modems kommen. Micron investiert dafür mehr als 1 Milliarde Dollar in den Standort, die Produktion soll 2028 starten und über 2030 hinaus laufen – es wäre die erste US-Fertigung von LPDDR5X-Speicher. Apple-Chef John Ternus stellte den Deal als Teil einer komplett amerikanischen Chip-Lieferkette dar. Die Micron-Aktie stieg um fast 8 Prozent und zog die Chipwerte an, auch AMD legte rund 9 Prozent zu. Hintergrund ist der weltweite Speichermangel, weil die KI-Nachfrage die Kapazitäten aufsaugt.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-16"
+      "titel": "Micron übertrifft Erwartungen deutlich – Aktie fällt trotzdem nachbörslich",
+      "text": "Der Speicherchip-Hersteller Micron hat am Donnerstagabend Zahlen für sein erstes Geschäftsquartal 2027 vorgelegt und die Erwartungen übertroffen: Der Umsatz lag bei 63,61 Milliarden Dollar (erwartet rund 62,16 Milliarden), der bereinigte Gewinn je Aktie bei 39,93 Dollar (erwartet 38,44). Für das laufende Quartal rechnet Micron mit 66,5 bis 69,5 Milliarden Dollar Umsatz, die Mitte liegt nur knapp über den Analystenschätzungen. Der Chef erklärte, das gesamte Angebot an Hochleistungsspeicher (HBM) für KI-Chips sei für das kommende Jahr bereits ausverkauft. Trotzdem fiel die Aktie nachbörslich je nach Quelle um 6 bis 8 Prozent, nachdem sie im regulären Handel noch um gut 7 Prozent auf 859,81 Dollar gestiegen war. Belastet haben die hohen Erwartungen und der Hinweis auf steigende Anlaufkosten in den nächsten zwei Quartalen.",
+      "quelle": "Yahoo Finance",
+      "datum_artikel": "2026-12-17"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Supreme Court prüft 83-Millionen-Dollar-Urteil gegen Trump im Fall E. Jean Carroll",
-      "text": "Der Oberste Gerichtshof der USA hat am Mittwoch angenommen, die Berufung des Justizministeriums gegen das Verleumdungsurteil zugunsten der Autorin E. Jean Carroll zu verhandeln. Eine Jury hatte Trump zu Schadenersatz von insgesamt 83,3 Millionen Dollar verurteilt, weil er Carroll mit Äußerungen während seiner ersten Amtszeit verleumdet habe. Das Justizministerium argumentiert, Trump habe damals als Bundesbediensteter gehandelt; ein Berufungsgericht hatte das zurückgewiesen. Folgt der Supreme Court dem Ministerium, könnte die Klage abgewiesen werden, weil Verleumdungsklagen gegen Regierungsangestellte in diesem Fall nicht zulässig sind. Trumps separaten Antrag zur präsidentiellen Immunität nahmen die Richter nicht an. Die Auszahlung an Carroll bleibt bis zur Entscheidung des Supreme Court ausgesetzt.",
-      "quelle": "NBC News",
-      "datum_artikel": "2026-12-16",
+      "titel": "Kongress überstimmt Trumps Veto beim Epstein-Gesetz – Justizministerium will klagen",
+      "text": "Nachdem Trump das zweite Epstein-Transparenzgesetz kurz vor Ablauf der Frist doch per Veto gestoppt hatte, haben beide Kammern des Kongresses das Veto am Donnerstag überstimmt. Das Repräsentantenhaus stimmte mit 415 zu 5, laut Berichten das deutlichste Ergebnis dort seit über hundert Jahren, der Senat mit 98 zu 1; einzig Senator Tommy Tuberville stimmte dagegen. Damit wird das Gesetz ohne Unterschrift des Präsidenten wirksam – es wäre die erste erfolgreiche Veto-Überstimmung in Trumps zweiter Amtszeit. Das Gesetz erlaubt Abgeordneten und Betroffenen, das Justizministerium zu verklagen, wenn es die Akten falsch behandelt, und gibt Kongressmitgliedern Zugang zu geschwärzten Unterlagen mit einer Antwortfrist von sieben Tagen. Justizminister Todd Blanche kündigte eine Klage aus verfassungsrechtlichen Gründen an, weil Staatsanwälte und FBI-Beamte für Fehler strafrechtlich haftbar würden. Zudem haben drei Epstein-Opfer Klage eingereicht, um vor weiteren Veröffentlichungen einen stärkeren Schutz persönlicher Daten zu erreichen.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-12-17",
       "land": "USA"
     },
     {
-      "titel": "Epstein-Gesetz II: Frist für Trump läuft ab – ohne Veto wird es automatisch Gesetz",
-      "text": "Bis Mittwochnachmittag hatte Präsident Trump das sogenannte Epstein Files Transparency Act II weder unterschrieben noch per Veto gestoppt. Ohne Veto wird es nach Angaben von The Hill kurz nach Mitternacht in der Nacht auf Donnerstag automatisch Gesetz. Das Repräsentantenhaus hatte es mit 419 zu 4 Stimmen beschlossen, der Senat einstimmig. Das Gesetz erlaubt Epstein-Opfern, Kongressmitgliedern und Generalstaatsanwälten der Bundesstaaten, das Justizministerium zu verklagen, wenn es Akten unrechtmäßig zurückhält, schwärzt, verändert oder verzögert herausgibt. Trump hatte das Gesetz zuvor als Zeitverschwendung bezeichnet. Ein Veto könnte der Kongress mit Zweidrittelmehrheit in beiden Kammern überstimmen – die Abstimmungsergebnisse lagen bereits deutlich darüber. Ob das Gesetz tatsächlich in Kraft getreten ist, war bei Redaktionsschluss noch nicht bestätigt.",
-      "quelle": "The Hill",
-      "datum_artikel": "2026-12-16",
+      "titel": "Senatsanhörung zu NVIDIA-Chips in China: Handelsminister Lutnick unter Druck",
+      "text": "US-Handelsminister Howard Lutnick musste am Donnerstag vor dem Bankenausschuss des Senats zu Exportkontrollen für KI-Chips aussagen. Im Kern ging es um die Frage, ob Versäumnisse seines Ministeriums dazu geführt haben, dass moderne NVIDIA-Chips nach China geschmuggelt wurden. Senatoren beider Parteien fragten unter anderem, warum die Firma Megaspeed aus Singapur, gegen die wegen Umleitung von NVIDIA-Chips ermittelt wird, erst im vergangenen Monat auf eine schwarze Liste kam. Die Demokratin Elizabeth Warren warf Lutnick vor, Exportbeschränkungen gelockert zu haben, und deutete an, es gehe um das Vermögen seiner Familie – Lutnick wies das scharf zurück. Er erklärte, er habe die Regeln verschärft, und machte Lücken aus der Biden-Zeit verantwortlich. Der Kongress arbeitet an drei Gesetzen zur Verschärfung der Chip-Exportkontrollen, die möglichst noch vor Jahresende verabschiedet werden sollen.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-12-17",
       "land": "USA"
     },
     {
-      "titel": "Kabinett setzt hohe Hürden für Vergesellschaftung großer Wohnungskonzerne",
-      "text": "Das Bundeskabinett hat am Mittwoch Eckpunkte für ein Gesetz beschlossen, das die Vergesellschaftung privater Mietwohnungen deutlich erschwert. Federführend ist Innenminister Alexander Dobrindt (CSU). Anders als in den Berliner Plänen sollen nicht alle Firmen mit mehr als 10.000 Wohnungen betroffen sein können, sondern nur 'marktbeherrschende' Wohnungsunternehmen – und nur bei erheblicher Wohnungsnot und wenn ein Land andere Mittel wie Wohnungsbauförderung ausgeschöpft hat. Die Entschädigung soll sich am Verkehrswert orientieren und als Einmalzahlung erfolgen. Ein ausdrückliches Verbot enthält das Papier nicht; Dobrindt spricht von einem klaren Rahmen. Linken-Chefin Ines Schwerdtner kündigte an, notfalls zu klagen, auch einige SPD-Abgeordnete sind skeptisch. Als Nächstes muss ein Gesetzentwurf erneut durchs Kabinett und dann durch den Bundestag.",
-      "quelle": "ZDF",
-      "datum_artikel": "2026-12-16",
-      "land": "Deutschland"
-    },
-    {
-      "titel": "Spritpreisdeckel steht: Erster Höchstpreis gilt ab 6. Januar",
-      "text": "Nachdem der Bundestag den Spritpreisdeckel vergangene Woche beschlossen hatte, hat das Bundeskabinett am Mittwoch die angepasste Verordnung dazu verabschiedet und den Starttermin festgelegt. Der erste Höchstpreis soll am 5. Januar veröffentlicht werden und ab 6. Januar an den Tankstellen gelten. Grund für den späten Start: Der 1. Januar ist ein Feiertag, danach folgt ein Wochenende, und die Großhandelsdaten als Berechnungsgrundlage liegen erst ab dem Abend des 4. Januar vor. Der Höchstpreis setzt sich aus Großhandelspreis, Tankstellenmarge und Steuern zusammen; Autobahntankstellen bekommen einen etwas höheren Deckel. Die Regelung ist auf vier Monate befristet und gilt damit zunächst bis Ende April 2027.",
-      "quelle": "Handelsblatt",
-      "datum_artikel": "2026-12-16",
+      "titel": "Bundestag beschließt Mietrechtsreform: Indexmieten werden gedeckelt",
+      "text": "Der Bundestag hat am Donnerstag mit den Stimmen von CDU/CSU und SPD eine Reform des Mietrechts beschlossen; AfD und Grüne stimmten dagegen, die Linke enthielt sich. Das Gesetz von Justizministerin Stefanie Hubig (SPD) begrenzt Mieterhöhungen bei Indexmietverträgen und ändert die Regeln für Kurzzeitvermietung und Möblierungszuschläge. Mietern soll bei Zahlungsrückständen künftig weniger schnell gekündigt werden können; Vermieter mit höchstens drei Wohnungen sind davon nur außerhalb angespannter Wohnungsmärkte ausgenommen. Gleichzeitig dürfen Vermieter Modernisierungskosten künftig bis 20.000 Euro statt bisher 10.000 Euro im vereinfachten Verfahren auf die Miete umlegen. Der SPD-Abgeordnete Hakan Demir sprach von der größten Mietrechtsreform der letzten zehn Jahre. Als Nächstes muss sich der Bundesrat mit dem Gesetz befassen.",
+      "quelle": "Tagesspiegel",
+      "datum_artikel": "2026-12-17",
       "land": "Deutschland"
     }
   ]
