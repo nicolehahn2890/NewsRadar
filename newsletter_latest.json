@@ -1,65 +1,77 @@
 {
-  "datum": "Freitag, 18. Dezember 2026",
-  "generiert": "2026-12-18",
+  "datum": "Samstag, 19. Dezember 2026",
+  "generiert": "2026-12-19",
   "ki_stories": [
     {
-      "titel": "Google stellt Cyber-KI Gemini Titanium vor – über 100 unbekannte Sicherheitslücken in 48 Stunden",
-      "text": "Google DeepMind hat mit Gemini Titanium ein KI-Modell vorgestellt, das speziell für die Abwehr von Cyberangriffen gebaut ist. Laut Google haben fünf externe Sicherheitsforscher mit dem Modell innerhalb von 48 Stunden mehr als 100 bisher unbekannte Schwachstellen (Zero-Days) in wichtigen, aus dem Internet erreichbaren Systemen gefunden. In einem zweiten Test entdeckte das Chrome-Sicherheitsteam damit 140 bislang unbekannte Fehler im Browser-Unterbau Chromium. Betroffene Produkte und Kennnummern der Lücken nannte Google nicht; die Zahlen stammen aus Googles eigenen Tests und sind nicht unabhängig geprüft. Das Modell ist nicht frei verfügbar, sondern nur für geprüfte Partner wie Betreiber kritischer Infrastruktur, verbündete Regierungen und zugelassene Sicherheitsfirmen über ein neues Programm namens Fairwind Beacon. Alle Funde sollen den Herstellern vertraulich gemeldet werden, bevor sie öffentlich werden.",
-      "quelle": "Help Net Security",
-      "datum_artikel": "2026-12-17"
+      "titel": "Google bringt Gemini Helium: Programmieraufgaben sollen bis zu 30 Prozent günstiger werden",
+      "text": "Google hat am Freitag das KI-Modell Gemini Helium veröffentlicht. Es ersetzt das erst rund einen Monat alte Gemini Hydrogen in der Gemini-App, in der Google-Suche, in Workspace und in den Entwicklerwerkzeugen. Laut Google erreicht Helium in der Standardeinstellung die Leistung des Vorgängers, braucht dafür aber rund 40 Prozent weniger Ausgabe-Text (Tokens) und ist bei aufwendigen Aufgaben bis zu doppelt so schnell. Bei Programmieraufgaben sollen die Kosten dadurch um 20 bis 30 Prozent sinken. Der Listenpreis bleibt gleich: 1,50 Dollar pro Million Eingabe-Tokens und 7,50 Dollar pro Million Ausgabe-Tokens – die Ersparnis entsteht allein durch die effizientere Arbeitsweise. Die Zahlen stammen aus Googles eigenen Tests; unabhängige Vergleichsmessungen stehen noch aus.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-12-18"
     },
     {
-      "titel": "Ehemalige Forscher werfen OpenAI und Anthropic unter Eid aufgeweichte Sicherheitsregeln vor",
-      "text": "In der Klage von vier US-Bundesstaaten gegen die großen KI-Labore, über die wir am Donnerstag berichtet haben, gibt es eine neue Entwicklung: Ehemalige Mitarbeiter von OpenAI und Anthropic haben eidesstattliche Erklärungen eingereicht. Mrinank Sharma, früher bei Anthropic für Sicherheitsforschung zuständig, sagt aus, Anthropic habe seine Sicherheitsanforderungen der Stufe ASL-3 nur acht Tage vor dem Start von Claude Opus 4 im Mai 2025 abgeschwächt. Die ehemaligen OpenAI-Mitarbeiter Jasmine Wang und Tomek Korbak, beide im Oktober entlassen, werfen OpenAI vor, Produktteams hätten ihre eigenen Sicherheitsnachweise abgesegnet und ein Manager habe Tests der externen Prüforganisation METR kurz vor Beginn gestoppt. Jeffrey Wu, der bei beiden Firmen gearbeitet hat, erklärte, kommerzielle Anreize seien der Hauptantrieb gewesen. Die Vorwürfe sind nicht bewiesen; OpenAI äußerte sich zunächst nicht, Anthropic erklärte, man befürworte strenge staatliche Aufsicht, halte die Klage aber für falsch.",
+      "titel": "ChatGPT kann jetzt per Live-Video sehen: OpenAI startet Sprachmodell GPT-Live-1.2",
+      "text": "OpenAI hat eine neue Version seines Sprachmodells für ChatGPT veröffentlicht, GPT-Live-1.2. Neu ist, dass das Modell auch Video versteht: Nutzer können während eines Sprachgesprächs die Handykamera auf Dinge richten und Fragen dazu stellen oder ihren Bildschirm teilen. Die im Juli eingeführte erste GPT-Live-Version konnte das noch nicht – wer Kamera oder Bildschirmfreigabe nutzen wollte, musste bisher auf den älteren Sprachmodus ausweichen. GPT-Live-1.2 ist ab sofort das Standardmodell im Sprachmodus für zahlende Kunden der Tarife Plus, Pro, Business und Enterprise und steht auch Entwicklern über die Programmierschnittstelle zur Verfügung. Damit zieht OpenAI bei Echtzeit-Assistenten nach, die gleichzeitig hören, sprechen und sehen können.",
       "quelle": "TechCrunch",
-      "datum_artikel": "2026-12-17"
+      "datum_artikel": "2026-12-18"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Anthropic verhandelt über 17 Milliarden Dollar Kredit für NVIDIA-Chips – NVIDIA-Aktie springt fast 12 Prozent",
-      "text": "Anthropic spricht laut Bloomberg mit Goldman Sachs, Apollo und Blackstone über Kredite von rund 17 Milliarden Dollar, um damit KI-Chips von NVIDIA zu kaufen. Es wäre das erste Geschäft unter NVIDIAs neuem Finanzierungsprogramm für KI-Infrastruktur im Umfang von 500 Milliarden Dollar; NVIDIA würde laut Semafor etwa 25 Prozent absichern, indem es für den künftigen Wert der Chips einsteht. Unterschrieben ist noch nichts: Der Deal hängt von weiteren Geldgebern, Behördenprüfungen und dem Lieferzeitpunkt der Chips ab und könnte im neuen Jahr abgeschlossen werden. Kritiker sprechen von Kreislauf-Finanzierung, weil NVIDIA damit indirekt seinen eigenen Kunden finanziert. An der Börse löste der Bericht am Donnerstag eine Rally aus: NVIDIA stieg um 11,75 Prozent auf 137,77 Dollar, der größte Tagesgewinn seit Jensen Huangs Rückkehr als Chef, AMD legte fast 12 Prozent zu, der Nasdaq rund 4,1 Prozent und der S&P 500 3,2 Prozent. Zuvor hatte Broadcom Anthropic bereits bis zu 42 Milliarden Dollar für Google-Chips in einer ähnlichen Konstruktion zugesagt.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-16",
+      "titel": "Anthropic-Aktie springt um rund 12 Prozent – Börsenwert erstmals über 2 Billionen Dollar",
+      "text": "Die Anthropic-Aktie (ANT) ist am Freitag um rund 12 Prozent auf ein Rekordhoch von etwa 155 Dollar gestiegen. Damit kletterte der Börsenwert erstmals über 2 Billionen Dollar; an einem einzigen Tag kamen rund 235 Milliarden Dollar hinzu. Anthropic liegt damit vor Meta und Broadcom. Auslöser ist die Aufnahme in den Nasdaq-100, die am Montag, 21. Dezember, wirksam wird: Indexfonds müssen die Aktie dann kaufen, Schätzungen reichen von 12,7 bis 18,7 Milliarden Dollar an Kaufvolumen. Gegenüber dem bisherigen Stand neu ist der Kurssprung selbst – die Aufnahme war bereits Anfang Dezember angekündigt worden. Analysten warnen, dass weitere Freigaben von Aktien früher Investoren das Angebot erhöhen und den Kurs belasten könnten.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-12-18",
       "unternehmen": "Anthropic"
-    },
-    {
-      "titel": "Newsweek reicht erste Sammelklage von Verlagen gegen OpenAI ein",
-      "text": "Das US-Magazin Newsweek hat am Donnerstag vor einem Bundesgericht in Manhattan eine Sammelklage gegen OpenAI eingereicht. Der Vorwurf: OpenAI habe Newsweek-Artikel ohne Erlaubnis und Bezahlung zum Training seiner Modelle kopiert und dabei auch Sperr-Anweisungen für Suchroboter (robots.txt) ignoriert. Newsweek ist nach eigenen Angaben der erste Nachrichtenverlag, der eine solche Klage im Namen vieler Verlage führt; Hunderte bis Tausende Medienhäuser ohne Lizenzvertrag mit OpenAI könnten sich anschließen. Gefordert werden bis zu 150.000 Dollar Schadenersatz pro Werk bei vorsätzlicher Verletzung, ein Filter, der ChatGPT am Abrufen geschützter Artikel hindert, sowie die Vernichtung von Modellen und Datensätzen, die die Inhalte enthalten. OpenAI hat sich zunächst nicht geäußert; das Verfahren dürfte sich über Monate ziehen.",
-      "quelle": "Washington Post",
-      "datum_artikel": "2026-12-17",
-      "unternehmen": "OpenAI"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Micron übertrifft Erwartungen deutlich – Aktie fällt trotzdem nachbörslich",
-      "text": "Der Speicherchip-Hersteller Micron hat am Donnerstagabend Zahlen für sein erstes Geschäftsquartal 2027 vorgelegt und die Erwartungen übertroffen: Der Umsatz lag bei 63,61 Milliarden Dollar (erwartet rund 62,16 Milliarden), der bereinigte Gewinn je Aktie bei 39,93 Dollar (erwartet 38,44). Für das laufende Quartal rechnet Micron mit 66,5 bis 69,5 Milliarden Dollar Umsatz, die Mitte liegt nur knapp über den Analystenschätzungen. Der Chef erklärte, das gesamte Angebot an Hochleistungsspeicher (HBM) für KI-Chips sei für das kommende Jahr bereits ausverkauft. Trotzdem fiel die Aktie nachbörslich je nach Quelle um 6 bis 8 Prozent, nachdem sie im regulären Handel noch um gut 7 Prozent auf 859,81 Dollar gestiegen war. Belastet haben die hohen Erwartungen und der Hinweis auf steigende Anlaufkosten in den nächsten zwei Quartalen.",
-      "quelle": "Yahoo Finance",
-      "datum_artikel": "2026-12-17"
+      "titel": "Japans Notenbank erhöht Leitzins auf 1,5 Prozent – höchster Stand seit 31 Jahren",
+      "text": "Die Bank of Japan hat ihren Leitzins am Freitag um 0,25 Prozentpunkte auf 1,5 Prozent angehoben – so hoch wie seit 1995 nicht mehr. Die Entscheidung fiel mit 7 zu 2 Stimmen; zwei Ratsmitglieder wollten den Zins unverändert lassen. Die Notenbank kündigte an, die Zinsen weiter zu erhöhen, und warnte, ein schwächerer Yen könne die Preise vor allem für langlebige Konsumgüter treiben. Der Schritt war weitgehend erwartet worden: Der Nikkei-Index stieg um gut 1 Prozent, der Yen blieb bei rund 161 je Dollar kaum verändert. Weil der US-Leitzins mit 4,00 bis 4,25 Prozent deutlich höher liegt, bleibt der Yen anfällig für weitere Schwäche. Der neue Zins gilt ab 21. Dezember.",
+      "quelle": "UPI",
+      "datum_artikel": "2026-12-18"
+    },
+    {
+      "titel": "Nike: Umsatz bricht um 11 Prozent ein, China-Geschäft minus 29 Prozent – Aktie fällt deutlich",
+      "text": "Der Sportartikelkonzern Nike hat im zweiten Geschäftsquartal (bis Ende November) einen Umsatzrückgang um 11 Prozent auf 11,02 Milliarden Dollar gemeldet und die Erwartungen der Analysten knapp verfehlt. Besonders schwach war Großchina mit einem Minus von 29 Prozent auf 1,01 Milliarden Dollar; der Verkauf an Händler dort brach um 39 Prozent ein. Auch Nordamerika (minus 8 Prozent) und Europa (minus 12 Prozent) schrumpften. Der Gewinn sank um 31 Prozent auf 543 Millionen Dollar, auch wegen einer Steuerbelastung im Zusammenhang mit China. Nike bestätigte die Jahresprognose eines Umsatzrückgangs im hohen einstelligen Prozentbereich. Die Aktie verlor am Freitag rund 6,6 Prozent.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-12-18"
+    },
+    {
+      "titel": "Carnival: Rekordbuchungen und 33 Prozent mehr Dividende – Kreuzfahrt-Aktien steigen kräftig",
+      "text": "Der weltgrößte Kreuzfahrtkonzern Carnival hat im vierten Quartal einen Rekordumsatz von 6,46 Milliarden Dollar erzielt und die Dividende um 33 Prozent auf 0,20 Dollar je Aktie erhöht. Die Anzahlungen der Kunden stiegen auf den Rekordwert von 7,7 Milliarden Dollar; fast zwei Drittel der Kapazität für 2027 sind bereits gebucht, zu historisch hohen Preisen. Der Gewinnausblick für 2027 von rund 2,50 Dollar je Aktie lag zwar unter den Analystenerwartungen von 2,58 Dollar. Anleger setzten aber auf die starke Nachfrage: Die Carnival-Aktie stieg um rund 7 Prozent, Konkurrent Norwegian Cruise Line ebenfalls um etwa 7 Prozent.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-12-18"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Kongress überstimmt Trumps Veto beim Epstein-Gesetz – Justizministerium will klagen",
-      "text": "Nachdem Trump das zweite Epstein-Transparenzgesetz kurz vor Ablauf der Frist doch per Veto gestoppt hatte, haben beide Kammern des Kongresses das Veto am Donnerstag überstimmt. Das Repräsentantenhaus stimmte mit 415 zu 5, laut Berichten das deutlichste Ergebnis dort seit über hundert Jahren, der Senat mit 98 zu 1; einzig Senator Tommy Tuberville stimmte dagegen. Damit wird das Gesetz ohne Unterschrift des Präsidenten wirksam – es wäre die erste erfolgreiche Veto-Überstimmung in Trumps zweiter Amtszeit. Das Gesetz erlaubt Abgeordneten und Betroffenen, das Justizministerium zu verklagen, wenn es die Akten falsch behandelt, und gibt Kongressmitgliedern Zugang zu geschwärzten Unterlagen mit einer Antwortfrist von sieben Tagen. Justizminister Todd Blanche kündigte eine Klage aus verfassungsrechtlichen Gründen an, weil Staatsanwälte und FBI-Beamte für Fehler strafrechtlich haftbar würden. Zudem haben drei Epstein-Opfer Klage eingereicht, um vor weiteren Veröffentlichungen einen stärkeren Schutz persönlicher Daten zu erreichen.",
-      "quelle": "Washington Post",
-      "datum_artikel": "2026-12-17",
-      "land": "USA"
-    },
-    {
-      "titel": "Senatsanhörung zu NVIDIA-Chips in China: Handelsminister Lutnick unter Druck",
-      "text": "US-Handelsminister Howard Lutnick musste am Donnerstag vor dem Bankenausschuss des Senats zu Exportkontrollen für KI-Chips aussagen. Im Kern ging es um die Frage, ob Versäumnisse seines Ministeriums dazu geführt haben, dass moderne NVIDIA-Chips nach China geschmuggelt wurden. Senatoren beider Parteien fragten unter anderem, warum die Firma Megaspeed aus Singapur, gegen die wegen Umleitung von NVIDIA-Chips ermittelt wird, erst im vergangenen Monat auf eine schwarze Liste kam. Die Demokratin Elizabeth Warren warf Lutnick vor, Exportbeschränkungen gelockert zu haben, und deutete an, es gehe um das Vermögen seiner Familie – Lutnick wies das scharf zurück. Er erklärte, er habe die Regeln verschärft, und machte Lücken aus der Biden-Zeit verantwortlich. Der Kongress arbeitet an drei Gesetzen zur Verschärfung der Chip-Exportkontrollen, die möglichst noch vor Jahresende verabschiedet werden sollen.",
-      "quelle": "Washington Post",
-      "datum_artikel": "2026-12-17",
-      "land": "USA"
-    },
-    {
-      "titel": "Bundestag beschließt Mietrechtsreform: Indexmieten werden gedeckelt",
-      "text": "Der Bundestag hat am Donnerstag mit den Stimmen von CDU/CSU und SPD eine Reform des Mietrechts beschlossen; AfD und Grüne stimmten dagegen, die Linke enthielt sich. Das Gesetz von Justizministerin Stefanie Hubig (SPD) begrenzt Mieterhöhungen bei Indexmietverträgen und ändert die Regeln für Kurzzeitvermietung und Möblierungszuschläge. Mietern soll bei Zahlungsrückständen künftig weniger schnell gekündigt werden können; Vermieter mit höchstens drei Wohnungen sind davon nur außerhalb angespannter Wohnungsmärkte ausgenommen. Gleichzeitig dürfen Vermieter Modernisierungskosten künftig bis 20.000 Euro statt bisher 10.000 Euro im vereinfachten Verfahren auf die Miete umlegen. Der SPD-Abgeordnete Hakan Demir sprach von der größten Mietrechtsreform der letzten zehn Jahre. Als Nächstes muss sich der Bundesrat mit dem Gesetz befassen.",
-      "quelle": "Tagesspiegel",
-      "datum_artikel": "2026-12-17",
+      "titel": "Bundesrat billigt Haushalt 2027: 556 Milliarden Euro Ausgaben, rund 210 Milliarden neue Schulden",
+      "text": "Der Bundesrat hat am Freitag in seiner letzten Sitzung des Jahres den Bundeshaushalt 2027 gebilligt, ohne den Vermittlungsausschuss anzurufen. Der Etat sieht Ausgaben von rund 556 Milliarden Euro vor. Einschließlich der Sondervermögen plant der Bund rund 210 Milliarden Euro neue Kredite. Am selben Tag passierte auch das Haushaltsbegleitgesetz 2027 die Länderkammer. Bei der ebenfalls beschlossenen Wohngeld-Novelle wurden ursprünglich geplante Leistungskürzungen zur Haushaltssanierung laut Bayerns Bauministerium überwiegend nicht weiterverfolgt. Damit kann der Haushalt wie geplant zum 1. Januar in Kraft treten.",
+      "quelle": "Bundesrat",
+      "datum_artikel": "2026-12-18",
       "land": "Deutschland"
+    },
+    {
+      "titel": "Bundesrat: Mehrheit der Länder will AfD-Verbotsverfahren prüfen lassen",
+      "text": "Der Bundesrat hat am Freitag einen Antrag mehrerer Länder angenommen, der die Prüfung eines AfD-Verbotsverfahrens vorsieht. Zwölf der 16 Länder stimmten zu; federführend war Hamburg. Konkret soll eine Arbeitsgruppe von Bund und Ländern bis November 2027 ergebnisoffen prüfen, welche Chancen ein Parteiverbot hätte und welche anderen Maßnahmen infrage kommen. Ein Verbotsantrag beim Bundesverfassungsgericht ist mit dem Beschluss noch nicht gestellt. Bundesinnenminister Alexander Dobrindt (CSU) steht einem Verbotsverfahren bislang skeptisch gegenüber und will zunächst ein laufendes Verfahren vor dem Verwaltungsgericht Köln abwarten.",
+      "quelle": "LTO",
+      "datum_artikel": "2026-12-18",
+      "land": "Deutschland"
+    },
+    {
+      "titel": "Bundesrat gibt Reform der Geheimdienste frei – neuer unabhängiger Kontrollrat",
+      "text": "Der Bundesrat hat am Freitag die Reform des Rechts der Nachrichtendienste gebilligt, die Bundesinnenminister Dobrindt vorangetrieben hatte. Bundesnachrichtendienst (BND) und Verfassungsschutz erhalten damit neue Befugnisse, unter anderem rechtliche Grundlagen für den Einsatz von künstlicher Intelligenz und den biometrischen Abgleich von Bilddaten. Die bisher auf mehrere Gremien verteilte Kontrolle der Dienste wird in einem unabhängigen Kontrollrat gebündelt. Das Gesetz tritt größtenteils am 31. Dezember 2026 in Kraft. Kritiker sprechen von sehr weitreichenden Überwachungsbefugnissen.",
+      "quelle": "Bundesrat",
+      "datum_artikel": "2026-12-18",
+      "land": "Deutschland"
+    },
+    {
+      "titel": "US-Kongress verabschiedet erstes Agrargesetz seit 2018 – Kürzungen bei Lebensmittelhilfe verschoben",
+      "text": "Nachdem der Senat das Agrargesetz Anfang der Woche auf den Weg gebracht hatte, ist es nun endgültig beschlossen: Der Senat stimmte am Freitag mit 88 zu 9 Stimmen zu, das Repräsentantenhaus hatte bereits mit 376 zu 43 Stimmen zugestimmt. Präsident Trump hat angekündigt, das Gesetz bald zu unterschreiben. Es ist das erste neue Farm Bill seit 2018 und regelt für fünf Jahre Agrarförderung und Ernährungsprogramme im Umfang von rund 1,4 Billionen Dollar. Kernpunkt: Die Bundesstaaten müssen sich erst ab Oktober 2029 statt ab Oktober 2027 mit 5 bis 15 Prozent an den Kosten der Lebensmittelhilfe SNAP beteiligen. Bereits beschlossene strengere Arbeitspflichten, durch die nach Schätzungen fast 6 Millionen Menschen ihre Leistungen verlieren könnten, bleiben bestehen. Zudem erlaubt das Gesetz den ganzjährigen Verkauf von E15-Benzin mit höherem Ethanolanteil.",
+      "quelle": "NPR",
+      "datum_artikel": "2026-12-18",
+      "land": "USA"
     }
   ]
 }
