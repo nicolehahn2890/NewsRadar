@@ -1,77 +1,51 @@
 {
-  "datum": "Samstag, 19. Dezember 2026",
-  "generiert": "2026-12-19",
+  "datum": "Sonntag, 20. Dezember 2026",
+  "generiert": "2026-12-20",
   "ki_stories": [
     {
-      "titel": "Google bringt Gemini Helium: Programmieraufgaben sollen bis zu 30 Prozent günstiger werden",
-      "text": "Google hat am Freitag das KI-Modell Gemini Helium veröffentlicht. Es ersetzt das erst rund einen Monat alte Gemini Hydrogen in der Gemini-App, in der Google-Suche, in Workspace und in den Entwicklerwerkzeugen. Laut Google erreicht Helium in der Standardeinstellung die Leistung des Vorgängers, braucht dafür aber rund 40 Prozent weniger Ausgabe-Text (Tokens) und ist bei aufwendigen Aufgaben bis zu doppelt so schnell. Bei Programmieraufgaben sollen die Kosten dadurch um 20 bis 30 Prozent sinken. Der Listenpreis bleibt gleich: 1,50 Dollar pro Million Eingabe-Tokens und 7,50 Dollar pro Million Ausgabe-Tokens – die Ersparnis entsteht allein durch die effizientere Arbeitsweise. Die Zahlen stammen aus Googles eigenen Tests; unabhängige Vergleichsmessungen stehen noch aus.",
-      "quelle": "CNBC",
+      "titel": "OpenAI-Studie: Eigene Forscher wissen oft nicht, was ihr KI-Agent Codex entschieden hat",
+      "text": "OpenAI hat am Freitag eine interne Studie mit dem Titel 'Staying in the loop' veröffentlicht, die zeigt, wie schwer es Menschen fällt, KI-Agenten bei der Forschungsarbeit zu überwachen. Befragt wurden 94 eigene Forscher mit insgesamt 540 Multiple-Choice-Fragen zu ihren letzten Arbeitssitzungen mit dem Programmier-Agenten Codex. Bei den Entscheidungen, die sie selbst als besonders wichtig einstuften, lagen sie nur in 51 Prozent der Fälle richtig – reines Raten hätte 33 Prozent ergeben. Laut Berichten über die Studie ist die Zahl der Forschungs-Designentscheidungen, die Codex selbst trifft, zwischen April und November um das 16-Fache gestiegen. OpenAI räumt ein, dass die niedrige Widerspruchsquote der Forscher von rund 6 Prozent nicht unbedingt Zustimmung bedeutet, sondern auch heißen kann, dass sie gar nicht mitbekommen haben, was der Agent getan hat. Die Studie dürfte die Debatte über menschliche Kontrolle von immer selbstständigeren KI-Systemen weiter befeuern.",
+      "quelle": "Reuters",
       "datum_artikel": "2026-12-18"
     },
     {
-      "titel": "ChatGPT kann jetzt per Live-Video sehen: OpenAI startet Sprachmodell GPT-Live-1.2",
-      "text": "OpenAI hat eine neue Version seines Sprachmodells für ChatGPT veröffentlicht, GPT-Live-1.2. Neu ist, dass das Modell auch Video versteht: Nutzer können während eines Sprachgesprächs die Handykamera auf Dinge richten und Fragen dazu stellen oder ihren Bildschirm teilen. Die im Juli eingeführte erste GPT-Live-Version konnte das noch nicht – wer Kamera oder Bildschirmfreigabe nutzen wollte, musste bisher auf den älteren Sprachmodus ausweichen. GPT-Live-1.2 ist ab sofort das Standardmodell im Sprachmodus für zahlende Kunden der Tarife Plus, Pro, Business und Enterprise und steht auch Entwicklern über die Programmierschnittstelle zur Verfügung. Damit zieht OpenAI bei Echtzeit-Assistenten nach, die gleichzeitig hören, sprechen und sehen können.",
-      "quelle": "TechCrunch",
+      "titel": "Meta veröffentlicht offenes KI-Modell Muse Glimmer 1.5 – läuft auf einer einzigen Grafikkarte",
+      "text": "Meta hat am 18. Dezember das Modell Muse Glimmer 1.5 vorgestellt, dessen Gewichte frei unter der Apache-2.0-Lizenz verfügbar sind (open-weight). Das Modell hat rund 30 Milliarden Parameter, versteht Text, Bilder und Videos und soll laut Meta auf einer einzelnen High-End-Grafikkarte wie der RTX 4090 oder auf einem Mac mit 32 GB Arbeitsspeicher laufen. Meta positioniert es vor allem für Programmieraufgaben und KI-Agenten, die lokal auf dem eigenen Rechner arbeiten. Das unabhängige Analysehaus Artificial Analysis bewertet es als das stärkste offene Modell unter 40 Milliarden Parametern; die meisten übrigen Benchmark-Werte stammen allerdings von Meta selbst. Zusätzlich hat Meta eine eigene Software zum lokalen Ausführen des Modells (muse-inference) als Open Source freigegeben. In der Modellbeschreibung weist Meta darauf hin, dass sich Sicherheitsfunktionen bei offenen Gewichten durch Nachtrainieren entfernen lassen.",
+      "quelle": "The New Stack",
       "datum_artikel": "2026-12-18"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Anthropic-Aktie springt um rund 12 Prozent – Börsenwert erstmals über 2 Billionen Dollar",
-      "text": "Die Anthropic-Aktie (ANT) ist am Freitag um rund 12 Prozent auf ein Rekordhoch von etwa 155 Dollar gestiegen. Damit kletterte der Börsenwert erstmals über 2 Billionen Dollar; an einem einzigen Tag kamen rund 235 Milliarden Dollar hinzu. Anthropic liegt damit vor Meta und Broadcom. Auslöser ist die Aufnahme in den Nasdaq-100, die am Montag, 21. Dezember, wirksam wird: Indexfonds müssen die Aktie dann kaufen, Schätzungen reichen von 12,7 bis 18,7 Milliarden Dollar an Kaufvolumen. Gegenüber dem bisherigen Stand neu ist der Kurssprung selbst – die Aufnahme war bereits Anfang Dezember angekündigt worden. Analysten warnen, dass weitere Freigaben von Aktien früher Investoren das Angebot erhöhen und den Kurs belasten könnten.",
+      "titel": "NVIDIA verlangt von Cloud-Anbietern, Exportverstöße zu melden und Endkunden zu prüfen",
+      "text": "NVIDIA fordert Cloud-Firmen, die seine KI-Chips weitervermieten (sogenannte Neoclouds), dazu auf, bekannte oder vermutete Verstöße gegen die neuen US-Exportregeln direkt an NVIDIA zu melden. Das geht laut CNBC aus Compliance-Dokumenten hervor, die der Sender einsehen konnte. Außerdem sollen die Anbieter nicht nur ihre direkten Kunden, sondern auch deren Kunden überprüfen und NVIDIA die Prüfprotokolle auf Anfrage vorlegen. Hintergrund sind US-Regeln, die seit November verhindern sollen, dass chinesische Firmen NVIDIA-Rechenleistung über Rechenzentren außerhalb Chinas mieten. Neu gegenüber den bisherigen Berichten über gestoppte China-Lieferungen ist, dass NVIDIA die Kontrollpflicht nun auf seine Kunden abwälzt: Für die Cloud-Anbieter bedeutet das zusätzliche Kosten und rechtliche Risiken für Endkunden, die sie gar nicht direkt kennen.",
       "quelle": "CNBC",
       "datum_artikel": "2026-12-18",
-      "unternehmen": "Anthropic"
+      "unternehmen": "NVIDIA"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Japans Notenbank erhöht Leitzins auf 1,5 Prozent – höchster Stand seit 31 Jahren",
-      "text": "Die Bank of Japan hat ihren Leitzins am Freitag um 0,25 Prozentpunkte auf 1,5 Prozent angehoben – so hoch wie seit 1995 nicht mehr. Die Entscheidung fiel mit 7 zu 2 Stimmen; zwei Ratsmitglieder wollten den Zins unverändert lassen. Die Notenbank kündigte an, die Zinsen weiter zu erhöhen, und warnte, ein schwächerer Yen könne die Preise vor allem für langlebige Konsumgüter treiben. Der Schritt war weitgehend erwartet worden: Der Nikkei-Index stieg um gut 1 Prozent, der Yen blieb bei rund 161 je Dollar kaum verändert. Weil der US-Leitzins mit 4,00 bis 4,25 Prozent deutlich höher liegt, bleibt der Yen anfällig für weitere Schwäche. Der neue Zins gilt ab 21. Dezember.",
-      "quelle": "UPI",
-      "datum_artikel": "2026-12-18"
-    },
-    {
-      "titel": "Nike: Umsatz bricht um 11 Prozent ein, China-Geschäft minus 29 Prozent – Aktie fällt deutlich",
-      "text": "Der Sportartikelkonzern Nike hat im zweiten Geschäftsquartal (bis Ende November) einen Umsatzrückgang um 11 Prozent auf 11,02 Milliarden Dollar gemeldet und die Erwartungen der Analysten knapp verfehlt. Besonders schwach war Großchina mit einem Minus von 29 Prozent auf 1,01 Milliarden Dollar; der Verkauf an Händler dort brach um 39 Prozent ein. Auch Nordamerika (minus 8 Prozent) und Europa (minus 12 Prozent) schrumpften. Der Gewinn sank um 31 Prozent auf 543 Millionen Dollar, auch wegen einer Steuerbelastung im Zusammenhang mit China. Nike bestätigte die Jahresprognose eines Umsatzrückgangs im hohen einstelligen Prozentbereich. Die Aktie verlor am Freitag rund 6,6 Prozent.",
-      "quelle": "CNBC",
-      "datum_artikel": "2026-12-18"
-    },
-    {
-      "titel": "Carnival: Rekordbuchungen und 33 Prozent mehr Dividende – Kreuzfahrt-Aktien steigen kräftig",
-      "text": "Der weltgrößte Kreuzfahrtkonzern Carnival hat im vierten Quartal einen Rekordumsatz von 6,46 Milliarden Dollar erzielt und die Dividende um 33 Prozent auf 0,20 Dollar je Aktie erhöht. Die Anzahlungen der Kunden stiegen auf den Rekordwert von 7,7 Milliarden Dollar; fast zwei Drittel der Kapazität für 2027 sind bereits gebucht, zu historisch hohen Preisen. Der Gewinnausblick für 2027 von rund 2,50 Dollar je Aktie lag zwar unter den Analystenerwartungen von 2,58 Dollar. Anleger setzten aber auf die starke Nachfrage: Die Carnival-Aktie stieg um rund 7 Prozent, Konkurrent Norwegian Cruise Line ebenfalls um etwa 7 Prozent.",
-      "quelle": "CNBC",
+      "titel": "Quanten-Aktien springen zweistellig – JPMorgan treibt Umstieg auf quantensichere Verschlüsselung voran",
+      "text": "Aktien von Quantencomputer-Firmen sind am Freitag kräftig gestiegen: Rigetti und Quantinuum legten jeweils rund 14 Prozent zu, IonQ und D-Wave rund 9 Prozent. Als konkreter Auslöser gilt ein Reuters-Bericht, wonach die US-Großbank JPMorgan schneller als die meisten Konkurrenten auf sogenannte Post-Quanten-Kryptografie umstellt, also auf Verschlüsselung, die auch künftige Quantencomputer nicht knacken können. Das Thema hatte schon Anfang Dezember Fahrt aufgenommen, als KI-Labore Schwächen in heutiger Verschlüsselungsmathematik gemeldet hatten. Kurios: Die Quanten-Aktien profitieren von einer Nachricht über Schutzmaßnahmen gegen Quantencomputer, ohne dass es neue Aufträge für die Firmen selbst gab. Trotz des Sprungs liegen die Papiere weit unter ihrem Jahresanfangsniveau, IonQ etwa rund 19 Prozent und D-Wave rund 61 Prozent im Minus. Analysten sprechen von einer engen, spekulativen Rally bei weiterhin unprofitablen Unternehmen.",
+      "quelle": "Reuters",
       "datum_artikel": "2026-12-18"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Bundesrat billigt Haushalt 2027: 556 Milliarden Euro Ausgaben, rund 210 Milliarden neue Schulden",
-      "text": "Der Bundesrat hat am Freitag in seiner letzten Sitzung des Jahres den Bundeshaushalt 2027 gebilligt, ohne den Vermittlungsausschuss anzurufen. Der Etat sieht Ausgaben von rund 556 Milliarden Euro vor. Einschließlich der Sondervermögen plant der Bund rund 210 Milliarden Euro neue Kredite. Am selben Tag passierte auch das Haushaltsbegleitgesetz 2027 die Länderkammer. Bei der ebenfalls beschlossenen Wohngeld-Novelle wurden ursprünglich geplante Leistungskürzungen zur Haushaltssanierung laut Bayerns Bauministerium überwiegend nicht weiterverfolgt. Damit kann der Haushalt wie geplant zum 1. Januar in Kraft treten.",
-      "quelle": "Bundesrat",
-      "datum_artikel": "2026-12-18",
-      "land": "Deutschland"
-    },
-    {
-      "titel": "Bundesrat: Mehrheit der Länder will AfD-Verbotsverfahren prüfen lassen",
-      "text": "Der Bundesrat hat am Freitag einen Antrag mehrerer Länder angenommen, der die Prüfung eines AfD-Verbotsverfahrens vorsieht. Zwölf der 16 Länder stimmten zu; federführend war Hamburg. Konkret soll eine Arbeitsgruppe von Bund und Ländern bis November 2027 ergebnisoffen prüfen, welche Chancen ein Parteiverbot hätte und welche anderen Maßnahmen infrage kommen. Ein Verbotsantrag beim Bundesverfassungsgericht ist mit dem Beschluss noch nicht gestellt. Bundesinnenminister Alexander Dobrindt (CSU) steht einem Verbotsverfahren bislang skeptisch gegenüber und will zunächst ein laufendes Verfahren vor dem Verwaltungsgericht Köln abwarten.",
-      "quelle": "LTO",
-      "datum_artikel": "2026-12-18",
-      "land": "Deutschland"
-    },
-    {
-      "titel": "Bundesrat gibt Reform der Geheimdienste frei – neuer unabhängiger Kontrollrat",
-      "text": "Der Bundesrat hat am Freitag die Reform des Rechts der Nachrichtendienste gebilligt, die Bundesinnenminister Dobrindt vorangetrieben hatte. Bundesnachrichtendienst (BND) und Verfassungsschutz erhalten damit neue Befugnisse, unter anderem rechtliche Grundlagen für den Einsatz von künstlicher Intelligenz und den biometrischen Abgleich von Bilddaten. Die bisher auf mehrere Gremien verteilte Kontrolle der Dienste wird in einem unabhängigen Kontrollrat gebündelt. Das Gesetz tritt größtenteils am 31. Dezember 2026 in Kraft. Kritiker sprechen von sehr weitreichenden Überwachungsbefugnissen.",
-      "quelle": "Bundesrat",
-      "datum_artikel": "2026-12-18",
-      "land": "Deutschland"
-    },
-    {
-      "titel": "US-Kongress verabschiedet erstes Agrargesetz seit 2018 – Kürzungen bei Lebensmittelhilfe verschoben",
-      "text": "Nachdem der Senat das Agrargesetz Anfang der Woche auf den Weg gebracht hatte, ist es nun endgültig beschlossen: Der Senat stimmte am Freitag mit 88 zu 9 Stimmen zu, das Repräsentantenhaus hatte bereits mit 376 zu 43 Stimmen zugestimmt. Präsident Trump hat angekündigt, das Gesetz bald zu unterschreiben. Es ist das erste neue Farm Bill seit 2018 und regelt für fünf Jahre Agrarförderung und Ernährungsprogramme im Umfang von rund 1,4 Billionen Dollar. Kernpunkt: Die Bundesstaaten müssen sich erst ab Oktober 2029 statt ab Oktober 2027 mit 5 bis 15 Prozent an den Kosten der Lebensmittelhilfe SNAP beteiligen. Bereits beschlossene strengere Arbeitspflichten, durch die nach Schätzungen fast 6 Millionen Menschen ihre Leistungen verlieren könnten, bleiben bestehen. Zudem erlaubt das Gesetz den ganzjährigen Verkauf von E15-Benzin mit höherem Ethanolanteil.",
-      "quelle": "NPR",
-      "datum_artikel": "2026-12-18",
+      "titel": "Trump droht mit Abzug der US-Truppen aus Südkorea, falls kein Handelsdeal zustande kommt",
+      "text": "US-Präsident Donald Trump hat Südkoreas Präsidenten Lee Jae Myung am Freitag in seinem Anwesen Mar-a-Lago in Florida empfangen. Dabei verknüpfte er die Zukunft der US-Soldaten in Südkorea direkt mit Handelsfragen: Ohne Einigung über Handel und Militärkosten würden die USA ihre Truppen abziehen. Trump verwies auf ein US-Handelsdefizit von 90 Milliarden Dollar mit Südkorea und sprach von 45.000 stationierten Soldaten; laut Kongress-Unterlagen sind es tatsächlich rund 28.500. Lee bekräftigte, Südkorea werde seine Verteidigungsausgaben schrittweise auf 3,5 Prozent der Wirtschaftsleistung erhöhen. Sein Sicherheitsberater Wi Sung-lac sagte, die US-Seite habe besonders das Handelsungleichgewicht betont; konkrete Vereinbarungen wurden nicht bekannt. Ein schneller Abzug wäre rechtlich schwierig, da das US-Verteidigungsgesetz vor einer Truppenreduzierung Bestätigungen und Wartefristen verlangt. Trump kündigte zudem an, Nordkoreas Machthaber Kim Jong Un im kommenden Jahr treffen zu wollen.",
+      "quelle": "Korea Times",
+      "datum_artikel": "2026-12-19",
       "land": "USA"
+    },
+    {
+      "titel": "Zehn Jahre nach dem Anschlag am Breitscheidplatz: Gedenken mit Bundespräsident Steinmeier",
+      "text": "Am Samstag, dem 19. Dezember, jährte sich der islamistische Terroranschlag auf den Weihnachtsmarkt am Berliner Breitscheidplatz zum zehnten Mal. Bundespräsident Frank-Walter Steinmeier und Berlins Regierender Bürgermeister Kai Wegner nahmen an der offiziellen Gedenkveranstaltung teil. Im Mittelpunkt stand eine Andacht in der Kaiser-Wilhelm-Gedächtniskirche; um 20:02 Uhr, dem Zeitpunkt des Anschlags, erinnerten 13 Glockenschläge an die Toten. Bei dem Anschlag 2016 starben zwölf Menschen unmittelbar, ein weiteres Opfer erlag Jahre später seinen Verletzungen. Für das Bundeskriminalamt ist der Fall auch zehn Jahre danach nicht vollständig abgeschlossen. Laut Medienberichten fühlen sich Hinterbliebene beim Gedenken teilweise übergangen.",
+      "quelle": "ZDF heute",
+      "datum_artikel": "2026-12-19",
+      "land": "Deutschland"
     }
   ]
 }
