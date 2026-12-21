@@ -1,50 +1,57 @@
 {
-  "datum": "Sonntag, 20. Dezember 2026",
-  "generiert": "2026-12-20",
+  "datum": "Montag, 21. Dezember 2026",
+  "generiert": "2026-12-21",
   "ki_stories": [
     {
-      "titel": "OpenAI-Studie: Eigene Forscher wissen oft nicht, was ihr KI-Agent Codex entschieden hat",
-      "text": "OpenAI hat am Freitag eine interne Studie mit dem Titel 'Staying in the loop' veröffentlicht, die zeigt, wie schwer es Menschen fällt, KI-Agenten bei der Forschungsarbeit zu überwachen. Befragt wurden 94 eigene Forscher mit insgesamt 540 Multiple-Choice-Fragen zu ihren letzten Arbeitssitzungen mit dem Programmier-Agenten Codex. Bei den Entscheidungen, die sie selbst als besonders wichtig einstuften, lagen sie nur in 51 Prozent der Fälle richtig – reines Raten hätte 33 Prozent ergeben. Laut Berichten über die Studie ist die Zahl der Forschungs-Designentscheidungen, die Codex selbst trifft, zwischen April und November um das 16-Fache gestiegen. OpenAI räumt ein, dass die niedrige Widerspruchsquote der Forscher von rund 6 Prozent nicht unbedingt Zustimmung bedeutet, sondern auch heißen kann, dass sie gar nicht mitbekommen haben, was der Agent getan hat. Die Studie dürfte die Debatte über menschliche Kontrolle von immer selbstständigeren KI-Systemen weiter befeuern.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-18"
+      "titel": "Anthropic sperrt Claude für KI-Grundlagenforschung – NVIDIA, Musk und Entwickler protestieren",
+      "text": "Anthropic hat angekündigt, dass sein nächstes Modell Claude Opus keine Hilfe mehr beim sogenannten Pretraining großer Sprachmodelle leisten wird – also bei Trainingsdaten, Tokenizern, Modellarchitekturen, Optimierern und Skalierung. Die eigenen internen Forschungsmodelle von Anthropic sind von der Sperre ausgenommen. Mitgründer Sam McCandlish begründet den Schritt mit Sicherheitsrisiken und dem Vorsprung der USA gegenüber China; zugleich verschiebt Anthropic seinen eigenen nächsten großen Trainingslauf um mindestens sechs Wochen. Seit dem Wochenende wächst der Widerstand: NVIDIA veröffentlichte ein Video von Jensen Huang, in dem es heißt, Versuche, Forschung einzuschränken, sorgten für Verwirrung. Elon Musk nannte die Regeln zu weit gefasst, auch Hugging-Face-Chef Clément Delangue und Trump-Berater David Sacks kritisierten den Schritt. Entwickler starteten eine Kampagne unter dem Schlagwort 'declaude', bei der Nutzer Abos kündigen, und eine Software-Lizenz, die Anthropic ausschließt. McCandlish räumte ein, die Sperre könne auch Arbeiten treffen, die gar nicht gemeint seien.",
+      "quelle": "Digital Trends",
+      "datum_artikel": "2026-12-20"
     },
     {
-      "titel": "Meta veröffentlicht offenes KI-Modell Muse Glimmer 1.5 – läuft auf einer einzigen Grafikkarte",
-      "text": "Meta hat am 18. Dezember das Modell Muse Glimmer 1.5 vorgestellt, dessen Gewichte frei unter der Apache-2.0-Lizenz verfügbar sind (open-weight). Das Modell hat rund 30 Milliarden Parameter, versteht Text, Bilder und Videos und soll laut Meta auf einer einzelnen High-End-Grafikkarte wie der RTX 4090 oder auf einem Mac mit 32 GB Arbeitsspeicher laufen. Meta positioniert es vor allem für Programmieraufgaben und KI-Agenten, die lokal auf dem eigenen Rechner arbeiten. Das unabhängige Analysehaus Artificial Analysis bewertet es als das stärkste offene Modell unter 40 Milliarden Parametern; die meisten übrigen Benchmark-Werte stammen allerdings von Meta selbst. Zusätzlich hat Meta eine eigene Software zum lokalen Ausführen des Modells (muse-inference) als Open Source freigegeben. In der Modellbeschreibung weist Meta darauf hin, dass sich Sicherheitsfunktionen bei offenen Gewichten durch Nachtrainieren entfernen lassen.",
-      "quelle": "The New Stack",
-      "datum_artikel": "2026-12-18"
+      "titel": "Umfrage: Sieben von zehn Amerikanern fürchten eine große KI-Krise im kommenden Jahr",
+      "text": "Laut einer neuen Umfrage von Washington Post und Ipsos machen sich rund 70 Prozent der Amerikaner Sorgen, dass Künstliche Intelligenz in den nächsten zwölf Monaten eine größere Krise in den USA auslösen könnte. 25 Prozent sind sogar 'sehr besorgt'. Gut zwei Drittel halten die staatliche Regulierung von KI für unzureichend, nur etwa jeder Zehnte will gar keine Regeln. Die Sorge ist parteiübergreifend, aber unterschiedlich stark: knapp 80 Prozent der Demokraten und rund 60 Prozent der Republikaner sind zumindest etwas besorgt. Etwas mehr als die Hälfte hält KI für schlecht für die Gesellschaft, empfindet sie für sich persönlich aber eher als nützlich. Die Umfrage erscheint in einer Woche, in der vier US-Bundesstaaten mehrere KI-Konzerne verklagt haben und im Kongress über neue KI-Gesetze verhandelt wird.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-12-20"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "NVIDIA verlangt von Cloud-Anbietern, Exportverstöße zu melden und Endkunden zu prüfen",
-      "text": "NVIDIA fordert Cloud-Firmen, die seine KI-Chips weitervermieten (sogenannte Neoclouds), dazu auf, bekannte oder vermutete Verstöße gegen die neuen US-Exportregeln direkt an NVIDIA zu melden. Das geht laut CNBC aus Compliance-Dokumenten hervor, die der Sender einsehen konnte. Außerdem sollen die Anbieter nicht nur ihre direkten Kunden, sondern auch deren Kunden überprüfen und NVIDIA die Prüfprotokolle auf Anfrage vorlegen. Hintergrund sind US-Regeln, die seit November verhindern sollen, dass chinesische Firmen NVIDIA-Rechenleistung über Rechenzentren außerhalb Chinas mieten. Neu gegenüber den bisherigen Berichten über gestoppte China-Lieferungen ist, dass NVIDIA die Kontrollpflicht nun auf seine Kunden abwälzt: Für die Cloud-Anbieter bedeutet das zusätzliche Kosten und rechtliche Risiken für Endkunden, die sie gar nicht direkt kennen.",
-      "quelle": "CNBC",
-      "datum_artikel": "2026-12-18",
-      "unternehmen": "NVIDIA"
-    }
-  ],
-  "boerse_stories": [
+      "titel": "Kreditgeber werden vorsichtig: OpenAI soll Chip-Kredite schon nach drei statt fünf Jahren zurückzahlen",
+      "text": "Banken und private Geldgeber verlangen von OpenAI bei neuen Finanzierungen deutlich strengere Bedingungen, berichtet die Financial Times. Kredite, die mit KI-Chips abgesichert sind, sollen nur noch drei statt der üblichen fünf Jahre laufen und vollständig zurückgezahlt sein, bevor die zugehörigen Mietverträge für die Rechenzentren auslaufen. Hintergrund sind Zweifel an der Kreditwürdigkeit: OpenAI hat kein Rating einer großen Ratingagentur, kann deshalb keine normalen Unternehmensanleihen ausgeben und ist auf teurere Kredite angewiesen. Medienberichten zufolge könnte OpenAI 2026 und 2027 zusammen rund 85 Milliarden Dollar mehr ausgeben als einnehmen. Laut FT könnten Geldgeber künftig auch zusätzliche Garantien von NVIDIA verlangen; den eigenen Chip namens Jalapeño finanziert demnach überwiegend Broadcom. OpenAI äußerte sich nicht. Für den laufenden Betrieb von ChatGPT ergibt sich aus dem Bericht kein kurzfristiges Risiko, wohl aber höhere Kosten für den weiteren Ausbau.",
+      "quelle": "Financial Times",
+      "datum_artikel": "2026-12-20",
+      "unternehmen": "OpenAI"
+    },
     {
-      "titel": "Quanten-Aktien springen zweistellig – JPMorgan treibt Umstieg auf quantensichere Verschlüsselung voran",
-      "text": "Aktien von Quantencomputer-Firmen sind am Freitag kräftig gestiegen: Rigetti und Quantinuum legten jeweils rund 14 Prozent zu, IonQ und D-Wave rund 9 Prozent. Als konkreter Auslöser gilt ein Reuters-Bericht, wonach die US-Großbank JPMorgan schneller als die meisten Konkurrenten auf sogenannte Post-Quanten-Kryptografie umstellt, also auf Verschlüsselung, die auch künftige Quantencomputer nicht knacken können. Das Thema hatte schon Anfang Dezember Fahrt aufgenommen, als KI-Labore Schwächen in heutiger Verschlüsselungsmathematik gemeldet hatten. Kurios: Die Quanten-Aktien profitieren von einer Nachricht über Schutzmaßnahmen gegen Quantencomputer, ohne dass es neue Aufträge für die Firmen selbst gab. Trotz des Sprungs liegen die Papiere weit unter ihrem Jahresanfangsniveau, IonQ etwa rund 19 Prozent und D-Wave rund 61 Prozent im Minus. Analysten sprechen von einer engen, spekulativen Rally bei weiterhin unprofitablen Unternehmen.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-18"
+      "titel": "Grok verliert in eigener Programmier-App: Entwickler wechseln lieber zu Claude",
+      "text": "In Grok Build – dem früheren Programmier-Werkzeug Cursor, das inzwischen zu SpaceX gehört – ist der Anteil von Musks KI-Modell Grok an der Nutzung stark gesunken. Laut Daten der Analysefirma Jellyfish, über die The Information berichtet, fiel er von rund 39 Prozent im August auf etwa 19 Prozent im November. Der hohe Wert im August kam vor allem dadurch zustande, dass Grok in der App als Standardmodell voreingestellt wurde. Seitdem wechseln viele Entwickler aktiv zu Anthropics Claude; Claude Haiku 5.5 und Claude Sonnet 5.5 waren von Oktober auf November die am schnellsten wachsenden Modelle in dem Tool. Bei rund 12.000 untersuchten Entwicklern brachte die Umstellung auf Grok im Schnitt keine messbar höhere Produktivität. Für SpaceX ist das ein Rückschlag, weil die Übernahme von Cursor Grok gerade bei Programmierern Marktanteile bringen sollte.",
+      "quelle": "The Information",
+      "datum_artikel": "2026-12-20",
+      "unternehmen": "xAI / SpaceX"
     }
   ],
+  "boerse_stories": [],
   "politik_stories": [
     {
-      "titel": "Trump droht mit Abzug der US-Truppen aus Südkorea, falls kein Handelsdeal zustande kommt",
-      "text": "US-Präsident Donald Trump hat Südkoreas Präsidenten Lee Jae Myung am Freitag in seinem Anwesen Mar-a-Lago in Florida empfangen. Dabei verknüpfte er die Zukunft der US-Soldaten in Südkorea direkt mit Handelsfragen: Ohne Einigung über Handel und Militärkosten würden die USA ihre Truppen abziehen. Trump verwies auf ein US-Handelsdefizit von 90 Milliarden Dollar mit Südkorea und sprach von 45.000 stationierten Soldaten; laut Kongress-Unterlagen sind es tatsächlich rund 28.500. Lee bekräftigte, Südkorea werde seine Verteidigungsausgaben schrittweise auf 3,5 Prozent der Wirtschaftsleistung erhöhen. Sein Sicherheitsberater Wi Sung-lac sagte, die US-Seite habe besonders das Handelsungleichgewicht betont; konkrete Vereinbarungen wurden nicht bekannt. Ein schneller Abzug wäre rechtlich schwierig, da das US-Verteidigungsgesetz vor einer Truppenreduzierung Bestätigungen und Wartefristen verlangt. Trump kündigte zudem an, Nordkoreas Machthaber Kim Jong Un im kommenden Jahr treffen zu wollen.",
-      "quelle": "Korea Times",
-      "datum_artikel": "2026-12-19",
+      "titel": "US-Senat beschließt einstimmig strengere Exportregeln für KI-Chips – Repräsentantenhaus stimmt heute ab",
+      "text": "Der US-Senat hat in der Nacht zum Sonntag ohne Gegenstimme ein Gesetzespaket zur Kontrolle von KI-Chip-Exporten verabschiedet. Es bündelt drei Gesetze: den AI OVERWATCH Act, den Chip Security Act und den MATCH Act. Unter anderem sollen fortschrittliche KI-Chips, die ins Ausland verkauft werden, per Standortprüfung überwacht werden, damit sie nicht heimlich nach China gelangen; außerdem bekommt der Kongress mehr Mitsprache bei Exportentscheidungen des Handelsministeriums. Die Regeln waren ursprünglich Teil des Verteidigungshaushalts, der zuvor im Streit gescheitert war, und wurden deshalb als eigenes Paket nachgeschoben. Das Repräsentantenhaus soll am Montag, 21. Dezember, in einem beschleunigten Verfahren abstimmen, für das eine Zwei-Drittel-Mehrheit nötig ist. Erst danach kann Präsident Trump das Gesetz unterzeichnen. Betroffen wären vor allem Chiphersteller wie NVIDIA, gegen die es zuletzt Vorwürfe wegen in China gelandeter Chips gab.",
+      "quelle": "Fox Business",
+      "datum_artikel": "2026-12-20",
       "land": "USA"
     },
     {
-      "titel": "Zehn Jahre nach dem Anschlag am Breitscheidplatz: Gedenken mit Bundespräsident Steinmeier",
-      "text": "Am Samstag, dem 19. Dezember, jährte sich der islamistische Terroranschlag auf den Weihnachtsmarkt am Berliner Breitscheidplatz zum zehnten Mal. Bundespräsident Frank-Walter Steinmeier und Berlins Regierender Bürgermeister Kai Wegner nahmen an der offiziellen Gedenkveranstaltung teil. Im Mittelpunkt stand eine Andacht in der Kaiser-Wilhelm-Gedächtniskirche; um 20:02 Uhr, dem Zeitpunkt des Anschlags, erinnerten 13 Glockenschläge an die Toten. Bei dem Anschlag 2016 starben zwölf Menschen unmittelbar, ein weiteres Opfer erlag Jahre später seinen Verletzungen. Für das Bundeskriminalamt ist der Fall auch zehn Jahre danach nicht vollständig abgeschlossen. Laut Medienberichten fühlen sich Hinterbliebene beim Gedenken teilweise übergangen.",
-      "quelle": "ZDF heute",
-      "datum_artikel": "2026-12-19",
+      "titel": "Trump: Bericht zu Wahlbetrug und ausländischer Einmischung liegt vor – bleibt aber vorerst geheim",
+      "text": "Präsident Donald Trump hat am Sonntag erklärt, ein Bericht über Wahlbetrug und ausländische Einmischung bei den Zwischenwahlen 2026 sei fristgerecht eingereicht worden. Auf seiner Plattform Truth Social nannte er den Bericht 'umfassend und sehr genau'. Er sei vorübergehend als geheim eingestuft und werde zu gegebener Zeit veröffentlicht. Zuvor hatte das Büro der Geheimdienstkoordination am Freitag mitgeteilt, seine vorgeschriebene Untersuchung der Wahl abgeschlossen zu haben. Inhaltliche Ergebnisse haben weder das Weiße Haus noch die Geheimdienste bislang genannt. Unklar ist auch, ob der Bericht neben ausländischer Einflussnahme überhaupt Betrugsvorwürfe im Inland untersucht – die Bezeichnung als Wahlbetrugs-Bericht stammt von Trump selbst. Wann die Ergebnisse öffentlich werden, ist offen.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-20",
+      "land": "USA"
+    },
+    {
+      "titel": "AfD-Verbotsprüfung: Innenminister Dobrindt will Bund-Länder-Arbeitsgruppe offenbar nicht einberufen",
+      "text": "Nachdem der Bundesrat am Freitag mit den Stimmen von 12 der 16 Länder eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beschlossen hatte, stellt sich Bundesinnenminister Alexander Dobrindt (CSU) laut Medienberichten quer. Nach einem Bericht der Bild-Zeitung unter Berufung auf Regierungskreise will er das Gremium nicht einberufen. Sein Argument: Auch ein Vertreter der AfD-geführten Landesregierung von Sachsen-Anhalt säße dann mit am Tisch und bekäme Zugang zu Geheimdienst-Informationen über die eigene Partei. Dobrindt hatte stattdessen ein unabhängiges Gremium aus sechs Richtern vorgeschlagen, das die Verfassungstreue von Parteien begutachten soll. Die SPD verlangt, dass der Länderbeschluss umgesetzt wird; aus der Union, etwa von CSU-Landesgruppenchef Alexander Hoffmann, kommt Rückendeckung für Dobrindt. Die Arbeitsgruppe sollte bis 1. November 2027 klären, ob ein Verbotsantrag beim Bundesverfassungsgericht Aussicht auf Erfolg hätte – ob sie zustande kommt, ist nun offen. Eine offizielle Bestätigung des Ministeriums gibt es bislang nicht.",
+      "quelle": "Handelsblatt",
+      "datum_artikel": "2026-12-20",
       "land": "Deutschland"
     }
   ]
