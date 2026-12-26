@@ -1,65 +1,37 @@
 {
-  "datum": "Freitag, 25. Dezember 2026",
-  "generiert": "2026-12-25",
+  "datum": "Samstag, 26. Dezember 2026",
+  "generiert": "2026-12-26",
   "ki_stories": [
     {
-      "titel": "OpenAI-Messlatte: KI hat sich 2026 mehr als doppelt so schnell verbessert wie 2025",
-      "text": "OpenAI hat am 23. Dezember eine Zwischenaktualisierung seines Fähigkeits-Index veröffentlicht, mit dem das Unternehmen den Fortschritt seiner KI-Modelle misst. Demnach stieg der Wert des besten Modells 2026 um rund 22 Punkte, nach nur etwa 9 Punkten im Jahr 2025 – also gut das 2,4-Fache. Neu ist, dass der Index jetzt sieben interne Modelle enthält, die OpenAI bisher nicht öffentlich gemacht hatte; Namen, Daten oder Einzelwerte nennt das Unternehmen nicht, keines davon liegt aber an der Spitze. Die Methode lehnt sich an das Forschungsinstitut Epoch AI an, ergänzt sie jedoch um OpenAIs eigene, nicht öffentliche Tests – deshalb schneiden OpenAI-Modelle dort besser ab als im öffentlichen Epoch-Index. Auch der Epoch-Index zeigt für 2026 schnelleren Fortschritt, der Abstand zum Vorjahr ist dort aber kleiner. Die Autoren warnen selbst, dass sich der Trend nicht einfach in die Zukunft fortschreiben lasse.",
-      "quelle": "The Next Web",
-      "datum_artikel": "2026-12-23"
+      "titel": "Iran droht, US-KI-Rechenzentren am Golf 'in Asche' zu legen, falls die USA wieder angreifen",
+      "text": "Ein Sprecher der iranischen Revolutionsgarden (IRGC), Hossein Mohebbi, hat über die Weihnachtstage in Teheran gedroht, amerikanische KI-Infrastruktur im Nahen Osten zu zerstören, falls die USA ihre Angriffe auf Iran wieder aufnehmen. Gemeint sind vor allem Rechenzentren in den Vereinigten Arabischen Emiraten, Bahrain, Saudi-Arabien, Katar und Israel, in die US-Konzerne Hunderte Milliarden Dollar investiert haben. Mohebbi drohte außerdem mit Störungen der Öl-, Gas- und Düngemittelversorgung in der Region. Die Drohung ist nicht nur Rhetorik: Im Frühjahr hatten iranische Raketen bereits Rechenzentren von Amazon Web Services in Bahrain und von Oracle in Dubai getroffen, und im April hatte Iran das Stargate-Rechenzentrum von OpenAI in Abu Dhabi ins Visier genommen. Für die KI-Branche wird damit der Golf, wo viele Anbieter riesige neue Rechenzentren bauen, erneut zum geopolitischen Risiko.",
+      "quelle": "Fox News",
+      "datum_artikel": "2026-12-25"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "SK Hynix steckt 2027 rund 10 Milliarden Dollar in einen KI- und Chip-Fonds",
-      "text": "Der südkoreanische Speicherchip-Hersteller SK Hynix will im Jahr 2027 rund 13,4 Billionen Won (etwa 10 Milliarden Dollar) in einen extern verwalteten Fonds für KI und Halbleiter einzahlen. Das geht aus einer Pflichtmitteilung an die koreanische Börse vom 24. Dezember hervor; der Vorstand hat den Plan bereits genehmigt, das Geld soll in vierteljährlichen Raten fließen. Name des Fonds, Verwalter und konkrete Investitionsziele hat SK Hynix noch nicht genannt – angepeilt werden laut Berichten KI-Infrastruktur und vielversprechende Firmen aus dem Umfeld. Die Summe entspricht etwa 16 Prozent des Rekord-Betriebsgewinns aus dem dritten Quartal (83,3 Billionen Won), den das Unternehmen dem Boom bei KI-Speicherchips verdankt. Die Ausschüttungspolitik für Aktionäre bleibt laut SK Hynix unverändert. Der Fonds ist getrennt von der bereits im Januar angekündigten 10-Milliarden-Dollar-Zusage für ein US-KI-Investmentvehikel.",
-      "quelle": "CNBC",
+      "titel": "Niederländisches Gericht verbietet Verkauf von Metas KI-Brillen – Meta geht in Berufung",
+      "text": "Das Bezirksgericht Amsterdam hat am 24. Dezember entschieden, dass Meta seine smarten Brillen von Ray-Ban und Oakley in den Niederlanden nicht mehr verkaufen darf. Begründung: Das unauffällige Design und das zu schwache Aufnahme-Lämpchen ermöglichten es, Menschen heimlich zu filmen. Zusätzlich darf Meta Aufnahmen von Menschen in den Niederlanden nicht mehr zum Training seiner KI-Modelle verwenden. Geklagt hatten die Verbraucherorganisation Consumentenbond und die Gruppe Offlimits; die Klage gegen den Brillenhersteller EssilorLuxottica wies das Gericht ab. Hält sich Meta nicht daran, drohen ab Mitte Januar 2027 100.000 Euro Strafe pro Tag, höchstens 10 Millionen Euro. Meta kündigte Berufung an und sagt, seine Schutzmechanismen seien besser als die eines Smartphones. Das Urteil trifft den Marktführer: Laut Omdia lieferte Meta 2025 rund 7,4 Millionen KI-Brillen aus, etwa 89 Prozent des Weltmarkts.",
+      "quelle": "ABC News",
       "datum_artikel": "2026-12-24",
-      "unternehmen": "SK Hynix"
-    },
-    {
-      "titel": "Palo Alto Networks kauft israelisches KI-Sicherheits-Startup Terra für rund 550 Millionen Dollar",
-      "text": "Der US-Cybersicherheitskonzern Palo Alto Networks hat am 23. Dezember die Übernahme des israelischen Startups Terra Security angekündigt. Einen Preis nannte das Unternehmen nicht; die israelische Wirtschaftszeitung Calcalist berichtet von etwa 550 Millionen Dollar, die Zeitung Globes von rund 500 Millionen. Terra wurde erst 2024 gegründet und hat bisher 38 Millionen Dollar Kapital eingesammelt. Das Startup setzt KI-Agenten ein, die die eigenen Systeme eines Unternehmens dauerhaft angreifen, um zu zeigen, welche Schwachstellen sich tatsächlich ausnutzen lassen. Nach dem Abschluss soll Terra in Palo Altos Sicherheitsplattform Cortex eingebaut werden. Palo Alto begründet den Kauf mit der wachsenden Gefahr durch KI-gesteuerte Cyberangriffe – erst in dieser Woche musste der IT-Dienstleister Ivanti nach einem KI-gestützten Angriff seine Cloud-Dienste abschalten.",
-      "quelle": "TechCrunch",
-      "datum_artikel": "2026-12-23",
-      "unternehmen": "Palo Alto Networks"
+      "unternehmen": "Meta"
     }
   ],
-  "boerse_stories": [
-    {
-      "titel": "Inflation in Tokio steigt auf 3,1 Prozent – höchster Wert seit Mitte 2025",
-      "text": "Die Verbraucherpreise in Tokio sind im Dezember stärker gestiegen als im Vormonat: Die Kerninflation ohne frische Lebensmittel lag bei 3,1 Prozent nach 2,9 Prozent im November. Es ist das erste Mal seit Juni 2025, dass der Wert über 3 Prozent liegt; Volkswirte hatten allerdings mit 3,2 Prozent gerechnet. Treiber waren vor allem höhere Energiekosten. Die von der japanischen Notenbank besonders beachtete Kennzahl ohne frische Lebensmittel und Energie stieg von 2,5 auf 2,6 Prozent. Die Tokioter Daten gelten als Vorlauf für ganz Japan und fließen in die nächste Zinssitzung der Bank of Japan am 21. und 22. Januar ein – die Notenbank hatte den Leitzins erst im Dezember auf 1,5 Prozent angehoben, den höchsten Stand seit 31 Jahren. Der Nikkei 225 eröffnete nach den Daten am Freitag rund 0,2 Prozent schwächer bei etwa 60.490 Punkten.",
-      "quelle": "Investing.com",
-      "datum_artikel": "2026-12-25"
-    }
-  ],
+  "boerse_stories": [],
   "politik_stories": [
     {
-      "titel": "Trump will Gesetz gegen KI-Chip-Exporte nach China unterschreiben – Peking droht mit Seltenen Erden",
-      "text": "US-Präsident Donald Trump hat angekündigt, das vom Kongress einstimmig beschlossene Gesetz zur Verschärfung der Exportkontrollen für KI-Chips zu unterzeichnen. 'Ich glaube, das ist ein Gesetz, das viele Probleme verursachen kann, aber ich werde es unterschreiben', sagte er dem Sender NBC News; zuvor hatte er gewarnt, es könne einen großen Handelskrieg auslösen. Das Gesetz gibt dem Kongress mehr Mitsprache bei Exporten moderner Chips, verpflichtet Firmen zur Nachverfolgung ihrer Chips gegen Schmuggel und verschärft die Ausfuhrregeln für Chip-Produktionsanlagen nach China. Chinas Handelsministerium kündigte Gegenmaßnahmen an; laut einem Reuters-Exklusivbericht erwägt Peking deutlich breitere Exportbeschränkungen für Seltene Erden bis hin zu einem kompletten Verbot. Hintergrund: Chinas Aussetzung seiner schärfsten Seltene-Erden-Kontrollen läuft am 10. Januar aus, und das Land liefert über 90 Prozent der weltweit raffinierten Magnet-Rohstoffe. Die erst diese Woche verlängerte Handelswaffenruhe zwischen den USA und China umfasst Exportkontrollen laut US-Regierung ausdrücklich nicht.",
-      "quelle": "Reuters",
+      "titel": "Trump an Heiligabend: Kuba sei ein 'gescheiterter Staat', Iran solle sich 'besser benehmen'",
+      "text": "US-Präsident Donald Trump hat am 24. Dezember in seinem Anwesen Mar-a-Lago in Florida, nach den traditionellen Telefonaten mit Kindern über den Weihnachtsmann-Tracker der Luftverteidigung NORAD, Warnungen an Kuba und Iran gerichtet. Kuba nannte er einen 'gescheiterten Staat'; auf die Frage nach einem Regimewechsel sagte er nur 'wir werden sehen, was passiert' und erwähnte, dass Außenminister Marco Rubio mit Havanna im Gespräch sei. Über Iran sagte Trump, die Führung solle sich 'besser benehmen', sonst werde sie nicht mehr lange da sein. Am Weihnachtstag folgte ein Beitrag auf seiner Plattform Truth Social, in dem er Kriminalität und Einwanderung in den Mittelpunkt stellte und erklärte, die Republikaner hätten die Kongresswahlen im November nur verloren, weil er selbst nicht auf dem Stimmzettel stand. Konkrete neue Entscheidungen kündigte Trump dabei nicht an.",
+      "quelle": "Yahoo News",
       "datum_artikel": "2026-12-24",
       "land": "USA"
     },
     {
-      "titel": "Trump lässt prüfen, wie US-Firmen am Verlagern von Bürojobs ins Ausland gehindert werden können",
-      "text": "Präsident Trump hat ein Memorandum mit dem Titel 'Schutz amerikanischer Arbeitnehmer vor der Verlagerung von Bürojobs ins Ausland' unterzeichnet. Es ist kein Verbot, sondern ein Prüfauftrag: Der Rat der Wirtschaftsberater muss binnen 45 Tagen berichten, wie viele qualifizierte Bürojobs ins Ausland verlagert werden, warum und mit welchen Folgen – und welche Branchen am stärksten betroffen sind. Innerhalb von 90 Tagen soll das Weiße Haus zudem prüfen, ob ein Bundesgesetz von 1949 genutzt werden kann, um Auftragnehmern des Bundes und ihren Subunternehmern das Auslagern zu erschweren oder zu verbieten. Das Memo verweist darauf, dass Verlagerungen längst nicht mehr nur Callcenter und einfache IT-Arbeit betreffen, sondern ganze Unternehmensabteilungen; als Beispiele nennt es Kroger und Microsoft. Mögliche Folgen reichen von zusätzlichen Datenerhebungen bis zu neuen Vergaberegeln für Firmen, die Aufträge vom Staat erhalten.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-24",
-      "land": "USA"
-    },
-    {
-      "titel": "Weihnachtswaffenruhe in der Ukraine hält weitgehend – Putin lehnt Verlängerung vorerst ab",
-      "text": "Seit dem 24. Dezember gilt zwischen Russland und der Ukraine eine Waffenruhe bis einschließlich 26. Dezember, die US-Präsident Trump vermittelt hat. Es ist die dritte Feiertags-Feuerpause nach bereits vereinbarten Waffenruhen zu Neujahr und zum orthodoxen Weihnachtsfest im Januar. Beide Seiten erklären, die Waffenruhe werde im Großen und Ganzen eingehalten, werfen sich aber gegenseitig Verstöße vor: Russland spricht von 346 Verletzungen durch die Ukraine, die ukrainische Beobachtergruppe DeepState wirft Russland systematische Angriffe vor. Kremlchef Putin sagte, Moskau habe keinen Vorschlag für eine längere Feuerpause über die drei Zwei-Tages-Fenster hinaus erhalten. Der ukrainische Präsident Selenskyj fordert dagegen eine durchgehende Waffenruhe bis zum 8. Januar und hat Trump gebeten, sich dafür einzusetzen. Was nach dem 26. Dezember geschieht, ist offen.",
-      "quelle": "ABC News",
+      "titel": "Letzte Weihnachtsansprache von Steinmeier: Dank an alle, die die Demokratie tragen",
+      "text": "Bundespräsident Frank-Walter Steinmeier hat am 25. Dezember seine letzte Weihnachtsansprache gehalten; seine Amtszeit endet im März 2027. Im Mittelpunkt stand der Dank an Menschen, die sich für andere einsetzen – Lehrkräfte, Polizei, Feuerwehr, Ärzte, Pflegekräfte und Ehrenamtliche. Unter dem Leitsatz 'Unsere Demokratie ist stark, weil so viele sie tragen' sagte er, ihr Einsatz sei gestern wichtig gewesen und bleibe es morgen, 'ganz gleich, wer regiert'. Steinmeier sprach auch Sorgen um kranke Angehörige, Trauer und die Belastung durch Nachrichten über Kriege an. Die Rede wurde erstmals im neuen Berliner Amtssitz aufgezeichnet, weil Schloss Bellevue saniert wird.",
+      "quelle": "Bundespräsident",
       "datum_artikel": "2026-12-25",
-      "land": "International"
-    },
-    {
-      "titel": "Ab Januar dürfen Krankenkassen Krankengeldbezieher ungefragt anrufen – Hausärzte schlagen Alarm",
-      "text": "Ab dem 1. Januar 2027 dürfen gesetzliche Krankenkassen Versicherte, die Krankengeld bekommen, ohne deren vorherige Zustimmung kontaktieren und beraten, etwa zu Reha oder Wiedereingliederung. Bisher brauchten sie dafür eine Einwilligung; künftig müssen Betroffene aktiv widersprechen, wenn sie das nicht wollen. Auch nach einem Widerspruch dürfen die Kassen sich melden, wenn sie Informationen zur Erfüllung gesetzlicher Pflichten brauchen. Der Hausärzteverband kritisiert, dass Patienten schon heute bei Anrufen teilweise unter Druck gesetzt würden; Vorstand Markus Blumenthal-Beier fordert, telefonische Kontakte zu Krankengeldbeziehern ganz zu verbieten und Fragen nur schriftlich zu klären. Auch der Sozialverband Deutschland mahnte die Kassen, Versicherte nicht unter Druck zu setzen. Die Hausärzte raten Betroffenen, bei aufdringlichen Nachfragen an die behandelnde Praxis zu verweisen.",
-      "quelle": "Tagesspiegel",
-      "datum_artikel": "2026-12-24",
       "land": "Deutschland"
     }
   ]
