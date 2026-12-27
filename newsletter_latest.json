@@ -1,38 +1,37 @@
 {
-  "datum": "Samstag, 26. Dezember 2026",
-  "generiert": "2026-12-26",
+  "datum": "Sonntag, 27. Dezember 2026",
+  "generiert": "2026-12-27",
   "ki_stories": [
     {
-      "titel": "Iran droht, US-KI-Rechenzentren am Golf 'in Asche' zu legen, falls die USA wieder angreifen",
-      "text": "Ein Sprecher der iranischen Revolutionsgarden (IRGC), Hossein Mohebbi, hat über die Weihnachtstage in Teheran gedroht, amerikanische KI-Infrastruktur im Nahen Osten zu zerstören, falls die USA ihre Angriffe auf Iran wieder aufnehmen. Gemeint sind vor allem Rechenzentren in den Vereinigten Arabischen Emiraten, Bahrain, Saudi-Arabien, Katar und Israel, in die US-Konzerne Hunderte Milliarden Dollar investiert haben. Mohebbi drohte außerdem mit Störungen der Öl-, Gas- und Düngemittelversorgung in der Region. Die Drohung ist nicht nur Rhetorik: Im Frühjahr hatten iranische Raketen bereits Rechenzentren von Amazon Web Services in Bahrain und von Oracle in Dubai getroffen, und im April hatte Iran das Stargate-Rechenzentrum von OpenAI in Abu Dhabi ins Visier genommen. Für die KI-Branche wird damit der Golf, wo viele Anbieter riesige neue Rechenzentren bauen, erneut zum geopolitischen Risiko.",
-      "quelle": "Fox News",
-      "datum_artikel": "2026-12-25"
+      "titel": "China will Regeln für KI-Trainingsdaten schneller festzurren",
+      "text": "Peking will die Regeln für die Nutzung rechtmäßig erworbener Daten beim Training von KI-Modellen beschleunigen, wie das Staatsfernsehen CCTV am Samstag berichtete. Die Nationale Datenbehörde (National Data Administration) plant dafür detailliertere Vorgaben zu Datenrechten, zur Verteilung von Erlösen und zur Sicherheitsaufsicht. Hintergrund: Die Behörde hatte bereits Ende November einen Entwurf mit zwölf Maßnahmen zur Konsultation vorgelegt, der KI-Firmen ermutigt, Datenlieferanten etwa per Kauf, Datentausch oder Modellzugang zu entlohnen – eine allgemeine Pflichtgebühr für Trainingsdaten sieht er nicht vor. China will damit den Engpass an hochwertigen, vor allem chinesischsprachigen Trainingsdaten lindern und seinen KI-Firmen im Wettlauf mit den USA Rechtssicherheit geben. Konkrete Termine für die endgültigen Regeln wurden nicht genannt.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-26"
     }
   ],
-  "unternehmen_stories": [
+  "unternehmen_stories": [],
+  "boerse_stories": [
     {
-      "titel": "Niederländisches Gericht verbietet Verkauf von Metas KI-Brillen – Meta geht in Berufung",
-      "text": "Das Bezirksgericht Amsterdam hat am 24. Dezember entschieden, dass Meta seine smarten Brillen von Ray-Ban und Oakley in den Niederlanden nicht mehr verkaufen darf. Begründung: Das unauffällige Design und das zu schwache Aufnahme-Lämpchen ermöglichten es, Menschen heimlich zu filmen. Zusätzlich darf Meta Aufnahmen von Menschen in den Niederlanden nicht mehr zum Training seiner KI-Modelle verwenden. Geklagt hatten die Verbraucherorganisation Consumentenbond und die Gruppe Offlimits; die Klage gegen den Brillenhersteller EssilorLuxottica wies das Gericht ab. Hält sich Meta nicht daran, drohen ab Mitte Januar 2027 100.000 Euro Strafe pro Tag, höchstens 10 Millionen Euro. Meta kündigte Berufung an und sagt, seine Schutzmechanismen seien besser als die eines Smartphones. Das Urteil trifft den Marktführer: Laut Omdia lieferte Meta 2025 rund 7,4 Millionen KI-Brillen aus, etwa 89 Prozent des Weltmarkts.",
-      "quelle": "ABC News",
-      "datum_artikel": "2026-12-24",
-      "unternehmen": "Meta"
+      "titel": "China will 2027 die Produktionskapazitäten für Solarmodule und Batterien regulieren",
+      "text": "Chinas Industrieministerium MIIT hat auf seiner jährlichen Arbeitskonferenz angekündigt, im kommenden Jahr die Produktionskapazitäten in der Solar- und der Lithium-Batterie-Industrie zu steuern, wie aus einer Mitteilung vom Samstag hervorgeht. Beide Branchen leiden seit Jahren unter massiven Überkapazitäten und einem ruinösen Preiskampf, den Peking als 'Involution' bekämpfen will. Schon im Fünfjahresplan für 2026 bis 2030 hatte die Regierung Frühwarnsysteme für Kapazitäten und Maßnahmen gegen Dumpingpreise angekündigt. Für Anleger ist das relevant, weil eine Begrenzung des Angebots die Preise für Solarmodule und Batteriezellen stabilisieren und die Margen chinesischer Hersteller verbessern könnte – gleichzeitig dürfte es weltweit günstige Importware verknappen. Da die Börsen über die Feiertage weitgehend geschlossen waren, zeigt sich eine Kursreaktion erst in der neuen Woche.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-26"
     }
   ],
-  "boerse_stories": [],
   "politik_stories": [
     {
-      "titel": "Trump an Heiligabend: Kuba sei ein 'gescheiterter Staat', Iran solle sich 'besser benehmen'",
-      "text": "US-Präsident Donald Trump hat am 24. Dezember in seinem Anwesen Mar-a-Lago in Florida, nach den traditionellen Telefonaten mit Kindern über den Weihnachtsmann-Tracker der Luftverteidigung NORAD, Warnungen an Kuba und Iran gerichtet. Kuba nannte er einen 'gescheiterten Staat'; auf die Frage nach einem Regimewechsel sagte er nur 'wir werden sehen, was passiert' und erwähnte, dass Außenminister Marco Rubio mit Havanna im Gespräch sei. Über Iran sagte Trump, die Führung solle sich 'besser benehmen', sonst werde sie nicht mehr lange da sein. Am Weihnachtstag folgte ein Beitrag auf seiner Plattform Truth Social, in dem er Kriminalität und Einwanderung in den Mittelpunkt stellte und erklärte, die Republikaner hätten die Kongresswahlen im November nur verloren, weil er selbst nicht auf dem Stimmzettel stand. Konkrete neue Entscheidungen kündigte Trump dabei nicht an.",
-      "quelle": "Yahoo News",
-      "datum_artikel": "2026-12-24",
+      "titel": "US-Kriegsschiff vor Kuba gesichtet – Abgeordnete beider Parteien warnen Trump vor Militäreinsatz",
+      "text": "Nachdem Präsident Trump an Heiligabend Kuba als 'gescheiterten Staat' bezeichnet hatte, wurde nun ein Kriegsschiff der US-Marine vor der kubanischen Küste gesichtet. Trump sagte, er werde in den 'nächsten paar Wochen' entscheiden, ob ein militärisches Vorgehen nötig sei. Eine wachsende Gruppe von Abgeordneten beider Parteien warnt davor: Der republikanische Senator Bill Cassidy kritisierte, die Regierung habe sich nicht bemüht zu belegen, dass Kuba ein ernstes Sicherheitsrisiko sei; der Demokrat Jim Himes nannte einen Angriff ohne Zustimmung des Kongresses rechtswidrig. Die demokratischen Senatoren Tim Kaine, Ruben Gallego und Adam Schiff haben eine Resolution nach dem Kriegsbefugnisgesetz (War Powers Resolution) eingebracht, damit jeder Einsatz ausdrücklich vom Kongress genehmigt werden muss. Über sie könnte noch bis Monatsende abgestimmt werden. Ab dem 3. Januar übernehmen die Demokraten die Mehrheit im Kongress.",
+      "quelle": "CBS News",
+      "datum_artikel": "2026-12-26",
       "land": "USA"
     },
     {
-      "titel": "Letzte Weihnachtsansprache von Steinmeier: Dank an alle, die die Demokratie tragen",
-      "text": "Bundespräsident Frank-Walter Steinmeier hat am 25. Dezember seine letzte Weihnachtsansprache gehalten; seine Amtszeit endet im März 2027. Im Mittelpunkt stand der Dank an Menschen, die sich für andere einsetzen – Lehrkräfte, Polizei, Feuerwehr, Ärzte, Pflegekräfte und Ehrenamtliche. Unter dem Leitsatz 'Unsere Demokratie ist stark, weil so viele sie tragen' sagte er, ihr Einsatz sei gestern wichtig gewesen und bleibe es morgen, 'ganz gleich, wer regiert'. Steinmeier sprach auch Sorgen um kranke Angehörige, Trauer und die Belastung durch Nachrichten über Kriege an. Die Rede wurde erstmals im neuen Berliner Amtssitz aufgezeichnet, weil Schloss Bellevue saniert wird.",
-      "quelle": "Bundespräsident",
-      "datum_artikel": "2026-12-25",
-      "land": "Deutschland"
+      "titel": "Ukraine: Russland greift kurz nach Ende der Weihnachtswaffenruhe wieder an",
+      "text": "Die von den USA vermittelte zweitägige Weihnachtswaffenruhe ist ausgelaufen – und weniger als eine Stunde danach schlugen nach Angaben von Präsident Selenskyj wieder russische Raketen ein. Laut Selenskyj feuerte Russland elf ballistische Raketen und Dutzende Drohnen vor allem auf Energieanlagen ab; Kiews Bürgermeister Vitali Klitschko meldete Explosionen in der Hauptstadt, auch Odessa und Ternopil wurden angegriffen. Bei einem Angriff auf ein Wohnhaus wurden mindestens elf Menschen verletzt. Das russische Verteidigungsministerium erklärte, es habe die Waffenruhe strikt eingehalten, und warf der Ukraine Verstöße vor; eine Verlängerung hatte Moskau abgelehnt. Selenskyj warnte, der Geheimdienst habe Hinweise auf weitere massive Angriffe vor der vereinbarten Neujahrswaffenruhe, die in der Nacht zu Silvester für zwei Tage beginnen soll.",
+      "quelle": "dpa",
+      "datum_artikel": "2026-12-26",
+      "land": "International"
     }
   ]
 }
