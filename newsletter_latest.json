@@ -1,37 +1,38 @@
 {
-  "datum": "Sonntag, 27. Dezember 2026",
-  "generiert": "2026-12-27",
-  "ki_stories": [
+  "datum": "Montag, 28. Dezember 2026",
+  "generiert": "2026-12-28",
+  "ki_stories": [],
+  "unternehmen_stories": [
     {
-      "titel": "China will Regeln für KI-Trainingsdaten schneller festzurren",
-      "text": "Peking will die Regeln für die Nutzung rechtmäßig erworbener Daten beim Training von KI-Modellen beschleunigen, wie das Staatsfernsehen CCTV am Samstag berichtete. Die Nationale Datenbehörde (National Data Administration) plant dafür detailliertere Vorgaben zu Datenrechten, zur Verteilung von Erlösen und zur Sicherheitsaufsicht. Hintergrund: Die Behörde hatte bereits Ende November einen Entwurf mit zwölf Maßnahmen zur Konsultation vorgelegt, der KI-Firmen ermutigt, Datenlieferanten etwa per Kauf, Datentausch oder Modellzugang zu entlohnen – eine allgemeine Pflichtgebühr für Trainingsdaten sieht er nicht vor. China will damit den Engpass an hochwertigen, vor allem chinesischsprachigen Trainingsdaten lindern und seinen KI-Firmen im Wettlauf mit den USA Rechtssicherheit geben. Konkrete Termine für die endgültigen Regeln wurden nicht genannt.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-26"
+      "titel": "SK Hynix startet früher als geplant die Massenproduktion von HBM4E-Speicher für KI-Chips",
+      "text": "Der südkoreanische Speicherhersteller SK Hynix hat am Sonntag mitgeteilt, dass er die Entwicklung seines KI-Speichers der nächsten Generation HBM4E abgeschlossen und die Massenproduktion begonnen hat – und damit etwas früher als bisher für Anfang 2027 geplant. Produziert wird zunächst die Variante mit acht Lagen und 32 Gigabyte, nicht die im Juni als Muster ausgelieferte Zwölf-Lagen-Version mit 48 Gigabyte; laut Unternehmen haben die großen Tech-Kunden ihre Nachfrage auf die Acht-Lagen-Chips verlagert. Der Speicher schafft mindestens 16 Gigabit pro Sekunde pro Anschluss und ist mindestens 20 Prozent energieeffizienter als HBM4. Laut der Zeitung Seoul Economic Daily ist er für NVIDIAs kommenden KI-Beschleuniger Rubin Ultra vorgesehen. SK Hynix will zunächst größere Mengen für Tests bei Kunden liefern und die Auslieferung dann an deren Produktstarts anpassen. Der Wettbewerb bleibt hart: Samsung hat bereits Zwölf-Lagen-HBM4E-Muster verschickt und will in der ersten Jahreshälfte 2027 in Serie gehen; Marktforscher Counterpoint erwartet, dass Samsung SK Hynix 2027 bei den HBM-Liefermengen überholt.",
+      "quelle": "Korea Times",
+      "datum_artikel": "2026-12-27",
+      "unternehmen": "SK Hynix"
     }
   ],
-  "unternehmen_stories": [],
   "boerse_stories": [
     {
-      "titel": "China will 2027 die Produktionskapazitäten für Solarmodule und Batterien regulieren",
-      "text": "Chinas Industrieministerium MIIT hat auf seiner jährlichen Arbeitskonferenz angekündigt, im kommenden Jahr die Produktionskapazitäten in der Solar- und der Lithium-Batterie-Industrie zu steuern, wie aus einer Mitteilung vom Samstag hervorgeht. Beide Branchen leiden seit Jahren unter massiven Überkapazitäten und einem ruinösen Preiskampf, den Peking als 'Involution' bekämpfen will. Schon im Fünfjahresplan für 2026 bis 2030 hatte die Regierung Frühwarnsysteme für Kapazitäten und Maßnahmen gegen Dumpingpreise angekündigt. Für Anleger ist das relevant, weil eine Begrenzung des Angebots die Preise für Solarmodule und Batteriezellen stabilisieren und die Margen chinesischer Hersteller verbessern könnte – gleichzeitig dürfte es weltweit günstige Importware verknappen. Da die Börsen über die Feiertage weitgehend geschlossen waren, zeigt sich eine Kursreaktion erst in der neuen Woche.",
-      "quelle": "Bloomberg",
-      "datum_artikel": "2026-12-26"
+      "titel": "Kehrtwende: Trump lässt Chip-Exportgesetz ohne Unterschrift in Kraft treten – Chipwerte in Asien fallen",
+      "text": "Noch an Heiligabend hatte Präsident Trump angekündigt, das vom Kongress einstimmig beschlossene Gesetz gegen KI-Chip-Exporte nach China (Export Controls Modernization Act of 2026) zu unterschreiben. Am Sonntag erklärte er auf Truth Social nun, er werde es nicht unterzeichnen, weil es 'nicht nötig' sei und der Beziehung zu China 'ernsthaft schade' – ein Veto legt er aber auch nicht ein. Damit wird das Gesetz nach Ablauf der Zehn-Tage-Frist automatisch Gesetz; das Repräsentantenhaus hatte es mit 331 zu 0 Stimmen beschlossen. Die Märkte reagierten am Montag in Asien mit Verlusten bei Chipwerten: SK Hynix und Samsung führten die Abschläge an, auch TSMC und Kioxia gaben deutlich nach. Die Börsen in Seoul und Taipeh verloren jeweils mehr als ein Prozent, der Nikkei rutschte um rund 0,4 Prozent auf etwa 60.010 Punkte. Auch die US-Terminkontrakte notierten schwächer: S&P-500-Futures minus 0,3 Prozent, Nasdaq-100-Futures minus 0,4 Prozent – das dämpft die Hoffnung auf eine Jahresendrallye. Peking hatte bereits mit Gegenmaßnahmen gedroht.",
+      "quelle": "Reuters",
+      "datum_artikel": "2026-12-27"
     }
   ],
   "politik_stories": [
     {
-      "titel": "US-Kriegsschiff vor Kuba gesichtet – Abgeordnete beider Parteien warnen Trump vor Militäreinsatz",
-      "text": "Nachdem Präsident Trump an Heiligabend Kuba als 'gescheiterten Staat' bezeichnet hatte, wurde nun ein Kriegsschiff der US-Marine vor der kubanischen Küste gesichtet. Trump sagte, er werde in den 'nächsten paar Wochen' entscheiden, ob ein militärisches Vorgehen nötig sei. Eine wachsende Gruppe von Abgeordneten beider Parteien warnt davor: Der republikanische Senator Bill Cassidy kritisierte, die Regierung habe sich nicht bemüht zu belegen, dass Kuba ein ernstes Sicherheitsrisiko sei; der Demokrat Jim Himes nannte einen Angriff ohne Zustimmung des Kongresses rechtswidrig. Die demokratischen Senatoren Tim Kaine, Ruben Gallego und Adam Schiff haben eine Resolution nach dem Kriegsbefugnisgesetz (War Powers Resolution) eingebracht, damit jeder Einsatz ausdrücklich vom Kongress genehmigt werden muss. Über sie könnte noch bis Monatsende abgestimmt werden. Ab dem 3. Januar übernehmen die Demokraten die Mehrheit im Kongress.",
-      "quelle": "CBS News",
-      "datum_artikel": "2026-12-26",
+      "titel": "Trump will Geldüberweisungen aus den USA nach Somalia per Dekret verbieten",
+      "text": "Präsident Trump hat am Sonntag angekündigt, per Präsidialverfügung (Executive Order) Geldüberweisungen aus den USA nach Somalia zu verbieten. Er begründete dies damit, dass gestohlenes Sozialhilfegeld, das nach Somalia geschickt werde, regelmäßig bei Kriminellen und Terroristen lande – Belege nannte er dafür nicht. Einen Termin für die Verfügung nannte er ebenfalls nicht; Weißes Haus und Finanzministerium äußerten sich zunächst nicht zu Umfang und rechtlicher Grundlage. Für Somalia sind Überweisungen aus dem Ausland sehr wichtig: Schätzungen zufolge machen sie rund 15 bis 25 Prozent der Wirtschaftsleistung aus, aus den USA kamen 2024 laut dem Center for Global Development etwa 146 Millionen Dollar. Die somalische Botschaft in Washington warnte vor erheblichen Folgen für Millionen Haushalte, die muslimische Organisation CAIR in Minnesota nannte den Schritt rassistisch. Offen ist vor allem, ob das Verbot zwischen illegalen Geldflüssen und normalen Familienüberweisungen unterscheiden wird.",
+      "quelle": "Associated Press",
+      "datum_artikel": "2026-12-27",
       "land": "USA"
     },
     {
-      "titel": "Ukraine: Russland greift kurz nach Ende der Weihnachtswaffenruhe wieder an",
-      "text": "Die von den USA vermittelte zweitägige Weihnachtswaffenruhe ist ausgelaufen – und weniger als eine Stunde danach schlugen nach Angaben von Präsident Selenskyj wieder russische Raketen ein. Laut Selenskyj feuerte Russland elf ballistische Raketen und Dutzende Drohnen vor allem auf Energieanlagen ab; Kiews Bürgermeister Vitali Klitschko meldete Explosionen in der Hauptstadt, auch Odessa und Ternopil wurden angegriffen. Bei einem Angriff auf ein Wohnhaus wurden mindestens elf Menschen verletzt. Das russische Verteidigungsministerium erklärte, es habe die Waffenruhe strikt eingehalten, und warf der Ukraine Verstöße vor; eine Verlängerung hatte Moskau abgelehnt. Selenskyj warnte, der Geheimdienst habe Hinweise auf weitere massive Angriffe vor der vereinbarten Neujahrswaffenruhe, die in der Nacht zu Silvester für zwei Tage beginnen soll.",
-      "quelle": "dpa",
-      "datum_artikel": "2026-12-26",
-      "land": "International"
+      "titel": "Kretschmer warnt: Ein Bruch der Koalition im Bund wäre 'Harakiri'",
+      "text": "Sachsens Ministerpräsident Michael Kretschmer (CDU) hat vor einem Bruch der schwarz-roten Bundesregierung gewarnt. Im Interview mit dem Kölner Stadt-Anzeiger sagte er, je unbeliebter die Regierung sei, desto wahrscheinlicher werde ihr Scheitern; Neuwahlen wären angesichts der Umfragewerte aber 'Harakiri'. Die Koalition habe Dutzende Gesetze beschlossen und niemand werfe ihr Faulheit vor, sie arbeite aber nicht an den Baustellen, die den Menschen am wichtigsten seien. Wettbewerbsfähigkeit solle nach seiner Ansicht über Bürokratieabbau statt über Subventionen und Steuervergünstigungen gesichert werden. Auf die Frage nach einer möglichen Minderheitsregierung der Union sagte Kretschmer, vor dieser Brücke stehe man noch nicht. Hintergrund sind die Spannungen in der Koalition um Gesundheitsreform, Haushalt und Rente; die designierten SPD-Chefs Manuela Schwesig und Hubertus Heil haben sich zuletzt zur Fortsetzung des Bündnisses bekannt.",
+      "quelle": "Handelsblatt",
+      "datum_artikel": "2026-12-27",
+      "land": "Deutschland"
     }
   ]
 }
