@@ -1,37 +1,57 @@
 {
-  "datum": "Montag, 28. Dezember 2026",
-  "generiert": "2026-12-28",
-  "ki_stories": [],
-  "unternehmen_stories": [
+  "datum": "Dienstag, 29. Dezember 2026",
+  "generiert": "2026-12-29",
+  "ki_stories": [
     {
-      "titel": "SK Hynix startet früher als geplant die Massenproduktion von HBM4E-Speicher für KI-Chips",
-      "text": "Der südkoreanische Speicherhersteller SK Hynix hat am Sonntag mitgeteilt, dass er die Entwicklung seines KI-Speichers der nächsten Generation HBM4E abgeschlossen und die Massenproduktion begonnen hat – und damit etwas früher als bisher für Anfang 2027 geplant. Produziert wird zunächst die Variante mit acht Lagen und 32 Gigabyte, nicht die im Juni als Muster ausgelieferte Zwölf-Lagen-Version mit 48 Gigabyte; laut Unternehmen haben die großen Tech-Kunden ihre Nachfrage auf die Acht-Lagen-Chips verlagert. Der Speicher schafft mindestens 16 Gigabit pro Sekunde pro Anschluss und ist mindestens 20 Prozent energieeffizienter als HBM4. Laut der Zeitung Seoul Economic Daily ist er für NVIDIAs kommenden KI-Beschleuniger Rubin Ultra vorgesehen. SK Hynix will zunächst größere Mengen für Tests bei Kunden liefern und die Auslieferung dann an deren Produktstarts anpassen. Der Wettbewerb bleibt hart: Samsung hat bereits Zwölf-Lagen-HBM4E-Muster verschickt und will in der ersten Jahreshälfte 2027 in Serie gehen; Marktforscher Counterpoint erwartet, dass Samsung SK Hynix 2027 bei den HBM-Liefermengen überholt.",
-      "quelle": "Korea Times",
-      "datum_artikel": "2026-12-27",
-      "unternehmen": "SK Hynix"
-    }
-  ],
-  "boerse_stories": [
-    {
-      "titel": "Kehrtwende: Trump lässt Chip-Exportgesetz ohne Unterschrift in Kraft treten – Chipwerte in Asien fallen",
-      "text": "Noch an Heiligabend hatte Präsident Trump angekündigt, das vom Kongress einstimmig beschlossene Gesetz gegen KI-Chip-Exporte nach China (Export Controls Modernization Act of 2026) zu unterschreiben. Am Sonntag erklärte er auf Truth Social nun, er werde es nicht unterzeichnen, weil es 'nicht nötig' sei und der Beziehung zu China 'ernsthaft schade' – ein Veto legt er aber auch nicht ein. Damit wird das Gesetz nach Ablauf der Zehn-Tage-Frist automatisch Gesetz; das Repräsentantenhaus hatte es mit 331 zu 0 Stimmen beschlossen. Die Märkte reagierten am Montag in Asien mit Verlusten bei Chipwerten: SK Hynix und Samsung führten die Abschläge an, auch TSMC und Kioxia gaben deutlich nach. Die Börsen in Seoul und Taipeh verloren jeweils mehr als ein Prozent, der Nikkei rutschte um rund 0,4 Prozent auf etwa 60.010 Punkte. Auch die US-Terminkontrakte notierten schwächer: S&P-500-Futures minus 0,3 Prozent, Nasdaq-100-Futures minus 0,4 Prozent – das dämpft die Hoffnung auf eine Jahresendrallye. Peking hatte bereits mit Gegenmaßnahmen gedroht.",
+      "titel": "Eidesstattliche Aussagen: Forscher werfen OpenAI und Anthropic gelockerte Sicherheitsprüfungen vor",
+      "text": "Sieben aktuelle und ehemalige Forscher von OpenAI und Anthropic haben in einer Klage mehrerer US-Bundesstaaten unter Eid ausgesagt, dass beide Firmen ihre Sicherheitsstandards abgeschwächt hätten, um Modelle schneller zu veröffentlichen. Das berichtete Reuters am Montag unter Berufung auf Gerichtsunterlagen. Ein ehemaliger OpenAI-Forscher gibt an, die Führung habe die externe Testphase für neue Modelle wiederholt verkürzt, teils auf nur wenige Tage. Ein früherer Anthropic-Mitarbeiter behauptet, Claude Opus 4 sei trotz interner Risikowarnungen veröffentlicht worden. Hinter der Klage stehen unter anderem Rhode Island, Kentucky, New Hampshire und New Mexico; sie wollen per einstweiliger Verfügung erreichen, dass fortgeschrittenere KI-Modelle nur nach unabhängiger Sicherheitsprüfung erscheinen dürfen. Beide Unternehmen weisen die Darstellung zurück; Reuters konnte die Aussagen nicht unabhängig überprüfen. Ein Gericht hat noch nicht entschieden.",
       "quelle": "Reuters",
+      "datum_artikel": "2026-12-28"
+    },
+    {
+      "titel": "Google sperrt Gemini für das Knacken gängiger Verschlüsselung – nach Anthropic und OpenAI",
+      "text": "Google DeepMind hat am Sonntag mitgeteilt, für seine Modelle Gemini Carbon und Neon neue Schutzmechanismen einzuführen. Sie sollen verhindern, dass die KI dabei hilft, weit verbreitete Verschlüsselungsverfahren zu brechen. Laut Google geschah das nach Gesprächen mit der US-Regierung. Damit zieht Google mit der Konkurrenz gleich: Anthropic hatte solche Anfragen an Claude am 8. Dezember gesperrt, OpenAI folgte am 17. Dezember. Hintergrund ist die Sorge, dass die neuesten KI-Modelle Schwachstellen in Verschlüsselungen finden, die heute etwa Bankgeschäfte und Kommunikation schützen. Anthropic und OpenAI hatten deshalb bereits gemeinsam einen schnelleren Umstieg auf quantensichere Verschlüsselung (Post-Quanten-Kryptografie) gefordert.",
+      "quelle": "Business Insider",
       "datum_artikel": "2026-12-27"
     }
   ],
+  "unternehmen_stories": [
+    {
+      "titel": "FT: OpenAI verfehlt eigene Quartalsziele – Aktien von CoreWeave, Nebius und Oracle fallen",
+      "text": "OpenAI hat laut einem Bericht der Financial Times seine internen Ziele für das vierte Quartal verfehlt. Demnach verbrannte das Unternehmen im Quartal rund 13,5 Milliarden Dollar an Barmitteln, und das Umsatzwachstum hat sich verlangsamt, seit OpenAI im Sommer eine hochgerechnete Jahresrate von 50 Milliarden Dollar erreicht hatte. Die FT beruft sich auf ungenannte Quellen. Die Nachricht traf am Montag vor allem OpenAIs Rechenzentrums-Partner: CoreWeave fiel vorbörslich um etwa 5 Prozent auf rund 54 Dollar, Nebius um etwa 5 Prozent, Oracle um rund 3 Prozent. CoreWeave hat OpenAI-Verträge über bis zu 22,4 Milliarden Dollar, etwa ein Sechstel seines Auftragsbestands. Bereits Anfang Dezember hatte das Wall Street Journal über stagnierende OpenAI-Umsätze berichtet; neu sind jetzt die Zahlen zum Quartal und zum Geldverbrauch.",
+      "quelle": "Financial Times",
+      "datum_artikel": "2026-12-28",
+      "unternehmen": "OpenAI"
+    },
+    {
+      "titel": "NVIDIA-Schmuggelaffäre: Singapur klagt die Cloud-Firma Megaspeed an",
+      "text": "Die Staatsanwaltschaft in Singapur hat am Montag Anklage gegen Megaspeed International erhoben, die Firma im Zentrum der Affäre um geschmuggelte NVIDIA-Chips. Megaspeed soll zusammen mit der Firma Aperia International 576 Server mit NVIDIA-Chips im Wert von etwa 162 Millionen Dollar unerlaubt an ein drittes Unternehmen namens Superphi weitergegeben haben. Insgesamt sind in dem Fall nun fünf Personen und sieben Firmen angeklagt; die Ermittlungen laufen weiter. Megaspeed weist alle Vorwürfe zurück. Laut lokalen Medien drohen Geldstrafen von bis zu 1 Million Singapur-Dollar. Die US-Regierung hatte Megaspeed bereits im November auf eine schwarze Liste gesetzt, die den Zugang zu US-KI-Chips beschränkt. Der Fall gilt als Test, wie streng Exportverbote für KI-Chips nach China durchgesetzt werden.",
+      "quelle": "Bloomberg",
+      "datum_artikel": "2026-12-28",
+      "unternehmen": "NVIDIA"
+    }
+  ],
+  "boerse_stories": [],
   "politik_stories": [
     {
-      "titel": "Trump will Geldüberweisungen aus den USA nach Somalia per Dekret verbieten",
-      "text": "Präsident Trump hat am Sonntag angekündigt, per Präsidialverfügung (Executive Order) Geldüberweisungen aus den USA nach Somalia zu verbieten. Er begründete dies damit, dass gestohlenes Sozialhilfegeld, das nach Somalia geschickt werde, regelmäßig bei Kriminellen und Terroristen lande – Belege nannte er dafür nicht. Einen Termin für die Verfügung nannte er ebenfalls nicht; Weißes Haus und Finanzministerium äußerten sich zunächst nicht zu Umfang und rechtlicher Grundlage. Für Somalia sind Überweisungen aus dem Ausland sehr wichtig: Schätzungen zufolge machen sie rund 15 bis 25 Prozent der Wirtschaftsleistung aus, aus den USA kamen 2024 laut dem Center for Global Development etwa 146 Millionen Dollar. Die somalische Botschaft in Washington warnte vor erheblichen Folgen für Millionen Haushalte, die muslimische Organisation CAIR in Minnesota nannte den Schritt rassistisch. Offen ist vor allem, ob das Verbot zwischen illegalen Geldflüssen und normalen Familienüberweisungen unterscheiden wird.",
+      "titel": "USA bombardieren Militäranlagen in Havanna – Kuba bricht diplomatische Beziehungen ab",
+      "text": "Nachdem in den Vortagen ein US-Kriegsschiff vor Kuba gesichtet worden war, haben die USA am Montagmorgen eine Militäranlage und eine Marinewerft im Hafen von Havanna angegriffen. Präsident Trump sprach von einem 'Präzisionsschlag' gegen Kubas Drohnen- und Raketenprogramm; laut Trump wurden 32 präzisionsgelenkte Bomben abgeworfen, Bodentruppen waren nicht beteiligt. Öffentliche Belege für eine unmittelbare Bedrohung der USA hat die Regierung bislang nicht vorgelegt. Kubas Außenminister Bruno Rodríguez kündigte den Abbruch aller verbliebenen diplomatischen Beziehungen an, US-Diplomaten müssen das Land verlassen, Abschiebeflüge nach Kuba wurden ausgesetzt. Die US-Botschaft rät Amerikanern in Kuba, an Ort und Stelle zu bleiben. Trump warnte Havanna vor Vergeltung, die Bundesregierung verurteilte den Angriff und verlangte eine Erklärung. Demokraten-Fraktionschef Hakeem Jeffries kündigte an, im neuen Kongress in der Woche ab dem 4. Januar eine Resolution vorzulegen, die weitere Militäraktionen gegen Kuba verbieten soll.",
       "quelle": "Associated Press",
-      "datum_artikel": "2026-12-27",
+      "datum_artikel": "2026-12-28",
       "land": "USA"
     },
     {
-      "titel": "Kretschmer warnt: Ein Bruch der Koalition im Bund wäre 'Harakiri'",
-      "text": "Sachsens Ministerpräsident Michael Kretschmer (CDU) hat vor einem Bruch der schwarz-roten Bundesregierung gewarnt. Im Interview mit dem Kölner Stadt-Anzeiger sagte er, je unbeliebter die Regierung sei, desto wahrscheinlicher werde ihr Scheitern; Neuwahlen wären angesichts der Umfragewerte aber 'Harakiri'. Die Koalition habe Dutzende Gesetze beschlossen und niemand werfe ihr Faulheit vor, sie arbeite aber nicht an den Baustellen, die den Menschen am wichtigsten seien. Wettbewerbsfähigkeit solle nach seiner Ansicht über Bürokratieabbau statt über Subventionen und Steuervergünstigungen gesichert werden. Auf die Frage nach einer möglichen Minderheitsregierung der Union sagte Kretschmer, vor dieser Brücke stehe man noch nicht. Hintergrund sind die Spannungen in der Koalition um Gesundheitsreform, Haushalt und Rente; die designierten SPD-Chefs Manuela Schwesig und Hubertus Heil haben sich zuletzt zur Fortsetzung des Bündnisses bekannt.",
-      "quelle": "Handelsblatt",
-      "datum_artikel": "2026-12-27",
+      "titel": "Rekord: Deutschland genehmigt 2026 Rüstungsexporte für mehr als 20 Milliarden Euro",
+      "text": "Die Bundesregierung hat in diesem Jahr Rüstungsexporte im Wert von rund 20,71 Milliarden Euro genehmigt, so viel wie nie zuvor. Das geht aus einer Antwort des Wirtschaftsministeriums an den Linken-Abgeordneten Ulrich Thoden hervor, die den Stand bis zum 3. Dezember abbildet. Der bisherige Rekord von 13,4 Milliarden Euro aus dem Jahr 2024 wird damit um etwa 55 Prozent übertroffen. Größter Empfänger ist die Ukraine mit rund 6,23 Milliarden Euro; 82 Prozent des Werts gehen an EU- und NATO-Länder, gleichgestellte Staaten wie Japan und Australien sowie die Ukraine. Israel ist mit rund 976 Millionen Euro erstmals seit Jahren wieder unter den zehn größten Empfängern. Außenminister Johann Wadephul begründet den Anstieg mit der internationalen Sicherheitslage, Thoden fordert dagegen ein Ende der Rüstungsexporte. Die Zahlen sind vorläufig, und Genehmigungen bedeuten nicht, dass schon geliefert wurde.",
+      "quelle": "Tagesschau",
+      "datum_artikel": "2026-12-28",
+      "land": "Deutschland"
+    },
+    {
+      "titel": "SPD-Fraktionschef Miersch will Steuerentlastungen rückwirkend ab 1. Januar",
+      "text": "SPD-Fraktionschef Matthias Miersch fordert, dass die geplanten Steuerentlastungen rückwirkend ab dem 1. Januar 2027 gelten. Das sagte er der Süddeutschen Zeitung; es gebe dafür allerdings noch rechtliche Fragen zu klären. Hintergrund: Das ausgehandelte Entlastungspaket von mehr als zehn Milliarden Euro wurde in diesem Jahr nicht mehr beschlossen. Die Union verknüpft die Gegenfinanzierung über eine höhere Steuer für Spitzenverdiener (Reichensteuer) mit Zugeständnissen der SPD beim Arbeitsrecht. Miersch lehnt diese Verknüpfung ab und will gleich zu Jahresbeginn eine schnelle Lösung. Für Bürger hieße das: Die Entlastung käme auch dann für den ganzen Januar, wenn das Gesetz erst später beschlossen wird. Ob die Union zustimmt, ist offen.",
+      "quelle": "Süddeutsche Zeitung",
+      "datum_artikel": "2026-12-29",
       "land": "Deutschland"
     }
   ]
