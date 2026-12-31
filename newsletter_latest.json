@@ -1,31 +1,58 @@
 {
-  "datum": "Mittwoch, 30. Dezember 2026",
-  "generiert": "2026-12-30",
-  "ki_stories": [],
-  "unternehmen_stories": [
+  "datum": "Donnerstag, 31. Dezember 2026",
+  "generiert": "2026-12-31",
+  "ki_stories": [
     {
-      "titel": "NVIDIAs Vormacht bröckelt: Kunden setzen auf eigene Chips, Huangs Affären belasten weiter",
-      "text": "NVIDIAs Marktmacht im Geschäft mit KI-Chips gerät unter Druck, berichtet Reuters. Große Kunden zeigen sich offener für Alternativen: Vor allem Google profitiert davon, dass es seine eigenen KI-Chips (TPU) jetzt auch außerhalb der eigenen Rechenzentren anbietet. Meta hat sich laut Bericht den Großteil der TPU-Kapazitäten für 2027 gesichert, die Crux AI hält, ein Gemeinschaftsunternehmen mit Beteiligung von Google und Blackstone. Dazu kommen die Probleme von Firmenchef Jensen Huang: Er war nach Berichten über Affären zurückgetreten, unter anderem mit einer früheren Managerin der Firma Megaspeed, und wurde nach 11 Tagen vom Aufsichtsgremium wieder eingesetzt. Außerdem läuft eine Untersuchung der US-Bundesbehörden, bei der es um nach China umgeleitete Chips geht. NVIDIA betont, die Nachfrage sei weiter größer als das Angebot, und rechnet im kommenden Geschäftsjahr mit rund 75 Prozent mehr Umsatz. Huang sagte Ende Dezember in einem Podcast, er sei '100 Prozent zurück'. Als Reaktion auf die Konkurrenz will NVIDIA Chips an regionale Cloud-Anbieter künftig auch vermieten statt nur verkaufen. Die Aktie verlor am Dienstag rund 1,2 Prozent.",
+      "titel": "Hacker stiehlt bei Google den Code von zwei Gemini-Modellen",
+      "text": "Google hat bekannt gegeben, dass ein Angreifer Code von zwei noch nicht veröffentlichten KI-Modellen gestohlen hat: Gemini 4 Hydrogen und Gemini 4 Carbon. Der Täter nutzte laut Google eine Schwachstelle im Zusammenhang mit den Zugangsdaten eines Mitarbeiters und drang über die Feiertage in eine Cloud-Testumgebung ein, in der die Modelle liefen. Google hat den Vorfall der US-Börsenaufsicht SEC als wesentlichen Cybersicherheitsvorfall gemeldet. Nach Angaben des Konzerns gibt es keine Hinweise, dass die Modelle manipuliert oder Nutzer-, Kunden- oder Trainingsdaten erbeutet wurden. Wie viel und welcher Teil des Codes genau abgeflossen ist, sagte Google nicht; der Täter ist unbekannt, Google arbeitet mit den Ermittlungsbehörden zusammen. Fachleute sprechen vom ersten bekannten Diebstahl von KI-Modell-Code bei einem der führenden KI-Labore. Kurz zuvor hatte auch das französische KI-Unternehmen Mistral einen Einbruch in Arbeitsumgebungen seines Programmier-Assistenten Vibe gemeldet; ob beide Fälle zusammenhängen, ist laut Reuters unklar.",
       "quelle": "Reuters",
-      "datum_artikel": "2026-12-29",
-      "unternehmen": "NVIDIA"
+      "datum_artikel": "2026-12-29"
     }
   ],
-  "boerse_stories": [],
+  "unternehmen_stories": [
+    {
+      "titel": "NYT: SpaceX-Ingenieure sollen Grok heimlich mit Anthropics Claude trainiert haben",
+      "text": "Ingenieure von SpaceX sollen über mehr als ein Jahr Anthropics KI Claude genutzt haben, um ihr eigenes Modell Grok zu verbessern, berichtet die New York Times. Die Methode heißt Destillation (distillation): Ein Modell lernt aus den Antworten eines anderen. Das ist nach Anthropics Nutzungsbedingungen ohne Erlaubnis verboten. Laut Bericht verglichen die Mitarbeiter Groks Antworten mit denen von Claude und speisten Claude-Antworten teils ins Training ein; ein Projekt sollte eine Million Schritt-für-Schritt-Programmierbeispiele für Groks Coding-Modell sammeln. Als private Konten gesperrt wurden, wichen sie demnach auf Drittanbieter aus, die Zugang zu fremden KI-Modellen weiterverkaufen. Anthropic sperrte daraufhin den Zugang; beteiligte Grok-Mitarbeiter verloren ihn dauerhaft, und Anthropic erhielt dem Bericht zufolge das Recht, die Nutzung seiner Modelle bei SpaceX zu prüfen. Auch Tesla-Ingenieure konnten Claude einige Tage nicht nutzen, ihnen wird aber nichts vorgeworfen. Die SpaceX-Aktie gab nach dem Bericht nach; SpaceX und Anthropic äußerten sich zunächst nicht öffentlich.",
+      "quelle": "New York Times",
+      "datum_artikel": "2026-12-30",
+      "unternehmen": "SpaceX / xAI"
+    },
+    {
+      "titel": "Oracle kann sich bis zu 15,7 Milliarden Dollar bei Broadcom leihen – für OpenAI-Chips",
+      "text": "Oracle hat sich laut The Information einen Kredit von bis zu 15,7 Milliarden Dollar bei Broadcom gesichert, um damit OpenAIs eigene KI-Chips mit dem Codenamen Jalapeño zu kaufen. Oracle könnte die Chips anschließend an OpenAI vermieten. Beide Konzerne haben passende Bedingungen in getrennten Börsenpflichtmitteilungen veröffentlicht, ohne den jeweils anderen oder die Chips zu nennen. Oracle kann das Geld bis März 2029 abrufen, zu einem festen Zins von 5,5 Prozent, zurückzuzahlen in Quartalsraten über fünf Jahre; Ende November war noch nichts abgerufen. Die gesamte Chip-Bestellung könnte laut Bericht teurer werden, als der Kredit abdeckt. Das Geschäft zeigt, wie eng und kreditfinanziert die Beziehungen zwischen Chipentwickler, Cloud-Anbieter und OpenAI inzwischen sind – zu einer Zeit, in der die Oracle-Aktie auf ihr schwächstes Jahr seit 2001 zusteuert.",
+      "quelle": "The Information",
+      "datum_artikel": "2026-12-30",
+      "unternehmen": "Oracle"
+    }
+  ],
+  "boerse_stories": [
+    {
+      "titel": "Fed-Protokoll: Fast alle Notenbanker wollen weitere Zinserhöhungen – Wall Street fällt",
+      "text": "Das am Mittwoch veröffentlichte Protokoll der Fed-Sitzung vom 8. und 9. Dezember zeigt: Fast alle Mitglieder rechnen mit weiteren Zinserhöhungen, einige halten sogar einen großen Schritt von 0,5 Prozentpunkten für möglich, falls die Inflation nicht nachlässt. Im Dezember hatte die Fed den Leitzins um 0,25 Punkte auf 4,00 bis 4,25 Prozent angehoben. Die meisten Notenbanker sehen die Fortschritte bei der Inflation ins Stocken geraten; der bevorzugte Inflationsmaßstab der Fed lag im November bei 3,8 Prozent. Als Treiber gelten unter anderem die Nachfrage durch Rechenzentren, Energiepreise und Zölle. Am Markt wird nun eine weitere Erhöhung im Januar mit hoher Wahrscheinlichkeit erwartet. Die Börsen reagierten mit dem dritten Verlusttag in Folge: Der S&P 500 fiel um 0,84 Prozent auf 7.331 Punkte, der Dow Jones um rund 1 Prozent und schloss wieder knapp unter 50.000 Punkten, NVIDIA verlor 2,5 Prozent.",
+      "quelle": "CNBC",
+      "datum_artikel": "2026-12-30"
+    },
+    {
+      "titel": "DAX beendet 2026 mit rund 8,6 Prozent Plus – Bayer Gewinner, Rheinmetall Verlierer",
+      "text": "Am letzten Handelstag des Jahres hat der DAX am Mittwoch bei 26.585 Punkten geschlossen, ein Tagesplus von rund 0,4 Prozent. Für das Gesamtjahr 2026 ergibt sich ein Gewinn von etwa 8,6 Prozent gegenüber Ende 2025; den Rekord vom 12. November (rund 27.002 Punkte) verfehlte der Index knapp. Der Tiefpunkt lag am 23. März bei rund 21.864 Punkten. Bester DAX-Wert des Jahres ist Bayer mit einem Plus von gut 50 Prozent. Am schwächsten schnitt der Rüstungskonzern Rheinmetall ab, dessen Aktie je nach Berechnung zwischen 45 und 50 Prozent an Wert verlor. Damit hat sich der DAX etwas schwächer entwickelt als der US-Leitindex S&P 500, der vor dem letzten Handelstag rund 7 Prozent im Plus lag. Der Handel in Frankfurt ruht an Silvester.",
+      "quelle": "dpa-AFX",
+      "datum_artikel": "2026-12-30"
+    }
+  ],
   "politik_stories": [
     {
-      "titel": "Nach Luftangriffen auf Kuba: Demokraten wollen Trump per Kriegsvollmachten-Gesetz stoppen",
-      "text": "Nach den US-Luftangriffen auf Militäranlagen in Havanna formiert sich im Kongress Widerstand. Neu ist: Die Demokraten wollen als eine ihrer ersten Amtshandlungen eine Resolution nach dem Kriegsvollmachten-Gesetz (War Powers Resolution) einbringen, die weitere militärische Angriffe auf Kuba ohne Zustimmung des Kongresses verbieten soll. Sie übernehmen mit dem neuen Kongress am 3. Januar die Mehrheit, eine Abstimmung ist für Anfang nächster Woche geplant. Der künftige Mehrheitsführer im Senat, Chuck Schumer, und der Fraktionschef der Demokraten im Repräsentantenhaus, Hakeem Jeffries, erklärten, der Kongress sei vorher weder ausreichend gefragt noch informiert worden, und nannten den Einsatz ein 'rücksichtsloses militärisches Abenteuer'. Die meisten Republikaner unterstützen die Angriffe, einige wie Senator Todd Young fordern aber sofortige Anhörungen. Der Vorsitzende des Repräsentantenhauses, Mike Johnson, hat eine Unterrichtung für alle Abgeordneten verlangt. Trump begründet die Angriffe mit einer Bedrohung durch kubanische Drohnen und Raketen, hat dafür aber öffentlich keine Belege vorgelegt. Selbst wenn die Resolution beschlossen wird, kann Trump sein Veto einlegen. Kuba hat die diplomatischen Beziehungen zu den USA abgebrochen.",
-      "quelle": "Associated Press",
+      "titel": "Richter: Trumps bezahlter Schnellzugang zu seinen Truth-Social-Posts ist wohl verfassungswidrig",
+      "text": "Ein Bundesrichter in New York, Paul Oetken, hat am Dienstag entschieden, dass der Dienst Truth API wahrscheinlich gegen die US-Verfassung verstößt. Über Truth API verkauft Trump Media, das Unternehmen hinter Truth Social, für bis zu 100.000 Dollar im Monat einen schnelleren und vollständigeren Zugang zu den Beiträgen der zehn einflussreichsten Konten, darunter das des Präsidenten. Nach Ansicht des Richters verletzen Trump und Mitarbeiter des Weißen Hauses vermutlich den ersten und fünften Verfassungszusatz, wenn Regierungsmitteilungen über einen bezahlten Kanal verbreitet werden. Er verwies auch darauf, dass ein großer Teil der Gewinne über Dividenden an Trump als Anteilseigner fließt. Ein Verbot des Dienstes hat der Richter noch nicht verhängt; dazu sollen im Januar weitere Schriftsätze eingereicht werden. Geklagt haben The Intercept und die Freedom of the Press Foundation. Das Weiße Haus kündigte Berufung an; Trump Media erklärte, Informationen des Präsidenten würden über zahlreiche Plattformen verbreitet, von denen einige ebenfalls Abo-Zugänge anbieten.",
+      "quelle": "CNN",
       "datum_artikel": "2026-12-29",
       "land": "USA"
     },
     {
-      "titel": "Berichte: Trump erwägt in den kommenden Wochen neue große Militäreinsätze gegen Iran",
-      "text": "US-Präsident Trump prüft laut übereinstimmenden Medienberichten, den Krieg gegen Iran in den kommenden Wochen mit großen Militäreinsätzen wieder aufzunehmen. Das berichtete das Nachrichtenportal Axios unter Berufung auf zwei US-Quellen; der israelische Sender Channel 12 zitierte einen US-Regierungsvertreter, Trump erwäge, 'die Sache zu Ende zu bringen'. Eine Entscheidung ist demnach noch nicht gefallen. Neu gegenüber vergangener Woche: Noch am 23. Dezember hatte Trump gesagt, ein Angriff sei nicht dringend. Iran hat laut Axios auf einen US-Vorschlag bisher nicht geantwortet. Trump schrieb zugleich auf seiner Plattform Truth Social, man sei mit Iran 'an der Ein-Yard-Linie', also kurz vor einer Einigung, und machte die Demokraten dafür verantwortlich, dass Iran sich nicht bewege. Vizepräsident JD Vance traf am Dienstag Israels Nationalen Sicherheitsberater Nitzan Alon; beide Länder wollen eine gemeinsame Arbeitsgruppe zur Raketenabwehr gründen.",
-      "quelle": "Axios",
-      "datum_artikel": "2026-12-29",
-      "land": "USA"
+      "titel": "Ukraine-Krieg: Großer Gefangenenaustausch und zweite Waffenruhe zum Jahreswechsel",
+      "text": "Russland und die Ukraine haben am Mittwoch in Belarus jeweils 350 Kriegsgefangene ausgetauscht; für Donnerstag ist eine weitere Runde geplant, insgesamt sollen es rund 1.400 Menschen sein. Es ist die letzte Phase des bisher größten Austauschs seit Kriegsbeginn. Am Mittwochabend um 22 Uhr deutscher Zeit begann zudem eine 48-stündige Neujahrs-Waffenruhe, die zweite von drei Feuerpausen, die die USA Anfang Dezember vermittelt hatten; die dritte ist für das orthodoxe Weihnachtsfest Anfang Januar vorgesehen. Neu gegenüber der Weihnachtswaffenruhe: Der ukrainische Unterhändler David Arachamija sagte, man habe sich mit Russland bereits auf den Austausch von 500 weiteren Menschen Anfang Januar verständigt. US-Präsident Trump erklärte, er habe mit Putin telefoniert. Russlands Verteidigungsministerium kündigte an, die Feuerpause einzuhalten, aber auf Verstöße zu reagieren. Unmittelbar vor Beginn hatten sich beide Seiten noch mit schweren Luftangriffen überzogen. Der Kreml betonte, er strebe eine umfassende Lösung an und keinen kurzfristigen Waffenstillstand.",
+      "quelle": "France 24",
+      "datum_artikel": "2026-12-30",
+      "land": "International"
     }
   ]
 }
