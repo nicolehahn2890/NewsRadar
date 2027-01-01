@@ -1,58 +1,51 @@
 {
-  "datum": "Donnerstag, 31. Dezember 2026",
-  "generiert": "2026-12-31",
+  "datum": "Freitag, 1. Januar 2027",
+  "generiert": "2027-01-01",
   "ki_stories": [
     {
-      "titel": "Hacker stiehlt bei Google den Code von zwei Gemini-Modellen",
-      "text": "Google hat bekannt gegeben, dass ein Angreifer Code von zwei noch nicht veröffentlichten KI-Modellen gestohlen hat: Gemini 4 Hydrogen und Gemini 4 Carbon. Der Täter nutzte laut Google eine Schwachstelle im Zusammenhang mit den Zugangsdaten eines Mitarbeiters und drang über die Feiertage in eine Cloud-Testumgebung ein, in der die Modelle liefen. Google hat den Vorfall der US-Börsenaufsicht SEC als wesentlichen Cybersicherheitsvorfall gemeldet. Nach Angaben des Konzerns gibt es keine Hinweise, dass die Modelle manipuliert oder Nutzer-, Kunden- oder Trainingsdaten erbeutet wurden. Wie viel und welcher Teil des Codes genau abgeflossen ist, sagte Google nicht; der Täter ist unbekannt, Google arbeitet mit den Ermittlungsbehörden zusammen. Fachleute sprechen vom ersten bekannten Diebstahl von KI-Modell-Code bei einem der führenden KI-Labore. Kurz zuvor hatte auch das französische KI-Unternehmen Mistral einen Einbruch in Arbeitsumgebungen seines Programmier-Assistenten Vibe gemeldet; ob beide Fälle zusammenhängen, ist laut Reuters unklar.",
+      "titel": "Nach dem Gemini-Diebstahl bei Google: Auch Anthropic wurde angegriffen, wehrte die Hacker aber ab",
+      "text": "Nachdem am Dienstag bekannt geworden war, dass ein Angreifer bei Google den Code von zwei Gemini-Modellen erbeutet hatte, gibt es nun eine neue Entwicklung: Laut einem Exklusivbericht von Reuters hat auch Anthropic, der Hersteller von Claude, etwa zur selben Zeit ähnliche Einbruchsversuche entdeckt und gestoppt. Nach Angaben einer mit der Sache vertrauten Person wurde dabei nichts gestohlen: Quellcode, Kunden- und Mitarbeiterdaten, die KI-Modelle selbst und deren Modellgewichte (die trainierten Kernparameter) seien unberührt geblieben. Ob hinter den Angriffen auf Google und Anthropic derselbe Täter steckt, konnte Reuters nicht klären. Anthropic-Chef Dario Amodei sagte später, man sei den Angriffen dieser Woche entgangen, räumte aber ein, dass die eigene Sicherheit in naher Zukunft deutlich stärker werden müsse. Die Fälle zeigen, dass die wertvollsten KI-Modelle inzwischen gezielt ins Visier von Hackern geraten – mit entsprechendem Druck auf alle großen KI-Labore, ihre Systeme besser abzuschotten.",
       "quelle": "Reuters",
-      "datum_artikel": "2026-12-29"
+      "datum_artikel": "2026-12-30"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "NYT: SpaceX-Ingenieure sollen Grok heimlich mit Anthropics Claude trainiert haben",
-      "text": "Ingenieure von SpaceX sollen über mehr als ein Jahr Anthropics KI Claude genutzt haben, um ihr eigenes Modell Grok zu verbessern, berichtet die New York Times. Die Methode heißt Destillation (distillation): Ein Modell lernt aus den Antworten eines anderen. Das ist nach Anthropics Nutzungsbedingungen ohne Erlaubnis verboten. Laut Bericht verglichen die Mitarbeiter Groks Antworten mit denen von Claude und speisten Claude-Antworten teils ins Training ein; ein Projekt sollte eine Million Schritt-für-Schritt-Programmierbeispiele für Groks Coding-Modell sammeln. Als private Konten gesperrt wurden, wichen sie demnach auf Drittanbieter aus, die Zugang zu fremden KI-Modellen weiterverkaufen. Anthropic sperrte daraufhin den Zugang; beteiligte Grok-Mitarbeiter verloren ihn dauerhaft, und Anthropic erhielt dem Bericht zufolge das Recht, die Nutzung seiner Modelle bei SpaceX zu prüfen. Auch Tesla-Ingenieure konnten Claude einige Tage nicht nutzen, ihnen wird aber nichts vorgeworfen. Die SpaceX-Aktie gab nach dem Bericht nach; SpaceX und Anthropic äußerten sich zunächst nicht öffentlich.",
-      "quelle": "New York Times",
+      "titel": "Huawei erwartet Rekordumsatz von über einer Billion Yuan – dank KI-Chips",
+      "text": "Huaweis rotierender Vorsitzender Eric Xu hat in seiner Neujahrsbotschaft angekündigt, dass der chinesische Konzern 2026 erstmals mehr als eine Billion Yuan umsetzen dürfte, umgerechnet rund 150 Milliarden Dollar – ein Rekord. Es handelt sich um eine Prognose, noch nicht um geprüfte Zahlen. Treiber ist vor allem das KI-Geschäft: Die neue KI-Chip-Reihe Ascend 950 werde bereits in großen Stückzahlen an Kunden ausgeliefert, KI- und Cloud-Infrastruktur habe für 2027 oberste Priorität. Laut Berichten hat Huawei 2026 mehr als eine Million Ascend-Chips ausgeliefert und peilt für 2027 über zwei Millionen an. Xu warnte zugleich, dass wegen der geopolitischen Lage der Zugang zu modernen Fertigungsverfahren, Maschinen und Materialien für Halbleiter auf absehbare Zeit knapp bleibe. Für NVIDIA ist das relevant, weil Huawei in China zum wichtigsten heimischen Konkurrenten bei KI-Beschleunigern geworden ist, während US-Exportregeln NVIDIAs dortiges Geschäft einschränken.",
+      "quelle": "Reuters",
       "datum_artikel": "2026-12-30",
-      "unternehmen": "SpaceX / xAI"
-    },
-    {
-      "titel": "Oracle kann sich bis zu 15,7 Milliarden Dollar bei Broadcom leihen – für OpenAI-Chips",
-      "text": "Oracle hat sich laut The Information einen Kredit von bis zu 15,7 Milliarden Dollar bei Broadcom gesichert, um damit OpenAIs eigene KI-Chips mit dem Codenamen Jalapeño zu kaufen. Oracle könnte die Chips anschließend an OpenAI vermieten. Beide Konzerne haben passende Bedingungen in getrennten Börsenpflichtmitteilungen veröffentlicht, ohne den jeweils anderen oder die Chips zu nennen. Oracle kann das Geld bis März 2029 abrufen, zu einem festen Zins von 5,5 Prozent, zurückzuzahlen in Quartalsraten über fünf Jahre; Ende November war noch nichts abgerufen. Die gesamte Chip-Bestellung könnte laut Bericht teurer werden, als der Kredit abdeckt. Das Geschäft zeigt, wie eng und kreditfinanziert die Beziehungen zwischen Chipentwickler, Cloud-Anbieter und OpenAI inzwischen sind – zu einer Zeit, in der die Oracle-Aktie auf ihr schwächstes Jahr seit 2001 zusteuert.",
-      "quelle": "The Information",
-      "datum_artikel": "2026-12-30",
-      "unternehmen": "Oracle"
+      "unternehmen": "Huawei"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Fed-Protokoll: Fast alle Notenbanker wollen weitere Zinserhöhungen – Wall Street fällt",
-      "text": "Das am Mittwoch veröffentlichte Protokoll der Fed-Sitzung vom 8. und 9. Dezember zeigt: Fast alle Mitglieder rechnen mit weiteren Zinserhöhungen, einige halten sogar einen großen Schritt von 0,5 Prozentpunkten für möglich, falls die Inflation nicht nachlässt. Im Dezember hatte die Fed den Leitzins um 0,25 Punkte auf 4,00 bis 4,25 Prozent angehoben. Die meisten Notenbanker sehen die Fortschritte bei der Inflation ins Stocken geraten; der bevorzugte Inflationsmaßstab der Fed lag im November bei 3,8 Prozent. Als Treiber gelten unter anderem die Nachfrage durch Rechenzentren, Energiepreise und Zölle. Am Markt wird nun eine weitere Erhöhung im Januar mit hoher Wahrscheinlichkeit erwartet. Die Börsen reagierten mit dem dritten Verlusttag in Folge: Der S&P 500 fiel um 0,84 Prozent auf 7.331 Punkte, der Dow Jones um rund 1 Prozent und schloss wieder knapp unter 50.000 Punkten, NVIDIA verlor 2,5 Prozent.",
-      "quelle": "CNBC",
-      "datum_artikel": "2026-12-30"
+      "titel": "Trump verhängt überraschend 15 Prozent Zoll auf raffiniertes Kupfer – Kupferpreis springt bis zu 19 Prozent",
+      "text": "Präsident Trump hat per Proklamation einen Zoll von 15 Prozent auf Importe von raffiniertem Kupfer verhängt, der ab heute, dem 1. Januar 2027, gilt; ab 2028 soll der Satz auf 30 Prozent steigen. Das Weiße Haus begründet das mit der nationalen Sicherheit: Die USA sollen unabhängiger von Importen werden und die heimische Kupferverarbeitung stärken. Betroffen ist Kupfer, aus dem etwa Kabel, Rohre und Leitungen hergestellt werden; das Handelsministerium will weitere Kupferprodukte nachnominieren. Die Märkte reagierten heftig: US-Kupferpreise stiegen am Donnerstag zeitweise um bis zu 19 Prozent, in Shanghai erreichte Kupfer das tägliche Limit von 9 Prozent. Laut Washington Post könnte der Zoll die Inflation beim Wohnungsbau und in der Technik verteuern, allerdings haben viele Käufer vorab Rekordmengen importiert – US-Lager halten rund 1,7 Millionen Tonnen. Chile, der weltgrößte Kupferproduzent, zeigte sich besorgt und will das Thema bei der US-Regierung ansprechen.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-12-31"
     },
     {
-      "titel": "DAX beendet 2026 mit rund 8,6 Prozent Plus – Bayer Gewinner, Rheinmetall Verlierer",
-      "text": "Am letzten Handelstag des Jahres hat der DAX am Mittwoch bei 26.585 Punkten geschlossen, ein Tagesplus von rund 0,4 Prozent. Für das Gesamtjahr 2026 ergibt sich ein Gewinn von etwa 8,6 Prozent gegenüber Ende 2025; den Rekord vom 12. November (rund 27.002 Punkte) verfehlte der Index knapp. Der Tiefpunkt lag am 23. März bei rund 21.864 Punkten. Bester DAX-Wert des Jahres ist Bayer mit einem Plus von gut 50 Prozent. Am schwächsten schnitt der Rüstungskonzern Rheinmetall ab, dessen Aktie je nach Berechnung zwischen 45 und 50 Prozent an Wert verlor. Damit hat sich der DAX etwas schwächer entwickelt als der US-Leitindex S&P 500, der vor dem letzten Handelstag rund 7 Prozent im Plus lag. Der Handel in Frankfurt ruht an Silvester.",
-      "quelle": "dpa-AFX",
-      "datum_artikel": "2026-12-30"
+      "titel": "Wall Street beendet 2026 mit schwächstem Jahr seit drei Jahren – S&P 500 nur 6 Prozent im Plus",
+      "text": "Die US-Börsen haben das Jahr 2026 mit dem vierten Verlusttag in Folge beendet: Am Donnerstag fiel der S&P 500 um 0,9 Prozent auf 7.265,61 Punkte, der Nasdaq Composite um 1 Prozent auf 24.493,17 Punkte, der Dow Jones schloss bei 49.520,78 Punkten. Aufs Jahr gesehen steht der S&P 500 damit nur noch rund 6,1 Prozent im Plus – nach etwa 16 Prozent im Jahr 2025 das schwächste Ergebnis seit drei Jahren; der Dow legte rund 3 Prozent zu. Der Dezember war zudem der vierte Verlustmonat in Folge, die längste solche Serie seit 2011. Belastet haben am letzten Handelstag die neuen Kupferzölle, steigende Anleiherenditen und ein Ölpreissprung: Berichte, dass Trump neue Angriffe auf Iran erwägt, und gemeldete Minentreffer bei Tankern in der Straße von Hormus trieben die Nordsee-Sorte Brent zeitweise um bis zu 7 Prozent auf über 88 bis 90 Dollar. Energiewerte legten zu, Fluggesellschaften und Kreuzfahrtaktien gaben nach. Heute, am Neujahrstag, bleiben die US-Börsen geschlossen.",
+      "quelle": "Associated Press",
+      "datum_artikel": "2026-12-31"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Richter: Trumps bezahlter Schnellzugang zu seinen Truth-Social-Posts ist wohl verfassungswidrig",
-      "text": "Ein Bundesrichter in New York, Paul Oetken, hat am Dienstag entschieden, dass der Dienst Truth API wahrscheinlich gegen die US-Verfassung verstößt. Über Truth API verkauft Trump Media, das Unternehmen hinter Truth Social, für bis zu 100.000 Dollar im Monat einen schnelleren und vollständigeren Zugang zu den Beiträgen der zehn einflussreichsten Konten, darunter das des Präsidenten. Nach Ansicht des Richters verletzen Trump und Mitarbeiter des Weißen Hauses vermutlich den ersten und fünften Verfassungszusatz, wenn Regierungsmitteilungen über einen bezahlten Kanal verbreitet werden. Er verwies auch darauf, dass ein großer Teil der Gewinne über Dividenden an Trump als Anteilseigner fließt. Ein Verbot des Dienstes hat der Richter noch nicht verhängt; dazu sollen im Januar weitere Schriftsätze eingereicht werden. Geklagt haben The Intercept und die Freedom of the Press Foundation. Das Weiße Haus kündigte Berufung an; Trump Media erklärte, Informationen des Präsidenten würden über zahlreiche Plattformen verbreitet, von denen einige ebenfalls Abo-Zugänge anbieten.",
-      "quelle": "CNN",
-      "datum_artikel": "2026-12-29",
+      "titel": "Supreme-Court-Chef Roberts warnt im Jahresbericht vor Drohungen gegen Richter",
+      "text": "Der Vorsitzende Richter des Obersten US-Gerichts, John Roberts, hat am 31. Dezember seinen jährlichen Bericht über die Bundesjustiz veröffentlicht. Darin unterscheidet er deutlich zwischen Kritik an Urteilen und Einschüchterung: Das eine sei nützlich, das andere gefährlich; selbst die leidenschaftlichste Überzeugung rechtfertige keine Drohungen. Die Gefahr für Richter sei auf allen Ebenen und in allen Gerichtsbezirken gewachsen, viele Richter hätten wegen glaubwürdiger Drohungen zeitweise Personenschutz gebraucht. Roberts nannte den Justizetat von rund 9,4 Milliarden Dollar im Haushaltsjahr 2026 auffallend bescheiden, lobte aber die Zusammenarbeit aller drei Staatsgewalten bei der Sicherheit und bezeichnete Cyberangriffe als akute Gefahr. Laut Washington Post fällt der Bericht in eine Zeit, in der Präsident Trump mehrere Richter öffentlich angegriffen hat und Demokraten eine Reform des Supreme Court vorantreiben; auf Vorschläge wie eine Erweiterung des Gerichts oder Amtszeitbegrenzungen ging Roberts nicht direkt ein. Die Demokraten übernehmen in der kommenden Woche die Mehrheit im Kongress.",
+      "quelle": "Washington Post",
+      "datum_artikel": "2026-12-31",
       "land": "USA"
     },
     {
-      "titel": "Ukraine-Krieg: Großer Gefangenenaustausch und zweite Waffenruhe zum Jahreswechsel",
-      "text": "Russland und die Ukraine haben am Mittwoch in Belarus jeweils 350 Kriegsgefangene ausgetauscht; für Donnerstag ist eine weitere Runde geplant, insgesamt sollen es rund 1.400 Menschen sein. Es ist die letzte Phase des bisher größten Austauschs seit Kriegsbeginn. Am Mittwochabend um 22 Uhr deutscher Zeit begann zudem eine 48-stündige Neujahrs-Waffenruhe, die zweite von drei Feuerpausen, die die USA Anfang Dezember vermittelt hatten; die dritte ist für das orthodoxe Weihnachtsfest Anfang Januar vorgesehen. Neu gegenüber der Weihnachtswaffenruhe: Der ukrainische Unterhändler David Arachamija sagte, man habe sich mit Russland bereits auf den Austausch von 500 weiteren Menschen Anfang Januar verständigt. US-Präsident Trump erklärte, er habe mit Putin telefoniert. Russlands Verteidigungsministerium kündigte an, die Feuerpause einzuhalten, aber auf Verstöße zu reagieren. Unmittelbar vor Beginn hatten sich beide Seiten noch mit schweren Luftangriffen überzogen. Der Kreml betonte, er strebe eine umfassende Lösung an und keinen kurzfristigen Waffenstillstand.",
-      "quelle": "France 24",
-      "datum_artikel": "2026-12-30",
-      "land": "International"
+      "titel": "Neujahrsansprache: Merz kündigt weitere Reformen bei Rente, Gesundheit und Pflege an",
+      "text": "Bundeskanzler Friedrich Merz (CDU) hat in seiner Neujahrsansprache, die am Silvesterabend im ZDF ausgestrahlt wurde, für Zuversicht und Zusammenhalt geworben. Unter dem Motto 'Vertrauen wir uns selbst' räumte er ein, dass die Bundesregierung ihre Ziele noch nicht erreicht habe, und warnte vor Spaltung der Gesellschaft. Für 2027 kündigte Merz weitere Entlastungen für Unternehmen sowie Reformen bei Gesundheit, Pflege und Rente an; dabei signalisierte er auch Einschnitte bei den Sozialsystemen. Außerdem bekräftigte er die Unterstützung der Ukraine gegen Russland und spielte, ohne die Partei zu nennen, auf die Wahlerfolge der AfD an. Die taz kritisierte, der Kanzler habe wenig zu den wirtschaftlichen Sorgen vieler Menschen gesagt. Konkret wird es 2027 unter anderem bei der geplanten Rentenreform und in fünf Landtagswahlen, die als Belastungsprobe für die schwarz-rote Koalition gelten.",
+      "quelle": "ZDF",
+      "datum_artikel": "2026-12-31",
+      "land": "Deutschland"
     }
   ]
 }
