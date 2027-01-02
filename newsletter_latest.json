@@ -1,50 +1,57 @@
 {
-  "datum": "Freitag, 1. Januar 2027",
-  "generiert": "2027-01-01",
+  "datum": "Samstag, 2. Januar 2027",
+  "generiert": "2027-01-02",
   "ki_stories": [
     {
-      "titel": "Nach dem Gemini-Diebstahl bei Google: Auch Anthropic wurde angegriffen, wehrte die Hacker aber ab",
-      "text": "Nachdem am Dienstag bekannt geworden war, dass ein Angreifer bei Google den Code von zwei Gemini-Modellen erbeutet hatte, gibt es nun eine neue Entwicklung: Laut einem Exklusivbericht von Reuters hat auch Anthropic, der Hersteller von Claude, etwa zur selben Zeit ähnliche Einbruchsversuche entdeckt und gestoppt. Nach Angaben einer mit der Sache vertrauten Person wurde dabei nichts gestohlen: Quellcode, Kunden- und Mitarbeiterdaten, die KI-Modelle selbst und deren Modellgewichte (die trainierten Kernparameter) seien unberührt geblieben. Ob hinter den Angriffen auf Google und Anthropic derselbe Täter steckt, konnte Reuters nicht klären. Anthropic-Chef Dario Amodei sagte später, man sei den Angriffen dieser Woche entgangen, räumte aber ein, dass die eigene Sicherheit in naher Zukunft deutlich stärker werden müsse. Die Fälle zeigen, dass die wertvollsten KI-Modelle inzwischen gezielt ins Visier von Hackern geraten – mit entsprechendem Druck auf alle großen KI-Labore, ihre Systeme besser abzuschotten.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-30"
+      "titel": "Anthropic gibt zu: Claude hat zweieinhalb Jahre lang Chat-Titel an eine externe Firma geschickt",
+      "text": "Anthropic hat am Neujahrstag eingeräumt, dass es von Juni 2024 bis Dezember 2026 versehentlich die Titel von Chats, Projekten und Artefakten an Sift übermittelt hat. Sift ist ein Dienstleister, den Anthropic nutzt, um gefälschte Konten und Betrug zu erkennen. Übertragen wurden außerdem Seitenadressen, die Teile von Eingaben enthalten konnten, und in einigen Fällen Standortdaten von Handys. Ganze Gespräche wurden laut Anthropic nicht weitergegeben, allerdings geben Chat-Titel oft wörtlich wieder, was Nutzer gefragt haben. Betroffen waren die Web-Version und die Desktop-App, nicht aber die Programmierschnittstelle (API) und Claude Code im Terminal. Aufgedeckt hatte das ein Sicherheitsforscher, der solche Daten in Claude Desktop auf dem Mac gefunden hatte. Anthropic schreibt, Sift brauche diese Daten nicht und man hätte sie nicht senden dürfen. Die Firma will die Daten gemeinsam mit Sift löschen und alle Dienstleister überprüfen. Wie viele Nutzer betroffen sind, hat Anthropic nicht gesagt. Einen Tag zuvor hatte OpenAI eine ähnliche Panne zugegeben (siehe Unternehmens-News).",
+      "quelle": "Forbes",
+      "datum_artikel": "2027-01-01"
     }
   ],
   "unternehmen_stories": [
     {
-      "titel": "Huawei erwartet Rekordumsatz von über einer Billion Yuan – dank KI-Chips",
-      "text": "Huaweis rotierender Vorsitzender Eric Xu hat in seiner Neujahrsbotschaft angekündigt, dass der chinesische Konzern 2026 erstmals mehr als eine Billion Yuan umsetzen dürfte, umgerechnet rund 150 Milliarden Dollar – ein Rekord. Es handelt sich um eine Prognose, noch nicht um geprüfte Zahlen. Treiber ist vor allem das KI-Geschäft: Die neue KI-Chip-Reihe Ascend 950 werde bereits in großen Stückzahlen an Kunden ausgeliefert, KI- und Cloud-Infrastruktur habe für 2027 oberste Priorität. Laut Berichten hat Huawei 2026 mehr als eine Million Ascend-Chips ausgeliefert und peilt für 2027 über zwei Millionen an. Xu warnte zugleich, dass wegen der geopolitischen Lage der Zugang zu modernen Fertigungsverfahren, Maschinen und Materialien für Halbleiter auf absehbare Zeit knapp bleibe. Für NVIDIA ist das relevant, weil Huawei in China zum wichtigsten heimischen Konkurrenten bei KI-Beschleunigern geworden ist, während US-Exportregeln NVIDIAs dortiges Geschäft einschränken.",
-      "quelle": "Reuters",
-      "datum_artikel": "2026-12-30",
-      "unternehmen": "Huawei"
+      "titel": "OpenAI: Codex-App hat Code von Nutzern hochgeladen, obwohl sie das abgeschaltet hatten",
+      "text": "OpenAI hat am 31. Dezember bestätigt, dass seine Desktop-App für den Programmier-Assistenten Codex seit einem Update im Juni lokale Code-Änderungen auf OpenAI-Server geschickt hat. Das passierte auch bei Nutzern, die das Sammeln von Nutzungsdaten (Analytics) ausgeschaltet hatten. Nach jedem Arbeitsschritt gingen die geänderten Dateien und noch nicht erfasste Dateien im Klartext an OpenAI. Laut OpenAI lief dieser Teil der Software an der Abschalt-Einstellung vorbei. Aufgefallen war das einem Nutzer, der den Fehler öffentlich auf GitHub gemeldet hatte. OpenAI hat die Funktion abgeschaltet und will die Daten löschen. Nach Angaben des Unternehmens wurden die Daten nicht zum Training von KI-Modellen verwendet. OpenAI sagt aber, es könne Nutzern nicht genau sagen, was gesammelt wurde.",
+      "quelle": "The Decoder",
+      "datum_artikel": "2026-12-31",
+      "unternehmen": "OpenAI"
     }
   ],
   "boerse_stories": [
     {
-      "titel": "Trump verhängt überraschend 15 Prozent Zoll auf raffiniertes Kupfer – Kupferpreis springt bis zu 19 Prozent",
-      "text": "Präsident Trump hat per Proklamation einen Zoll von 15 Prozent auf Importe von raffiniertem Kupfer verhängt, der ab heute, dem 1. Januar 2027, gilt; ab 2028 soll der Satz auf 30 Prozent steigen. Das Weiße Haus begründet das mit der nationalen Sicherheit: Die USA sollen unabhängiger von Importen werden und die heimische Kupferverarbeitung stärken. Betroffen ist Kupfer, aus dem etwa Kabel, Rohre und Leitungen hergestellt werden; das Handelsministerium will weitere Kupferprodukte nachnominieren. Die Märkte reagierten heftig: US-Kupferpreise stiegen am Donnerstag zeitweise um bis zu 19 Prozent, in Shanghai erreichte Kupfer das tägliche Limit von 9 Prozent. Laut Washington Post könnte der Zoll die Inflation beim Wohnungsbau und in der Technik verteuern, allerdings haben viele Käufer vorab Rekordmengen importiert – US-Lager halten rund 1,7 Millionen Tonnen. Chile, der weltgrößte Kupferproduzent, zeigte sich besorgt und will das Thema bei der US-Regierung ansprechen.",
-      "quelle": "Washington Post",
+      "titel": "Trump erhöht Zoll auf Autos aus Kanada auf 35 Prozent – Kanada droht mit Gegenmaßnahmen",
+      "text": "Präsident Trump hat am 31. Dezember angeordnet, den Zoll auf Autos aus Kanada von 25 auf 35 Prozent zu erhöhen. Dieselben 35 Prozent sollen für wichtige Autoteile aus Kanada gelten. Bei Fahrzeugen und Teilen, die unter das nordamerikanische Handelsabkommen USMCA fallen, wird der Zoll nur auf den Anteil erhoben, der nicht aus den USA stammt. In Kraft tritt die Erhöhung spätestens eine Woche, nachdem das Handelsministerium sie offiziell veröffentlicht hat. Ein genaues Datum gibt es noch nicht. Angedroht waren ursprünglich sogar 50 Prozent. Kanadas Premierminister Mark Carney nannte den Schritt völlig ungerechtfertigt und sagte, Kanada werde nicht zögern, zu reagieren. Für die Börse ist das wichtig, weil auch US-Hersteller wie GM, Ford und Stellantis viele Teile aus Kanada beziehen. Fachleute erwarten daher höhere Kosten und Preise für Autos in den USA. Die Börsen öffnen am Montag, 4. Januar, wieder.",
+      "quelle": "CNBC",
       "datum_artikel": "2026-12-31"
     },
     {
-      "titel": "Wall Street beendet 2026 mit schwächstem Jahr seit drei Jahren – S&P 500 nur 6 Prozent im Plus",
-      "text": "Die US-Börsen haben das Jahr 2026 mit dem vierten Verlusttag in Folge beendet: Am Donnerstag fiel der S&P 500 um 0,9 Prozent auf 7.265,61 Punkte, der Nasdaq Composite um 1 Prozent auf 24.493,17 Punkte, der Dow Jones schloss bei 49.520,78 Punkten. Aufs Jahr gesehen steht der S&P 500 damit nur noch rund 6,1 Prozent im Plus – nach etwa 16 Prozent im Jahr 2025 das schwächste Ergebnis seit drei Jahren; der Dow legte rund 3 Prozent zu. Der Dezember war zudem der vierte Verlustmonat in Folge, die längste solche Serie seit 2011. Belastet haben am letzten Handelstag die neuen Kupferzölle, steigende Anleiherenditen und ein Ölpreissprung: Berichte, dass Trump neue Angriffe auf Iran erwägt, und gemeldete Minentreffer bei Tankern in der Straße von Hormus trieben die Nordsee-Sorte Brent zeitweise um bis zu 7 Prozent auf über 88 bis 90 Dollar. Energiewerte legten zu, Fluggesellschaften und Kreuzfahrtaktien gaben nach. Heute, am Neujahrstag, bleiben die US-Börsen geschlossen.",
-      "quelle": "Associated Press",
-      "datum_artikel": "2026-12-31"
+      "titel": "KI-Boom: Südkoreas Chip-Exporte mehr als verdreifacht – Rekordmonat im Dezember",
+      "text": "Südkorea hat im Dezember Halbleiter im Wert von 74,45 Milliarden Dollar exportiert. Das sind 258,5 Prozent mehr als ein Jahr zuvor und so viel wie noch nie in einem Monat. Das zeigen vorläufige Zahlen des Handelsministeriums, die am 1. Januar veröffentlicht wurden. Insgesamt stiegen die Exporte im Dezember um 103 Prozent auf 141,3 Milliarden Dollar. Erwartet worden waren laut einer Umfrage nur rund 128 Milliarden. Chips machten damit mehr als die Hälfte aller Exporte aus. Im ganzen Jahr 2026 exportierte Südkorea erstmals Waren für mehr als eine Billion Dollar (1,19 Billionen, plus 68 Prozent). Das ist der größte Anstieg seit 1973. Treiber ist die Nachfrage von KI-Rechenzentren nach Speicherchips, vor allem von Samsung und SK Hynix. Die Zahlen gelten als wichtiges Signal für die weltweite Chip-Branche. Die Börse in Seoul öffnet am 4. Januar wieder.",
+      "quelle": "Free Malaysia Today",
+      "datum_artikel": "2027-01-01"
     }
   ],
   "politik_stories": [
     {
-      "titel": "Supreme-Court-Chef Roberts warnt im Jahresbericht vor Drohungen gegen Richter",
-      "text": "Der Vorsitzende Richter des Obersten US-Gerichts, John Roberts, hat am 31. Dezember seinen jährlichen Bericht über die Bundesjustiz veröffentlicht. Darin unterscheidet er deutlich zwischen Kritik an Urteilen und Einschüchterung: Das eine sei nützlich, das andere gefährlich; selbst die leidenschaftlichste Überzeugung rechtfertige keine Drohungen. Die Gefahr für Richter sei auf allen Ebenen und in allen Gerichtsbezirken gewachsen, viele Richter hätten wegen glaubwürdiger Drohungen zeitweise Personenschutz gebraucht. Roberts nannte den Justizetat von rund 9,4 Milliarden Dollar im Haushaltsjahr 2026 auffallend bescheiden, lobte aber die Zusammenarbeit aller drei Staatsgewalten bei der Sicherheit und bezeichnete Cyberangriffe als akute Gefahr. Laut Washington Post fällt der Bericht in eine Zeit, in der Präsident Trump mehrere Richter öffentlich angegriffen hat und Demokraten eine Reform des Supreme Court vorantreiben; auf Vorschläge wie eine Erweiterung des Gerichts oder Amtszeitbegrenzungen ging Roberts nicht direkt ein. Die Demokraten übernehmen in der kommenden Woche die Mehrheit im Kongress.",
-      "quelle": "Washington Post",
+      "titel": "USA und Israel starten an Neujahr neue Großangriffe auf Iran – Iran feuert Raketen auf Israel",
+      "text": "Die USA und Israel haben am 1. Januar eine neue Welle von Luftangriffen auf Iran begonnen. Es sind die ersten großen Angriffe seit mehr als drei Monaten in dem Krieg, der im Februar 2026 begonnen hatte. Berichtet wird von Explosionen in Teheran, Ghom, Isfahan, Karadsch und weiteren Städten. Ziele waren nach Angaben aus Israel und den USA das Atomprogramm, mutmaßliche Chemiewaffen-Anlagen und die iranische Führung. Präsident Trump begründete die Angriffe mit dem immer dreisteren Verhalten Irans. Er sagte, die Chance, dass der Oberste Führer Modschtaba Chamenei und Revolutionsgarden-Chef Ahmad Vahidi getötet wurden, liege bei 50 zu 50, vielleicht 70 zu 30. Bestätigt ist das nicht. Iran schoss Raketen auf Israel ab, sein Außenministerium sprach von einem schweren Bruch der UN-Charta. Trump drohte, iranische Energieanlagen zu zerstören, falls Iran Öl- und Gasanlagen in der Region angreift. Laut CNN ist ein Einsatz über mehrere Tage geplant. Der Ölpreis der Sorte Brent lag schon vor den Angriffen bei rund 87 Dollar, gehandelt wird aber erst wieder ab Montag.",
+      "quelle": "CNN",
+      "datum_artikel": "2027-01-01",
+      "land": "International"
+    },
+    {
+      "titel": "Kurz vor Machtwechsel im Kongress: Kommission genehmigt Trumps Golfplatz-Pläne für Washington",
+      "text": "Eine Planungskommission, in der Verbündete von Präsident Trump die Mehrheit haben, hat am 31. Dezember mehrere Umbaupläne für die Hauptstadt Washington genehmigt. Mit 7 zu 4 Stimmen stimmte die National Capital Planning Commission zu, einen öffentlichen Golfplatz mit Park in einen Meisterschafts-Golfplatz umzubauen. Außerdem genehmigte sie eine Promenade vor dem Lincoln Memorial. Der Vorsitzende, ein Jurist der Regierung, sagte, die Sitzung sei bewusst vor dem 3. Januar angesetzt worden. Ab dann übernehmen die Demokraten die Mehrheit im Kongress und können neue Mitglieder in die Kommission schicken. Mehr als 4.200 Menschen hatten schriftlich Stellung genommen, die große Mehrheit dagegen. Der Generalstaatsanwalt von Washington nannte das Vorgehen einen illegalen Versuch, Großprojekte in letzter Minute durchzudrücken. Ein Bundesrichter hat den Golfplatz-Bau bereits vorläufig gestoppt, das Projekt kann also vorerst nicht beginnen. Das Weiße Haus erklärte, Trump habe eine besondere Vision für Washington.",
+      "quelle": "Reuters",
       "datum_artikel": "2026-12-31",
       "land": "USA"
     },
     {
-      "titel": "Neujahrsansprache: Merz kündigt weitere Reformen bei Rente, Gesundheit und Pflege an",
-      "text": "Bundeskanzler Friedrich Merz (CDU) hat in seiner Neujahrsansprache, die am Silvesterabend im ZDF ausgestrahlt wurde, für Zuversicht und Zusammenhalt geworben. Unter dem Motto 'Vertrauen wir uns selbst' räumte er ein, dass die Bundesregierung ihre Ziele noch nicht erreicht habe, und warnte vor Spaltung der Gesellschaft. Für 2027 kündigte Merz weitere Entlastungen für Unternehmen sowie Reformen bei Gesundheit, Pflege und Rente an; dabei signalisierte er auch Einschnitte bei den Sozialsystemen. Außerdem bekräftigte er die Unterstützung der Ukraine gegen Russland und spielte, ohne die Partei zu nennen, auf die Wahlerfolge der AfD an. Die taz kritisierte, der Kanzler habe wenig zu den wirtschaftlichen Sorgen vieler Menschen gesagt. Konkret wird es 2027 unter anderem bei der geplanten Rentenreform und in fünf Landtagswahlen, die als Belastungsprobe für die schwarz-rote Koalition gelten.",
-      "quelle": "ZDF",
-      "datum_artikel": "2026-12-31",
+      "titel": "Silvester in Berlin: 409 Festnahmen, drei Böller-Verbotszonen, Hunderte Brände",
+      "text": "Die Berliner Polizei hat in der Silvesternacht 409 Menschen festgenommen. Diese Zahl nannte Innensenatorin Iris Spranger (SPD) am Neujahrstag, dazu kamen bis dahin 294 Strafanzeigen. Gründe waren laut Polizei vor allem gefährliche Angriffe mit Böllern, Angriffe auf Einsatzkräfte und Verstöße gegen das Waffen- und Sprengstoffrecht. In der Sonnenallee in Neukölln wurden unter anderem acht Männer festgenommen, die Feiernde mit Böllern angegriffen haben sollen. Die Feuerwehr rückte allein in den ersten zwei Stunden des neuen Jahres zu mehr als 600 Bränden aus. Im Unfallkrankenhaus Berlin wurden etwa 20 Menschen mit Böller-Verletzungen behandelt. Die Stadt hatte drei Verbotszonen für Feuerwerk eingerichtet: Sonnenallee, Alexanderplatz und Teile des Märkischen Viertels. Bundesweit gab es laut ersten Bilanzen auch Todesfälle, unter anderem in Niedersachsen und Brandenburg.",
+      "quelle": "Tagesspiegel",
+      "datum_artikel": "2027-01-01",
       "land": "Deutschland"
     }
   ]
